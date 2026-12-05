@@ -248,7 +248,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -313,30 +316,11 @@
           Use this free ROI calculator to calculate <strong>Return on Investment (ROI %)</strong>,
           <strong>net profit</strong>, and <strong>return multiple</strong> from investment cost and return value.
         </p>
-
-        <p>
-          ROI is one of the most common business metrics for evaluating whether an investment was worth it.
-          You can use it to compare marketing campaigns, software subscriptions, equipment purchases, projects, or other business decisions.
-        </p>
-
-        <p>
-          If you also want to review pricing and profitability, see the
-          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>,
-          <a href="/break-even-calculator.html">Break-Even Calculator</a>, and
-          <a href="/net-profit-calculator.html">Net Profit Calculator</a>.
-        </p>
       </header>
 
-          <p>
-            Connect ROI analysis to day-to-day pricing with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
-            the <a href="/markup-calculator.html">markup calculator</a>,
-            and the <a href="/break-even-calculator.html">break-even calculator</a>.
-          </p>
+          
 
-          <p>
-            For campaign assumptions, pair ROI with the <a href="/discount-calculator.html">discount calculator</a>
-            and the <a href="/sales-tax-calculator.html">sales tax calculator</a>.
-          </p>
+          
       <main>
 
         <section class="calc-grid" aria-label="ROI calculator">
@@ -380,6 +364,29 @@
               <div class="result-value" id="multiple">—</div>
             </div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          ROI is one of the most common business metrics for evaluating whether an investment was worth it.
+          You can use it to compare marketing campaigns, software subscriptions, equipment purchases, projects, or other business decisions.
+        </p>
+          <p>
+          If you also want to review pricing and profitability, see the
+          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>,
+          <a href="/break-even-calculator.html">Break-Even Calculator</a>, and
+          <a href="/net-profit-calculator.html">Net Profit Calculator</a>.
+        </p>
+          <p>
+            Connect ROI analysis to day-to-day pricing with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
+            the <a href="/markup-calculator.html">markup calculator</a>,
+            and the <a href="/break-even-calculator.html">break-even calculator</a>.
+          </p>
+          <p>
+            For campaign assumptions, pair ROI with the <a href="/discount-calculator.html">discount calculator</a>
+            and the <a href="/sales-tax-calculator.html">sales tax calculator</a>.
+          </p>
         </section>
 
         <section class="section">
@@ -640,5 +647,6 @@
     })();
   </script>
 
+  <script src="/nav.js" defer></script>
 </body>
 </html>

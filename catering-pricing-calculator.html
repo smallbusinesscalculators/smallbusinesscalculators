@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -321,10 +324,6 @@
           Quote a catering job with confidence. Enter your food, supplies, staff and travel costs to get a
           <strong>price per person</strong> and a <strong>total event price</strong> with the
           <strong>profit margin</strong> you want. Built for U.S. caterers and restaurants that cater.
-        </p>
-
-        <p>
-          The calculator is pre-filled with a 100-guest buffet. The per-person price is rounded up to the next $0.50.
         </p>
       </header>
 
@@ -392,6 +391,13 @@
 
             <div class="note">Sales tax, gratuity and service charges are usually added on top of this price.</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a 100-guest buffet. The per-person price is rounded up to the next $0.50.
+        </p>
         </section>
 
         <section class="section">
@@ -574,5 +580,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

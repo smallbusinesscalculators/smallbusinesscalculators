@@ -216,7 +216,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -280,29 +283,11 @@
         <p class="lead">
           Use this free margin vs markup calculator to convert <strong>margin to markup</strong> or <strong>markup to margin</strong> instantly.
         </p>
-
-        <p>
-          Margin and markup are closely related, but they are not the same. This calculator helps you convert one into the other
-          and avoid one of the most common pricing mistakes in business.
-        </p>
-
-        <p>
-          If you also want to calculate prices or profits directly, see the
-          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a> and
-          <a href="/markup-calculator.html">Markup Calculator</a>.
-        </p>
       </header>
 
-          <p>
-            After converting percentages, validate real sale outcomes with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
-            the <a href="/markup-calculator.html">markup calculator</a>,
-            and the <a href="/break-even-calculator.html">break-even calculator</a>.
-          </p>
+          
 
-          <p>
-            For promotions and checkout totals, use the <a href="/discount-calculator.html">discount calculator</a>
-            and the <a href="/sales-tax-calculator.html">sales tax calculator</a>.
-          </p>
+          
       <main>
 
         <section class="calc-grid" aria-label="Margin vs markup calculator">
@@ -344,6 +329,28 @@
               Understanding the difference helps you quote correctly, protect profitability, and avoid pricing errors.
             </p>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          Margin and markup are closely related, but they are not the same. This calculator helps you convert one into the other
+          and avoid one of the most common pricing mistakes in business.
+        </p>
+          <p>
+          If you also want to calculate prices or profits directly, see the
+          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a> and
+          <a href="/markup-calculator.html">Markup Calculator</a>.
+        </p>
+          <p>
+            After converting percentages, validate real sale outcomes with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
+            the <a href="/markup-calculator.html">markup calculator</a>,
+            and the <a href="/break-even-calculator.html">break-even calculator</a>.
+          </p>
+          <p>
+            For promotions and checkout totals, use the <a href="/discount-calculator.html">discount calculator</a>
+            and the <a href="/sales-tax-calculator.html">sales tax calculator</a>.
+          </p>
         </section>
 
         <section class="section">
@@ -616,5 +623,6 @@
       if (el) el.textContent = new Date().getFullYear();
     })();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

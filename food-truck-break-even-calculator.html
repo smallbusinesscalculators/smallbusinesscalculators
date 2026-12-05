@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -321,11 +324,6 @@
           Find out how many <strong>orders per day</strong> your food truck needs to sell to cover its costs,
           and how many it takes to also pay you the income you want.
         </p>
-
-        <p>
-          The calculator is pre-filled with a typical U.S. food truck: a $15 average ticket, 24 service days a month
-          and $8,000 in monthly fixed costs. Replace the numbers with your own.
-        </p>
       </header>
 
       <main>
@@ -387,6 +385,14 @@
 
             <div class="note">Order counts are rounded up, because you can't sell part of an order.</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a typical U.S. food truck: a $15 average ticket, 24 service days a month
+          and $8,000 in monthly fixed costs. Replace the numbers with your own.
+        </p>
         </section>
 
         <section class="section">
@@ -583,5 +589,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

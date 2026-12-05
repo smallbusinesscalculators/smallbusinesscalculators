@@ -248,7 +248,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -313,32 +316,11 @@
           Use this free discount calculator to calculate <strong>discount amount</strong>, <strong>final price</strong>,
           and <strong>percentage savings</strong>.
         </p>
-
-        <p>
-          This calculator helps you quickly work out how much money you save during a sale and what the final price will be after a discount is applied.
-        </p>
-
-        <p>
-          Related pricing tools: <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>,
-          <a href="/markup-calculator.html">Markup Calculator</a>, and
-          <a href="/break-even-calculator.html">Break-Even Calculator</a>.
-        </p>
-
-        <p>
-          Need to decide if tax should be applied before or after your discount? Read <a href="/sales-tax-discount-order-of-operations.html">Sales Tax + Discount Order of Operations</a> and run totals in the <a href="/sales-tax-calculator.html">sales tax calculator</a> for side-by-side examples and margin impact.
-        </p>
       </header>
 
-          <p>
-            Before finalizing promotions, check the <a href="/profit-margin-calculator.html">profit margin calculator after discount impact</a>,
-            the <a href="/markup-calculator.html">markup calculator for pre-discount pricing</a>,
-            and the <a href="/break-even-calculator.html">break-even calculator for required sales lift</a>.
-          </p>
+          
 
-          <p>
-            Then confirm full business impact in the <a href="/net-profit-calculator.html">net profit calculator</a>
-            and use the <a href="/profitability-guide.html">profitability guide</a> to keep promotions sustainable.
-          </p>
+          
       <main>
 
         <section class="calc-grid" aria-label="Discount calculator">
@@ -381,6 +363,30 @@
               <div class="result-value" id="savingsPercent">—</div>
             </div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          This calculator helps you quickly work out how much money you save during a sale and what the final price will be after a discount is applied.
+        </p>
+          <p>
+          Related pricing tools: <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>,
+          <a href="/markup-calculator.html">Markup Calculator</a>, and
+          <a href="/break-even-calculator.html">Break-Even Calculator</a>.
+        </p>
+          <p>
+          Need to decide if tax should be applied before or after your discount? Read <a href="/sales-tax-discount-order-of-operations.html">Sales Tax + Discount Order of Operations</a> and run totals in the <a href="/sales-tax-calculator.html">sales tax calculator</a> for side-by-side examples and margin impact.
+        </p>
+          <p>
+            Before finalizing promotions, check the <a href="/profit-margin-calculator.html">profit margin calculator after discount impact</a>,
+            the <a href="/markup-calculator.html">markup calculator for pre-discount pricing</a>,
+            and the <a href="/break-even-calculator.html">break-even calculator for required sales lift</a>.
+          </p>
+          <p>
+            Then confirm full business impact in the <a href="/net-profit-calculator.html">net profit calculator</a>
+            and use the <a href="/profitability-guide.html">profitability guide</a> to keep promotions sustainable.
+          </p>
         </section>
 
         <section class="section">
@@ -629,5 +635,6 @@
     })();
   </script>
 
+  <script src="/nav.js" defer></script>
 </body>
 </html>

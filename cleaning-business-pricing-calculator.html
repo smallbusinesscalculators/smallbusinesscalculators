@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -319,11 +322,6 @@
         <p class="lead">
           Price a <strong>house cleaning job</strong> from your real costs: cleaning time, wages, supplies, travel and overhead,
           plus the <strong>profit margin</strong> you want. Built for U.S. residential cleaning businesses.
-        </p>
-
-        <p>
-          The calculator is pre-filled with a standard clean of a 2,000 sq ft home, the average U.S. home size.
-          Prices are rounded up to the next $5.
         </p>
       </header>
 
@@ -395,6 +393,14 @@
 
             <div class="note" id="verdict">—</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a standard clean of a 2,000 sq ft home, the average U.S. home size.
+          Prices are rounded up to the next $5.
+        </p>
         </section>
 
         <section class="section">
@@ -589,5 +595,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

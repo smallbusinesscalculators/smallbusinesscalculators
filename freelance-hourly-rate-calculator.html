@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -322,11 +325,6 @@
           to take home the income you want after <strong>business expenses</strong>, <strong>benefits</strong> and
           <strong>taxes</strong>, including the 15.3% self-employment tax.
         </p>
-
-        <p>
-          The calculator is pre-filled with an example: an $80,000 take-home goal and 25 billable hours a week.
-          Replace the numbers with your own. The rate is rounded up to the next whole dollar.
-        </p>
       </header>
 
       <main>
@@ -389,6 +387,14 @@
 
             <div class="note">The last line shows the common mistake: dividing by a full-time employee's 2,080 hours instead of your real billable hours.</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with an example: an $80,000 take-home goal and 25 billable hours a week.
+          Replace the numbers with your own. The rate is rounded up to the next whole dollar.
+        </p>
         </section>
 
         <section class="section">
@@ -571,5 +577,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

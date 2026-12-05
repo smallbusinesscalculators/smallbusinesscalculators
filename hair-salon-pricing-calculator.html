@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -321,11 +324,6 @@
           It's based on your <strong>cost per minute</strong>, the <strong>product</strong> you use and the
           <strong>profit margin</strong> you want. For U.S. salon owners and independent stylists.
         </p>
-
-        <p>
-          The calculator is pre-filled with a 2-stylist salon pricing a 60-minute color service.
-          Prices are rounded up to the next $5.
-        </p>
       </header>
 
       <main>
@@ -380,6 +378,14 @@
 
             <div class="note">This is your floor. Price above it when demand, skill or your local market allow.</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a 2-stylist salon pricing a 60-minute color service.
+          Prices are rounded up to the next $5.
+        </p>
         </section>
 
         <section class="section">
@@ -548,5 +554,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

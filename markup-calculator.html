@@ -248,7 +248,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -313,30 +316,11 @@
           Use this free markup calculator to calculate <strong>markup percentage</strong>, <strong>selling price</strong>,
           <strong>profit</strong>, and <strong>margin</strong> from cost.
         </p>
-
-        <p>
-          This calculator helps small business owners, freelancers, and ecommerce sellers price products and services more accurately.
-          Enter your cost and markup percentage to instantly see the final selling price, the amount of profit, and the resulting margin percentage.
-        </p>
-
-        <p>
-          If you want to compare markup and margin directly, use the
-          <a href="/margin-markup-calculator.html">Margin vs Markup Calculator</a>.
-          If you already know your selling price and cost, use the
-          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>.
-        </p>
       </header>
 
-          <p>
-            For stronger pricing decisions, combine this tool with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
-            the <a href="/break-even-calculator.html">break-even calculator</a>,
-            and the <a href="/discount-calculator.html">discount calculator</a>.
-          </p>
+          
 
-          <p>
-            For tax-inclusive quotes, run totals in the <a href="/sales-tax-calculator.html">sales tax calculator</a>
-            and use the <a href="/profitability-guide.html">profitability guide</a> for broader pricing strategy.
-          </p>
+          
       <main>
 
         <section class="calc-grid" aria-label="Markup calculator">
@@ -380,6 +364,29 @@
               <div class="result-value" id="margin">—</div>
             </div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          This calculator helps small business owners, freelancers, and ecommerce sellers price products and services more accurately.
+          Enter your cost and markup percentage to instantly see the final selling price, the amount of profit, and the resulting margin percentage.
+        </p>
+          <p>
+          If you want to compare markup and margin directly, use the
+          <a href="/margin-markup-calculator.html">Margin vs Markup Calculator</a>.
+          If you already know your selling price and cost, use the
+          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>.
+        </p>
+          <p>
+            For stronger pricing decisions, combine this tool with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
+            the <a href="/break-even-calculator.html">break-even calculator</a>,
+            and the <a href="/discount-calculator.html">discount calculator</a>.
+          </p>
+          <p>
+            For tax-inclusive quotes, run totals in the <a href="/sales-tax-calculator.html">sales tax calculator</a>
+            and use the <a href="/profitability-guide.html">profitability guide</a> for broader pricing strategy.
+          </p>
         </section>
 
         <section class="section">
@@ -647,5 +654,6 @@
     })();
   </script>
 
+  <script src="/nav.js" defer></script>
 </body>
 </html>

@@ -253,7 +253,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -318,31 +321,11 @@
           Use this free break-even calculator to calculate your <strong>break-even point</strong> in <strong>units</strong> and <strong>revenue</strong>
           using fixed costs, price per unit, and variable cost per unit.
         </p>
-
-        <p>
-          Break-even analysis helps small business owners understand how much they need to sell before the business starts making profit.
-          It is one of the most useful tools for pricing, planning, budgeting, and setting sales targets.
-        </p>
-
-        <p>
-          If you want to look at contribution margin first, use the
-          <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>.
-          You can also compare this with the
-          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a> and
-          <a href="/markup-calculator.html">Markup Calculator</a>.
-        </p>
       </header>
 
-          <p>
-            Use this with the <a href="/profit-margin-calculator.html">profit margin calculator for per-sale profitability</a>,
-            the <a href="/markup-calculator.html">markup calculator for price resets</a>,
-            and the <a href="/discount-calculator.html">discount calculator for promo scenarios</a>.
-          </p>
+          
 
-          <p>
-            If tax changes your unit economics, check totals with the <a href="/sales-tax-calculator.html">sales tax calculator</a>
-            and review the <a href="/profitability-guide.html">profitability guide</a> for growth planning.
-          </p>
+          
       <main>
 
         <section class="calc-grid" aria-label="Break-even calculator">
@@ -395,6 +378,30 @@
               <div class="result-value" id="cmp">—</div>
             </div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          Break-even analysis helps small business owners understand how much they need to sell before the business starts making profit.
+          It is one of the most useful tools for pricing, planning, budgeting, and setting sales targets.
+        </p>
+          <p>
+          If you want to look at contribution margin first, use the
+          <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>.
+          You can also compare this with the
+          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a> and
+          <a href="/markup-calculator.html">Markup Calculator</a>.
+        </p>
+          <p>
+            Use this with the <a href="/profit-margin-calculator.html">profit margin calculator for per-sale profitability</a>,
+            the <a href="/markup-calculator.html">markup calculator for price resets</a>,
+            and the <a href="/discount-calculator.html">discount calculator for promo scenarios</a>.
+          </p>
+          <p>
+            If tax changes your unit economics, check totals with the <a href="/sales-tax-calculator.html">sales tax calculator</a>
+            and review the <a href="/profitability-guide.html">profitability guide</a> for growth planning.
+          </p>
         </section>
 
         <section class="section">
@@ -670,5 +677,6 @@
     })();
   </script>
 
+  <script src="/nav.js" defer></script>
 </body>
 </html>

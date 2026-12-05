@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -322,11 +325,6 @@
           <strong>food cost %</strong>, <strong>labor cost %</strong> and <strong>prime cost %</strong>,
           each compared with typical U.S. restaurant benchmarks.
         </p>
-
-        <p>
-          The calculator is pre-filled with an example restaurant doing $80,000 a month in sales.
-          Replace the numbers with your own from your P&amp;L or POS report.
-        </p>
       </header>
 
       <main>
@@ -381,6 +379,14 @@
 
             <div class="note" id="verdict">—</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with an example restaurant doing $80,000 a month in sales.
+          Replace the numbers with your own from your P&amp;L or POS report.
+        </p>
         </section>
 
         <section class="section">
@@ -581,5 +587,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>
