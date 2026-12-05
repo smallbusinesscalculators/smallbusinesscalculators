@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Restaurant Profit Margin Calculator (Free) + U.S. Benchmarks</title>
+  <meta name="description" content="Free restaurant profit margin calculator. Enter monthly sales and costs to get net margin, food cost %, labor cost % and prime cost %, compared with U.S. restaurant benchmarks." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/restaurant-profit-margin-calculator.html" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Restaurant Profit Margin Calculator (Free) + U.S. Benchmarks" />
+  <meta property="og:description" content="Free restaurant profit margin calculator. Enter monthly sales and costs to get net margin, food cost %, labor cost % and prime cost %, compared with U.S. restaurant benchmarks." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/restaurant-profit-margin-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Restaurant Profit Margin Calculator (Free) + U.S. Benchmarks" />
+  <meta name="twitter:description" content="Free restaurant profit margin calculator. Enter monthly sales and costs to get net margin, food cost %, labor cost % and prime cost %, compared with U.S. restaurant benchmarks." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/restaurant-profit-margin-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Restaurant Profit Margin Calculator",
+  "url": "https://smallbusinesscalculators.com/restaurant-profit-margin-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the average profit margin for a restaurant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most U.S. restaurants have a net profit margin of about 3–5%. The National Restaurant Association puts a typical restaurant's pre-tax margin at roughly 5%. Above 10% is considered strong."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate restaurant profit margin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subtract all costs (food, labor, rent and other expenses) from total sales to get net profit. Divide net profit by sales and multiply by 100. Example: $5,600 profit on $80,000 sales is a 7% margin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good food cost percentage for a restaurant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most restaurants aim for a food cost of 28–35% of sales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is prime cost and why does it matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prime cost is food cost plus labor cost. It is usually the largest share of a restaurant's spending, and most operators try to keep it under about 65% of sales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between gross and net profit margin for a restaurant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gross margin only subtracts food and beverage cost from sales, so it is usually 65–72%. Net margin subtracts every expense, so it is much lower, often 3–5%."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Restaurant Profit Margin Calculator",
+      "item": "https://smallbusinesscalculators.com/restaurant-profit-margin-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand">SmallBusinessCalculators</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Restaurant Profit Margin Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Restaurant Profit Margin Calculator</h1>
+
+        <p class="lead">
+          Enter one month of sales and costs to see your restaurant's <strong>net profit margin</strong>,
+          <strong>food cost %</strong>, <strong>labor cost %</strong> and <strong>prime cost %</strong>,
+          each compared with typical U.S. restaurant benchmarks.
+        </p>
+
+        <p>
+          The calculator is pre-filled with an example restaurant doing $80,000 a month in sales.
+          Replace the numbers with your own from your P&amp;L or POS report.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Restaurant profit margin calculator">
+          <div class="calc-card">
+            <h2>Monthly Numbers (USD)</h2>
+
+            <label for="sales" class="field-label">Total Sales</label>
+            <input type="number" id="sales" inputmode="decimal" value="80000" oninput="calc()" />
+            <div class="field-hint">Food and beverage sales for the month, before sales tax and tips.</div>
+
+            <label for="food" class="field-label">Food &amp; Beverage Cost</label>
+            <input type="number" id="food" inputmode="decimal" value="24000" oninput="calc()" />
+            <div class="field-hint">Ingredients, drinks and paper/packaging used to make what you sold.</div>
+
+            <label for="labor" class="field-label">Labor Cost</label>
+            <input type="number" id="labor" inputmode="decimal" value="24000" oninput="calc()" />
+            <div class="field-hint">Wages, salaries, payroll taxes and benefits, front and back of house.</div>
+
+            <label for="rent" class="field-label">Rent &amp; Occupancy</label>
+            <input type="number" id="rent" inputmode="decimal" value="6400" oninput="calc()" />
+            <div class="field-hint">Rent, property tax, CAM charges.</div>
+
+            <label for="other" class="field-label">All Other Expenses</label>
+            <input type="number" id="other" inputmode="decimal" value="20000" oninput="calc()" />
+            <div class="field-hint">Utilities, card fees, insurance, marketing, repairs, software, loan payments.</div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Net Profit</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Net Profit Margin <small>(typical: 3–5%)</small></div>
+              <div class="result-value" id="margin">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Food Cost % <small>(typical: 28–35%)</small></div>
+              <div class="result-value" id="foodPct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Labor Cost % <small>(typical: 25–35%)</small></div>
+              <div class="result-value" id="laborPct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Prime Cost % <small>(aim: under 65%)</small></div>
+              <div class="result-value" id="primePct">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Restaurant Profit Margin Formulas</h2>
+          <div class="formula-box">
+            <strong>Net Profit</strong> = Sales − Food Cost − Labor − Rent − Other Expenses<br>
+            <strong>Net Profit Margin %</strong> = Net Profit ÷ Sales × 100<br>
+            <strong>Food Cost %</strong> = Food &amp; Beverage Cost ÷ Sales × 100<br>
+            <strong>Labor Cost %</strong> = Labor Cost ÷ Sales × 100<br>
+            <strong>Prime Cost %</strong> = (Food Cost + Labor Cost) ÷ Sales × 100
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Example: A Restaurant Doing $80,000 a Month</h2>
+          <p>Here is the example the calculator starts with:</p>
+          <div class="article-table-wrap">
+            <table>
+              <thead><tr><th>Line</th><th>Amount</th><th>% of sales</th></tr></thead>
+              <tbody>
+                <tr><td>Sales</td><td>$80,000</td><td>100%</td></tr>
+                <tr><td>Food &amp; beverage cost</td><td>$24,000</td><td>30%</td></tr>
+                <tr><td>Labor</td><td>$24,000</td><td>30%</td></tr>
+                <tr><td>Rent &amp; occupancy</td><td>$6,400</td><td>8%</td></tr>
+                <tr><td>All other expenses</td><td>$20,000</td><td>25%</td></tr>
+                <tr><td><strong>Net profit</strong></td><td><strong>$5,600</strong></td><td><strong>7%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Prime cost is 60% ($48,000), which is under the 65% line most operators aim for.
+            A 7% net margin is above the typical U.S. restaurant, which keeps roughly 3–5 cents of every dollar.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>What Is a Good Profit Margin for a Restaurant?</h2>
+          <p>
+            Most U.S. restaurants run on thin margins. A net profit margin of 3–5% is typical, and
+            anything above 10% is strong. Your own margin depends on your concept, location, rent and how
+            tightly you control food and labor cost.
+          </p>
+          <p>
+            For margins across other industries, see <a href="/profit-margin-by-industry.html">profit margin by industry</a>
+            and <a href="/what-is-a-good-profit-margin.html">what is a good profit margin</a>.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>How to Improve Your Restaurant's Profit Margin</h2>
+          <ul>
+            <li><strong>Re-price your menu:</strong> cost out every dish and price it for a 28–32% plate cost. Use the <a href="/markup-calculator.html">markup calculator</a> to set prices from cost.</li>
+            <li><strong>Watch prime cost weekly:</strong> food plus labor is where most of your money goes. Track it every week, not once a month.</li>
+            <li><strong>Schedule labor to sales:</strong> match staff hours to your busiest and slowest dayparts.</li>
+            <li><strong>Cut waste:</strong> portion control, first-in first-out storage and a smaller menu all lower food cost.</li>
+            <li><strong>Be careful with discounts:</strong> see <a href="/discounting-without-killing-margin.html">discounting without killing margin</a>.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/food-truck-break-even-calculator.html">Food Truck Break-Even Calculator</a></li>
+            <li><a href="/net-profit-calculator.html">Net Profit Calculator</a></li>
+            <li><a href="/gross-margin-calculator.html">Gross Margin Calculator</a></li>
+            <li><a href="/break-even-calculator.html">Break-Even Calculator</a></li>
+            <li><a href="/markup-calculator.html">Markup Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>What is the average profit margin for a restaurant?</h3>
+            <p>Most U.S. restaurants have a net profit margin of about 3–5%. The National Restaurant Association puts a typical restaurant's pre-tax margin at roughly 5%. Above 10% is considered strong.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do you calculate restaurant profit margin?</h3>
+            <p>Subtract all costs (food, labor, rent and other expenses) from total sales to get net profit. Divide net profit by sales and multiply by 100. Example: $5,600 profit on $80,000 sales is a 7% margin.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a good food cost percentage for a restaurant?</h3>
+            <p>Most restaurants aim for a food cost of 28–35% of sales.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is prime cost and why does it matter?</h3>
+            <p>Prime cost is food cost plus labor cost. It is usually the largest share of a restaurant's spending, and most operators try to keep it under about 65% of sales.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is the difference between gross and net profit margin for a restaurant?</h3>
+            <p>Gross margin only subtracts food and beverage cost from sales, so it is usually 65–72%. Net margin subtracts every expense, so it is much lower, often 3–5%.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://pos.toasttab.com/blog/on-the-line/7-critical-restaurant-benchmarks" rel="nofollow noopener" target="_blank">Toast: 8 Critical Restaurant Benchmarks</a></li>
+            <li><a href="https://www.restaurant.org/research-and-media/research/restaurant-economic-insights/analysis-commentary/elevated-costs-continue-to-pressure-restaurant-profitability/" rel="nofollow noopener" target="_blank">National Restaurant Association: Elevated costs continue to pressure restaurant profitability</a></li>
+            <li><a href="https://www.restaurant365.com/blog/what-is-the-avg-restaurant-profit-margin/" rel="nofollow noopener" target="_blank">Restaurant365: What is the average restaurant profit margin?</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const s = num("sales"), f = num("food"), l = num("labor"), r = num("rent"), o = num("other");
+      if (![s, f, l, r, o].every(ok) || s === 0) {
+        ["profit", "margin", "foodPct", "laborPct", "primePct", "verdict"].forEach(id => set(id, "—"));
+        return;
+      }
+      const profit = s - f - l - r - o;
+      const m = profit / s * 100, fp = f / s * 100, lp = l / s * 100, pp = (f + l) / s * 100;
+      set("profit", money(profit));
+      set("margin", pct(m));
+      set("foodPct", pct(fp));
+      set("laborPct", pct(lp));
+      set("primePct", pct(pp));
+      let msg;
+      if (m < 0) msg = "You are losing money. Start with prime cost: food and labor together are " + pct(pp) + " of sales.";
+      else if (m < 3) msg = "Your margin is below the typical 3–5% for U.S. restaurants.";
+      else if (m <= 10) msg = "Your margin is in a healthy range for a U.S. restaurant.";
+      else msg = "Your margin is strong — above 10% is well ahead of the typical U.S. restaurant.";
+      if (m >= 0 && pp > 65) msg += " Prime cost is above 65%, which is the first place to look for savings.";
+      set("verdict", msg);
+    }
+    calc();
+  </script>
+</body>
+</html>
