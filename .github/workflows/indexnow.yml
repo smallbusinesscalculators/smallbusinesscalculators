@@ -1,0 +1,58 @@
+name: IndexNow
+
+# Tells Bing (and other IndexNow search engines) which pages changed,
+# so they are re-crawled within hours instead of weeks.
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Submit every URL in sitemap.xml'
+        type: boolean
+        default: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Collect URLs
+        id: urls
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > urls.txt
+          else
+            git diff --name-only HEAD^ HEAD -- '*.html' \
+              | grep -v '/' \
+              | sed 's#^index\.html$##' \
+              | sed 's#^#https://smallbusinesscalculators.com/#' > urls.txt
+          fi
+          cat urls.txt
+          echo "count=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for Vercel deploy
+        if: steps.urls.outputs.count != '0'
+        run: sleep 120
+
+      - name: Submit to IndexNow
+        if: steps.urls.outputs.count != '0'
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          urls = [u.strip() for u in open("urls.txt") if u.strip()]
+          body = json.dumps({
+              "host": "smallbusinesscalculators.com",
+              "key": "f88947aa17c57ec1f6922ec1ab65a328",
+              "keyLocation": "https://smallbusinesscalculators.com/f88947aa17c57ec1f6922ec1ab65a328.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print("IndexNow response:", r.status, "for", len(urls), "URLs")
+          PY
