@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -321,11 +324,6 @@
           Turn your job costs into a <strong>bid price</strong> that really covers your <strong>overhead</strong>
           and leaves the <strong>profit</strong> you planned. For U.S. general contractors, remodelers, builders and trades.
         </p>
-
-        <p>
-          The calculator is pre-filled with a $28,000 remodeling job, 15% overhead and a 10% profit goal.
-          The bid is rounded up to the next $100.
-        </p>
       </header>
 
       <main>
@@ -386,6 +384,14 @@
 
             <div class="note">The last line shows the classic mistake: adding overhead % + profit % as a markup on cost. Because those percentages are of revenue, a plain markup leaves you short.</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a $28,000 remodeling job, 15% overhead and a 10% profit goal.
+          The bid is rounded up to the next $100.
+        </p>
         </section>
 
         <section class="section">
@@ -582,5 +588,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

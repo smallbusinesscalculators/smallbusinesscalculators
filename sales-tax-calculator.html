@@ -44,7 +44,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -104,19 +107,11 @@
       <header class="section">
         <h1>Sales Tax Calculator</h1>
         <p class="lead">Add tax to a base amount and instantly see your total price and tax amount.</p>
-        <p>Use this calculator to quickly estimate tax-inclusive prices for invoices, quotes, and customer receipts.</p>
       </header>
 
-          <p>
-            Keep tax-inclusive pricing profitable by pairing this tool with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
-            the <a href="/markup-calculator.html">markup calculator</a>,
-            and the <a href="/discount-calculator.html">discount calculator</a>.
-          </p>
+          
 
-          <p>
-            Use the <a href="/break-even-calculator.html">break-even calculator</a> for volume planning,
-            then review the <a href="/sales-tax-discount-order-of-operations.html">sales tax + discount order guide</a> for accurate checkout logic.
-          </p>
+          
       <main>
         <section class="calc-grid" aria-label="Sales tax calculator">
           <div class="calc-card">
@@ -149,6 +144,20 @@
               <div id="taxAmount" class="result-value">—</div>
             </div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>Use this calculator to quickly estimate tax-inclusive prices for invoices, quotes, and customer receipts.</p>
+          <p>
+            Keep tax-inclusive pricing profitable by pairing this tool with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
+            the <a href="/markup-calculator.html">markup calculator</a>,
+            and the <a href="/discount-calculator.html">discount calculator</a>.
+          </p>
+          <p>
+            Use the <a href="/break-even-calculator.html">break-even calculator</a> for volume planning,
+            then review the <a href="/sales-tax-discount-order-of-operations.html">sales tax + discount order guide</a> for accurate checkout logic.
+          </p>
         </section>
 
         <section class="section" aria-labelledby="sales-tax-guide-heading">
@@ -326,5 +335,6 @@
     })();
   </script>
 
+  <script src="/nav.js" defer></script>
 </body>
 </html>

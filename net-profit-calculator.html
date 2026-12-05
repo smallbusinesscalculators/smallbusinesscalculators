@@ -248,7 +248,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -313,31 +316,11 @@
           Use this free net profit calculator to calculate <strong>net income</strong> and <strong>net profit margin</strong>
           from total revenue and total expenses.
         </p>
-
-        <p>
-          Net profit is one of the most important business metrics because it shows how much money is left after all expenses have been paid.
-          This includes overhead, operating expenses, taxes, interest, and other costs. If needed, review the
-          <a href="/gross-margin-vs-net-margin.html">difference between gross and net margin</a> to put net results in context.
-        </p>
-
-        <p>
-          If you also want to review gross profit, pricing, or break-even performance, see the
-          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>,
-          <a href="/break-even-calculator.html">Break-Even Calculator</a>, and
-          <a href="/roi-calculator.html">ROI Calculator</a>.
-        </p>
       </header>
 
-          <p>
-            Turn net income insights into action with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
-            the <a href="/markup-calculator.html">markup calculator</a>,
-            and the <a href="/break-even-calculator.html">break-even calculator</a>.
-          </p>
+          
 
-          <p>
-            For promotions and tax effects, use the <a href="/discount-calculator.html">discount calculator</a>
-            and the <a href="/sales-tax-calculator.html">sales tax calculator</a>.
-          </p>
+          
       <main>
 
         <section class="calc-grid" aria-label="Net profit calculator">
@@ -375,6 +358,30 @@
               <div class="result-value" id="margin">—</div>
             </div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          Net profit is one of the most important business metrics because it shows how much money is left after all expenses have been paid.
+          This includes overhead, operating expenses, taxes, interest, and other costs. If needed, review the
+          <a href="/gross-margin-vs-net-margin.html">difference between gross and net margin</a> to put net results in context.
+        </p>
+          <p>
+          If you also want to review gross profit, pricing, or break-even performance, see the
+          <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>,
+          <a href="/break-even-calculator.html">Break-Even Calculator</a>, and
+          <a href="/roi-calculator.html">ROI Calculator</a>.
+        </p>
+          <p>
+            Turn net income insights into action with the <a href="/profit-margin-calculator.html">profit margin calculator</a>,
+            the <a href="/markup-calculator.html">markup calculator</a>,
+            and the <a href="/break-even-calculator.html">break-even calculator</a>.
+          </p>
+          <p>
+            For promotions and tax effects, use the <a href="/discount-calculator.html">discount calculator</a>
+            and the <a href="/sales-tax-calculator.html">sales tax calculator</a>.
+          </p>
         </section>
 
         <section class="section">
@@ -627,5 +634,6 @@
     })();
   </script>
 
+  <script src="/nav.js" defer></script>
 </body>
 </html>

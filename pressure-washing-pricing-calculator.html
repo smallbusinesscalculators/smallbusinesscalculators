@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -321,10 +324,6 @@
           Work out <strong>how much to charge for pressure washing</strong> a house, driveway, deck or patio.
           It's based on the area, your wash speed, labor, chemicals and equipment, plus the
           <strong>profit margin</strong> you want. Built for U.S. pressure washing businesses.
-        </p>
-
-        <p>
-          The calculator is pre-filled with a house wash of 2,000 sq ft of siding. Prices are rounded up to the next $5.
         </p>
       </header>
 
@@ -396,6 +395,13 @@
 
             <div class="note" id="verdict">—</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a house wash of 2,000 sq ft of siding. Prices are rounded up to the next $5.
+        </p>
         </section>
 
         <section class="section">
@@ -592,5 +598,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>

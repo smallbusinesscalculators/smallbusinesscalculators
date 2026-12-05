@@ -256,7 +256,10 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="brand">SmallBusinessCalculators</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/">Home</a>
 
         <div class="nav-item nav-dropdown">
@@ -322,10 +325,6 @@
           ingredients, packaging, your time and overhead, plus the <strong>profit margin</strong> you want.
           For home bakers, cottage food businesses and small bakeries in the U.S.
         </p>
-
-        <p>
-          The calculator is pre-filled with a batch of 12 cupcakes. Prices are rounded up to the next $0.25.
-        </p>
       </header>
 
       <main>
@@ -390,6 +389,13 @@
 
             <div class="note">The quick check is the common "price factor" shortcut for a 30% ingredient cost. It ignores labor, so trust the full price above.</div>
           </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with a batch of 12 cupcakes. Prices are rounded up to the next $0.25.
+        </p>
         </section>
 
         <section class="section">
@@ -567,5 +573,6 @@
     }
     calc();
   </script>
+  <script src="/nav.js" defer></script>
 </body>
 </html>
