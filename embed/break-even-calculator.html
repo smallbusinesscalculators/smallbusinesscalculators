@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Break-Even Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/break-even-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Break-Even Calculator</p>
+    <section class="calc-grid" aria-label="Break-even calculator">
+          <div class="calc-card">
+            <h2>Enter Your Numbers</h2>
+
+            <label for="fixed" class="field-label">Fixed Costs</label>
+            <input type="number" id="fixed" inputmode="decimal" placeholder="e.g. 2000" />
+            <div class="field-hint">Costs that do not change with sales volume, such as rent, insurance, and software.</div>
+
+            <label for="price" class="field-label">Price per Unit</label>
+            <input type="number" id="price" inputmode="decimal" placeholder="e.g. 100" />
+            <div class="field-hint">The amount you charge per product, service, or sale.</div>
+
+            <label for="variable" class="field-label">Variable Cost per Unit</label>
+            <input type="number" id="variable" inputmode="decimal" placeholder="e.g. 60" />
+            <div class="field-hint">Costs that increase with each sale, such as materials, packaging, shipping, or fees.</div>
+
+            <div class="btnrow">
+              <button type="button" onclick="calc()">Calculate</button>
+              <button type="button" class="secondary-btn" onclick="resetCalc()">Reset</button>
+            </div>
+
+            <div class="note">
+              If your <strong>price per unit is equal to or lower than your variable cost per unit</strong>,
+              you cannot break even. You need a positive contribution margin first.
+            </div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Contribution Margin (per unit)</div>
+              <div class="result-value" id="cm">—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Break-Even Units</div>
+              <div class="result-value" id="units" data-primary>—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Break-Even Revenue</div>
+              <div class="result-value" id="revenue">—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Contribution Margin %</div>
+              <div class="result-value" id="cmp">—</div>
+            </div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/break-even-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function ok(x) {
+      return typeof x === "number" && isFinite(x);
+    }
+
+    function fmtMoney(x) {
+      if (!isFinite(x)) return "—";
+      return x.toLocaleString(undefined, {
+        style: "currency",
+        currency: "USD",
+        maximumFractionDigits: 2
+      });
+    }
+
+    function fmtNumber(x) {
+      if (!isFinite(x)) return "—";
+      return x.toLocaleString(undefined, {
+        maximumFractionDigits: 2
+      });
+    }
+
+    function calc() {
+      const fixed = parseFloat(document.getElementById("fixed").value);
+      const price = parseFloat(document.getElementById("price").value);
+      const variable = parseFloat(document.getElementById("variable").value);
+
+      if (!ok(fixed) || fixed < 0 || !ok(price) || price < 0 || !ok(variable) || variable < 0) {
+        alert("Please enter valid numbers (no negatives).");
+        return;
+      }
+
+      const contributionMargin = price - variable;
+
+      if (contributionMargin <= 0) {
+        document.getElementById("cm").innerText = fmtMoney(contributionMargin);
+        document.getElementById("units").innerText = "Not possible";
+        document.getElementById("revenue").innerText = "Not possible";
+        document.getElementById("cmp").innerText = "—";
+        return;
+      }
+
+      const breakEvenUnits = fixed / contributionMargin;
+      const breakEvenRevenue = breakEvenUnits * price;
+      const contributionMarginPct = price === 0 ? 0 : (contributionMargin / price) * 100;
+
+      document.getElementById("cm").innerText = fmtMoney(contributionMargin);
+      document.getElementById("units").innerText = fmtNumber(breakEvenUnits);
+      document.getElementById("revenue").innerText = fmtMoney(breakEvenRevenue);
+      document.getElementById("cmp").innerText = contributionMarginPct.toFixed(2) + " %";
+    }
+
+    function resetCalc() {
+      document.getElementById("fixed").value = "";
+      document.getElementById("price").value = "";
+      document.getElementById("variable").value = "";
+      document.getElementById("cm").innerText = "—";
+      document.getElementById("units").innerText = "—";
+      document.getElementById("revenue").innerText = "—";
+      document.getElementById("cmp").innerText = "—";
+    }
+
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Freelance Hourly Rate Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/freelance-hourly-rate-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Freelance Hourly Rate Calculator</p>
+    <section class="calc-grid" aria-label="Freelance hourly rate calculator">
+          <div class="calc-card">
+            <h2>Your Numbers (USD per year)</h2>
+
+            <label for="income" class="field-label">Take-Home Income Goal</label>
+            <input type="number" id="income" inputmode="decimal" value="80000" oninput="calc()" />
+            <div class="field-hint">What you want to keep each year after taxes and costs.</div>
+
+            <label for="benefits" class="field-label">Health Insurance &amp; Retirement</label>
+            <input type="number" id="benefits" inputmode="decimal" value="9000" oninput="calc()" />
+            <div class="field-hint">Benefits an employer would normally pay for: health insurance premiums, 401(k)/IRA savings.</div>
+
+            <label for="expenses" class="field-label">Business Expenses</label>
+            <input type="number" id="expenses" inputmode="decimal" value="6000" oninput="calc()" />
+            <div class="field-hint">Software, equipment, insurance, accounting, marketing, home office, co-working.</div>
+
+            <label for="tax" class="field-label">Tax Reserve (% of profit)</label>
+            <input type="number" id="tax" inputmode="decimal" value="30" oninput="calc()" />
+            <div class="field-hint">Self-employment tax (15.3%) plus federal and state income tax. 25–35% is a common planning range.</div>
+
+            <label for="hours" class="field-label">Billable Hours per Week</label>
+            <input type="number" id="hours" inputmode="decimal" value="25" oninput="calc()" />
+            <div class="field-hint">Hours you can actually invoice. Admin, sales and email are not billable.</div>
+
+            <label for="weeks" class="field-label">Working Weeks per Year</label>
+            <input type="number" id="weeks" inputmode="decimal" value="46" oninput="calc()" />
+            <div class="field-hint">52 minus vacation, holidays and sick days.</div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Minimum Hourly Rate</div>
+              <div class="result-value" id="rate">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Day Rate (8 hours)</div>
+              <div class="result-value" id="day">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Billable Hours per Year</div>
+              <div class="result-value" id="billable">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Revenue You Need per Year</div>
+              <div class="result-value" id="revenue">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Set Aside for Taxes</div>
+              <div class="result-value" id="taxes">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Rate if You Assumed 2,080 Hours</div>
+              <div class="result-value" id="naive">—</div>
+            </div>
+
+            <div class="note">The last line shows the common mistake: dividing by a full-time employee's 2,080 hours instead of your real billable hours.</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/freelance-hourly-rate-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const inc = num("income"), ben = num("benefits"), exp = num("expenses"), tax = num("tax"), h = num("hours"), w = num("weeks");
+      const ids = ["rate", "day", "billable", "revenue", "taxes", "naive"];
+      if (![inc, ben, exp, tax, h, w].every(ok) || tax >= 100 || h === 0 || w === 0) { ids.forEach(id => set(id, "—")); return; }
+      const profit = (inc + ben) / (1 - tax / 100);
+      const revenue = profit + exp;
+      const hrs = h * w;
+      const rate = Math.ceil(revenue / hrs - 1e-9);
+      set("rate", money(rate));
+      set("day", money(rate * 8));
+      set("billable", hrs.toLocaleString("en-US"));
+      set("revenue", money(Math.ceil(revenue)));
+      set("taxes", money(Math.ceil(profit * tax / 100)));
+      set("naive", money(Math.ceil(revenue / 2080 - 1e-9)));
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

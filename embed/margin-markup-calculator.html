@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Margin vs Markup Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/margin-markup-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+      margin-bottom: 0;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .result-box {
+      margin-top: 20px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fafafa;
+      line-height: 1.7;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Margin vs Markup Calculator</p>
+    <section class="calc-grid" aria-label="Margin vs markup calculator">
+          <div class="calc-card">
+            <h2>Convert Your Percentage</h2>
+
+            <label for="conversionType" class="field-label">Choose Conversion</label>
+            <select id="conversionType">
+              <option value="marginToMarkup">Margin % → Markup %</option>
+              <option value="markupToMargin">Markup % → Margin %</option>
+            </select>
+
+            <label for="percentInput" class="field-label" style="margin-top: 16px;">Enter Percentage</label>
+            <input type="number" id="percentInput" placeholder="e.g. 40" step="0.01" inputmode="decimal" />
+            <p class="field-hint">Enter the margin percentage or markup percentage you want to convert.</p>
+
+            <div class="btnrow">
+              <button type="button" id="calculateBtn">Calculate</button>
+            </div>
+
+            <div id="result" class="result-box" aria-live="polite">
+              <p>Enter a value and click Calculate.</p>
+            </div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Why This Matters</h2>
+            <p>
+              Many small business owners mix up margin and markup when setting prices.
+              That can lead to lower profits than expected.
+            </p>
+
+            <p>
+              For example, a <strong>40% margin</strong> is not the same as a <strong>40% markup</strong>.
+              A 40% margin actually equals a 66.67% markup.
+            </p>
+
+            <p>
+              Understanding the difference helps you quote correctly, protect profitability, and avoid pricing errors.
+            </p>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/margin-markup-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    const conversionType = document.getElementById("conversionType");
+    const percentInput = document.getElementById("percentInput");
+    const calculateBtn = document.getElementById("calculateBtn");
+    const result = document.getElementById("result");
+
+    function formatPercent(value) {
+      return Number(value).toFixed(2).replace(/\.00$/, "") + "%";
+    }
+
+    function calculateConversion() {
+      const input = parseFloat(percentInput.value);
+
+      if (isNaN(input)) {
+        result.innerHTML = "<p>Please enter a valid percentage.</p>";
+        return;
+      }
+
+      if (conversionType.value === "marginToMarkup") {
+        if (input < 0 || input >= 100) {
+          result.innerHTML = "<p>Margin must be between 0 and less than 100%.</p>";
+          return;
+        }
+
+        const markup = (input / (100 - input)) * 100;
+
+        result.innerHTML = `
+          <p><strong>Entered margin:</strong> ${formatPercent(input)}</p>
+          <p><strong>Equivalent markup:</strong> ${formatPercent(markup)}</p>
+        `;
+      } else {
+        if (input < 0) {
+          result.innerHTML = "<p>Markup cannot be negative.</p>";
+          return;
+        }
+
+        const margin = (input / (100 + input)) * 100;
+
+        result.innerHTML = `
+          <p><strong>Entered markup:</strong> ${formatPercent(input)}</p>
+          <p><strong>Equivalent margin:</strong> ${formatPercent(margin)}</p>
+        `;
+      }
+    }
+
+    calculateBtn.addEventListener("click", calculateConversion);
+
+    percentInput.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        calculateConversion();
+      }
+    });
+
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>
