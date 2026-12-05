@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Painting Estimate Calculator: Price a Paint Job From Production Rates</title>
+  <meta name="description" content="Free painting estimate calculator for U.S. painters. Price interior or exterior jobs from area, coats, production rate, labor, paint, overhead and profit." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/painting-estimate-calculator.html" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Painting Estimate Calculator: Price a Paint Job From Production Rates" />
+  <meta property="og:description" content="Free painting estimate calculator for U.S. painters. Price interior or exterior jobs from area, coats, production rate, labor, paint, overhead and profit." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/painting-estimate-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Painting Estimate Calculator: Price a Paint Job From Production Rates" />
+  <meta name="twitter:description" content="Free painting estimate calculator for U.S. painters. Price interior or exterior jobs from area, coats, production rate, labor, paint, overhead and profit." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/painting-estimate-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Painting Estimate Calculator",
+  "url": "https://smallbusinesscalculators.com/painting-estimate-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you estimate a painting job?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure the paintable area, multiply by the number of coats and divide by your production rate to get labor hours. Add prep time, price the hours at your burdened labor cost, add paint and sundries, then divide by (1 minus overhead % and profit %)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much should I charge per square foot for painting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the U.S., interior painting typically runs $2–$6 per square foot of floor area and exterior $1.50–$4. Your own price should come from your production rate and costs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a painting production rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's how many square feet one painter covers in an hour for one coat. About 150–200 sq ft per hour on smooth drywall is a common starting point; track your own crew's numbers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much should a painting contractor add for overhead and profit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your real overhead. Many contractors plan 15–25% for overhead and 10–20% for profit as shares of the price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much paint do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the area times the number of coats by the coverage on the can, often about 350 sq ft per gallon, and round up to whole gallons."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Painting Estimate Calculator",
+      "item": "https://smallbusinesscalculators.com/painting-estimate-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="SmallBusinessCalculators home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#15803d"/><rect x="7" y="17" width="4.5" height="8" rx="1.2" fill="#fff"/><rect x="13.75" y="12.5" width="4.5" height="12.5" rx="1.2" fill="#fff"/><rect x="20.5" y="7" width="4.5" height="18" rx="1.2" fill="#fff"/></svg><span>SmallBusiness<span class="brand-accent">Calculators</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+            <a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin</a>
+            <a href="/food-truck-break-even-calculator.html">Food Truck Break-Even</a>
+            <a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate</a>
+            <a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing</a>
+            <a href="/lawn-mowing-pricing-calculator.html">Lawn Mowing Pricing</a>
+            <a href="/bakery-pricing-calculator.html">Bakery Pricing</a>
+            <a href="/contractor-markup-calculator.html">Contractor Markup</a>
+            <a href="/hair-salon-pricing-calculator.html">Hair Salon Pricing</a>
+            <a href="/catering-pricing-calculator.html">Catering Pricing</a>
+            <a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing</a>
+            <a href="/dog-grooming-pricing-calculator.html">Dog Grooming Pricing</a>
+            <a href="/photography-pricing-calculator.html">Photography Pricing</a>
+            <a href="/painting-estimate-calculator.html">Painting Estimate</a>
+            <a href="/food-cost-percentage-calculator.html">Food Cost Percentage</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Painting Estimate Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Painting Estimate Calculator</h1>
+
+        <p class="lead">
+          Price a <strong>painting job</strong> the way estimators do: paintable area, coats and your crew's
+          <strong>production rate</strong> give the labor hours, then paint, overhead and <strong>profit</strong> are added.
+          For U.S. painting contractors, interior or exterior.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Painting estimate calculator">
+          <div class="calc-card">
+            <h2>The Job</h2>
+
+            <label for="area" class="field-label">Paintable Area (sq ft)</label>
+            <input type="number" id="area" inputmode="decimal" value="1200" oninput="calc()" />
+            <div class="field-hint">Wall length × height for every wall, minus large windows and doors. Add ceilings if they're included.</div>
+
+            <label for="coats" class="field-label">Number of Coats</label>
+            <input type="number" id="coats" inputmode="decimal" value="2" oninput="calc()" />
+
+            <label for="rate" class="field-label">Production Rate (sq ft per painter-hour, per coat)</label>
+            <input type="number" id="rate" inputmode="decimal" value="150" oninput="calc()" />
+            <div class="field-hint">About 150–200 on smooth drywall. Use a lower number for trim, texture or cut-in heavy rooms.</div>
+
+            <label for="prep" class="field-label">Prep &amp; Cleanup Hours</label>
+            <input type="number" id="prep" inputmode="decimal" value="4" oninput="calc()" />
+            <div class="field-hint">Moving furniture, masking, patching, sanding and cleanup.</div>
+
+            <label for="labor" class="field-label">Labor Cost per Hour (burdened)</label>
+            <input type="number" id="labor" inputmode="decimal" value="35" oninput="calc()" />
+            <div class="field-hint">Wage plus payroll taxes, workers' comp and benefits, often 25–40% on top of the wage.</div>
+
+            <label for="cover" class="field-label">Paint Coverage (sq ft per gallon)</label>
+            <input type="number" id="cover" inputmode="decimal" value="350" oninput="calc()" />
+
+            <label for="gal" class="field-label">Paint Price per Gallon</label>
+            <input type="number" id="gal" inputmode="decimal" value="45" oninput="calc()" />
+
+            <label for="sund" class="field-label">Sundries (tape, plastic, caulk, rollers)</label>
+            <input type="number" id="sund" inputmode="decimal" value="60" oninput="calc()" />
+
+            <label for="ovh" class="field-label">Overhead (% of price)</label>
+            <input type="number" id="ovh" inputmode="decimal" value="20" oninput="calc()" />
+
+            <label for="pro" class="field-label">Profit (% of price)</label>
+            <input type="number" id="pro" inputmode="decimal" value="15" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Job Price</div>
+              <div class="result-value" id="price">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Labor Hours</div>
+              <div class="result-value" id="hrs">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Gallons of Paint</div>
+              <div class="result-value" id="gals">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Direct Cost (labor + materials)</div>
+              <div class="result-value" id="direct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Net Profit on the Job</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Price per Sq Ft Painted</div>
+              <div class="result-value" id="psf">—</div>
+            </div>
+
+            <div class="note">Gallons are rounded up to whole cans.</div>
+          </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>
+          The calculator is pre-filled with an interior repaint: 1,200 sq ft of walls, two coats. The price is rounded up to the next $50.
+        </p>
+        </section>
+
+        <section class="section">
+          <h2>Painting Estimate Formula</h2>
+          <div class="formula-box">
+            <strong>Labor Hours</strong> = Area × Coats ÷ Production Rate + Prep Hours<br>
+            <strong>Gallons</strong> = Area × Coats ÷ Coverage, rounded up<br>
+            <strong>Direct Cost</strong> = Labor Hours × Labor Cost + Gallons × Paint Price + Sundries<br>
+            <strong>Price</strong> = Direct Cost ÷ (1 − Overhead % − Profit %), rounded up to the next $50
+          </div>
+          <p>
+            Overhead and profit are shares of the price, so you divide rather than add a markup.
+            See the <a href="/contractor-markup-calculator.html">contractor markup calculator</a> for why.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Example: Repainting 1,200 Sq Ft of Walls</h2>
+          <ul>
+            <li><strong>Painting hours:</strong> 1,200 × 2 coats ÷ 150 = 16 hours, plus 4 hours prep = 20 hours</li>
+            <li><strong>Labor:</strong> 20 × $35 = $700</li>
+            <li><strong>Paint:</strong> 2,400 ÷ 350 = 6.9, rounded up to 7 gallons × $45 = $315</li>
+            <li><strong>Sundries:</strong> $60</li>
+            <li><strong>Direct cost:</strong> $1,075</li>
+            <li><strong>Price with 20% overhead and 15% profit:</strong> $1,075 ÷ 0.65 = $1,654, rounded up to <strong>$1,700</strong></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Typical U.S. Painting Prices</h2>
+          <div class="article-table-wrap">
+            <table>
+              <thead><tr><th>Job</th><th>Typical price</th></tr></thead>
+              <tbody>
+                <tr><td>Interior, per sq ft of floor area</td><td>$2–$6</td></tr>
+                <tr><td>Exterior, per sq ft</td><td>$1.50–$4</td></tr>
+                <tr><td>Interior, per room</td><td>$400–$1,200</td></tr>
+                <tr><td>Interior of a 1,500–2,000 sq ft home</td><td>$3,000–$8,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Published per-sq-ft prices usually refer to the floor area of the space, not the wall area this calculator uses,
+            so compare totals per room or per home.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Tips for Estimating Painting Jobs</h2>
+          <ul>
+            <li><strong>Track your own production rates:</strong> they are the number your whole estimate depends on.</li>
+            <li><strong>Price prep separately:</strong> drywall repairs and heavy sanding should never be hidden in the base rate.</li>
+            <li><strong>Walk the job:</strong> high ceilings, dark color changes and lots of trim all slow a crew down.</li>
+            <li><strong>Charge for color changes:</strong> going from dark to light often needs a primer coat.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/contractor-markup-calculator.html">Contractor Markup Calculator</a></li>
+            <li><a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing Calculator</a></li>
+            <li><a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing Calculator</a></li>
+            <li><a href="/break-even-calculator.html">Break-Even Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How do you estimate a painting job?</h3>
+            <p>Measure the paintable area, multiply by the number of coats and divide by your production rate to get labor hours. Add prep time, price the hours at your burdened labor cost, add paint and sundries, then divide by (1 minus overhead % and profit %).</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much should I charge per square foot for painting?</h3>
+            <p>In the U.S., interior painting typically runs $2–$6 per square foot of floor area and exterior $1.50–$4. Your own price should come from your production rate and costs.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a painting production rate?</h3>
+            <p>It's how many square feet one painter covers in an hour for one coat. About 150–200 sq ft per hour on smooth drywall is a common starting point; track your own crew's numbers.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much should a painting contractor add for overhead and profit?</h3>
+            <p>It depends on your real overhead. Many contractors plan 15–25% for overhead and 10–20% for profit as shares of the price.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much paint do I need?</h3>
+            <p>Divide the area times the number of coats by the coverage on the can, often about 350 sq ft per gallon, and round up to whole gallons.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://www.housecallpro.com/resources/painting-price-guide/" rel="nofollow noopener" target="_blank">Housecall Pro: Painting price guide 2026</a></li>
+            <li><a href="https://getjobber.com/academy/painting/how-to-estimate-a-painting-job/" rel="nofollow noopener" target="_blank">Jobber: How to estimate a painting job</a></li>
+            <li><a href="https://compositepaint.com/learn/how-to-estimate-a-paint-job/" rel="nofollow noopener" target="_blank">Composite Paint: How to estimate a paint job</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const a = num("area"), c = num("coats"), r = num("rate"), pr = num("prep"), l = num("labor"), cv = num("cover"),
+            g = num("gal"), s = num("sund"), o = num("ovh"), p = num("pro");
+      const ids = ["price", "hrs", "gals", "direct", "profit", "psf"];
+      if (![a, c, r, pr, l, cv, g, s, o, p].every(ok) || a === 0 || r === 0 || cv === 0 || o + p >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const hrs = a * c / r + pr;
+      const gals = Math.ceil(a * c / cv - 1e-9);
+      const direct = hrs * l + gals * g + s;
+      const price = Math.ceil(direct / (1 - (o + p) / 100) / 50 - 1e-9) * 50;
+      set("price", money(price));
+      set("hrs", hrs.toFixed(1));
+      set("gals", gals.toString());
+      set("direct", usd(direct));
+      set("profit", money(price - direct - price * o / 100));
+      set("psf", usd(price / a));
+    }
+    calc();
+  </script>
+  <script src="/nav.js" defer></script>
+  <script src="/results-bar.js" defer></script>
+</body>
+</html>
