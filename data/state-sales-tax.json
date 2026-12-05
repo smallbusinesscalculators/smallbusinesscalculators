@@ -1,0 +1,537 @@
+{
+  "verified": "2026-12-05",
+  "rates_as_of": "2026-07-01",
+  "sources": {
+    "primary": {
+      "name": "Tax Foundation, State and Local Sales Tax Rates, Midyear 2026",
+      "url": "https://taxfoundation.org/data/all/state/2026-sales-tax-rates-midyear/"
+    },
+    "secondary": {
+      "name": "Sales Tax Institute, State Sales Tax Rates",
+      "url": "https://www.salestaxinstitute.com/resources/rates"
+    },
+    "agencies": {
+      "name": "Federation of Tax Administrators, State Tax Agencies",
+      "url": "https://www.taxadmin.org/state-tax-agencies"
+    }
+  },
+  "notes": "statewide_rate = state_rate + mandatory_local_addon (CA 1.25, UT 1.25, VA 1.0). Both sources agreed for all states on the verified date.",
+  "states": [
+    {
+      "name": "Alabama",
+      "slug": "sales-tax-calculator-alabama.html",
+      "state_rate": 4.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.0,
+      "avg_local_rate": 5.46,
+      "avg_combined_rate": 9.46,
+      "schedule": []
+    },
+    {
+      "name": "Alaska",
+      "slug": "sales-tax-calculator-alaska.html",
+      "state_rate": 0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 0.0,
+      "avg_local_rate": 1.82,
+      "avg_combined_rate": 1.82,
+      "schedule": []
+    },
+    {
+      "name": "Arizona",
+      "slug": "sales-tax-calculator-arizona.html",
+      "state_rate": 5.6,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.6,
+      "avg_local_rate": 2.94,
+      "avg_combined_rate": 8.54,
+      "schedule": []
+    },
+    {
+      "name": "Arkansas",
+      "slug": "sales-tax-calculator-arkansas.html",
+      "state_rate": 6.5,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.5,
+      "avg_local_rate": 2.98,
+      "avg_combined_rate": 9.48,
+      "schedule": []
+    },
+    {
+      "name": "California",
+      "slug": "sales-tax-calculator-california.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 1.25,
+      "statewide_rate": 7.25,
+      "avg_local_rate": 1.78,
+      "avg_combined_rate": 9.03,
+      "schedule": []
+    },
+    {
+      "name": "Colorado",
+      "slug": "sales-tax-calculator-colorado.html",
+      "state_rate": 2.9,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 2.9,
+      "avg_local_rate": 4.99,
+      "avg_combined_rate": 7.89,
+      "schedule": []
+    },
+    {
+      "name": "Connecticut",
+      "slug": "sales-tax-calculator-connecticut.html",
+      "state_rate": 6.35,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.35,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 6.35,
+      "schedule": []
+    },
+    {
+      "name": "Delaware",
+      "slug": "sales-tax-calculator-delaware.html",
+      "state_rate": 0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 0.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 0.0,
+      "schedule": []
+    },
+    {
+      "name": "District of Columbia",
+      "slug": "sales-tax-calculator-district-of-columbia.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 6.0,
+      "schedule": [
+        {
+          "effective": "2027-10-01",
+          "statewide_rate": 7.0,
+          "source": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes"
+        }
+      ]
+    },
+    {
+      "name": "Florida",
+      "slug": "sales-tax-calculator-florida.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.98,
+      "avg_combined_rate": 6.98,
+      "schedule": []
+    },
+    {
+      "name": "Georgia",
+      "slug": "sales-tax-calculator-georgia.html",
+      "state_rate": 4.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.0,
+      "avg_local_rate": 3.56,
+      "avg_combined_rate": 7.56,
+      "schedule": []
+    },
+    {
+      "name": "Hawaii",
+      "slug": "sales-tax-calculator-hawaii.html",
+      "state_rate": 4.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.0,
+      "avg_local_rate": 0.5,
+      "avg_combined_rate": 4.5,
+      "schedule": []
+    },
+    {
+      "name": "Idaho",
+      "slug": "sales-tax-calculator-idaho.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.03,
+      "avg_combined_rate": 6.03,
+      "schedule": []
+    },
+    {
+      "name": "Illinois",
+      "slug": "sales-tax-calculator-illinois.html",
+      "state_rate": 6.25,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.25,
+      "avg_local_rate": 2.73,
+      "avg_combined_rate": 8.98,
+      "schedule": []
+    },
+    {
+      "name": "Indiana",
+      "slug": "sales-tax-calculator-indiana.html",
+      "state_rate": 7.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 7.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 7.0,
+      "schedule": []
+    },
+    {
+      "name": "Iowa",
+      "slug": "sales-tax-calculator-iowa.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.94,
+      "avg_combined_rate": 6.94,
+      "schedule": []
+    },
+    {
+      "name": "Kansas",
+      "slug": "sales-tax-calculator-kansas.html",
+      "state_rate": 6.5,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.5,
+      "avg_local_rate": 2.21,
+      "avg_combined_rate": 8.71,
+      "schedule": []
+    },
+    {
+      "name": "Kentucky",
+      "slug": "sales-tax-calculator-kentucky.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 6.0,
+      "schedule": []
+    },
+    {
+      "name": "Louisiana",
+      "slug": "sales-tax-calculator-louisiana.html",
+      "state_rate": 5.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.0,
+      "avg_local_rate": 5.13,
+      "avg_combined_rate": 10.13,
+      "schedule": []
+    },
+    {
+      "name": "Maine",
+      "slug": "sales-tax-calculator-maine.html",
+      "state_rate": 5.5,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.5,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 5.5,
+      "schedule": []
+    },
+    {
+      "name": "Maryland",
+      "slug": "sales-tax-calculator-maryland.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 6.0,
+      "schedule": []
+    },
+    {
+      "name": "Massachusetts",
+      "slug": "sales-tax-calculator-massachusetts.html",
+      "state_rate": 6.25,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.25,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 6.25,
+      "schedule": []
+    },
+    {
+      "name": "Michigan",
+      "slug": "sales-tax-calculator-michigan.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 6.0,
+      "schedule": []
+    },
+    {
+      "name": "Minnesota",
+      "slug": "sales-tax-calculator-minnesota.html",
+      "state_rate": 6.875,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.875,
+      "avg_local_rate": 1.26,
+      "avg_combined_rate": 8.14,
+      "schedule": []
+    },
+    {
+      "name": "Mississippi",
+      "slug": "sales-tax-calculator-mississippi.html",
+      "state_rate": 7.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 7.0,
+      "avg_local_rate": 0.06,
+      "avg_combined_rate": 7.06,
+      "schedule": []
+    },
+    {
+      "name": "Missouri",
+      "slug": "sales-tax-calculator-missouri.html",
+      "state_rate": 4.225,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.225,
+      "avg_local_rate": 4.22,
+      "avg_combined_rate": 8.44,
+      "schedule": []
+    },
+    {
+      "name": "Montana",
+      "slug": "sales-tax-calculator-montana.html",
+      "state_rate": 0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 0.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 0.0,
+      "schedule": []
+    },
+    {
+      "name": "Nebraska",
+      "slug": "sales-tax-calculator-nebraska.html",
+      "state_rate": 5.5,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.5,
+      "avg_local_rate": 1.48,
+      "avg_combined_rate": 6.98,
+      "schedule": []
+    },
+    {
+      "name": "Nevada",
+      "slug": "sales-tax-calculator-nevada.html",
+      "state_rate": 6.85,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.85,
+      "avg_local_rate": 1.39,
+      "avg_combined_rate": 8.24,
+      "schedule": []
+    },
+    {
+      "name": "New Hampshire",
+      "slug": "sales-tax-calculator-new-hampshire.html",
+      "state_rate": 0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 0.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 0.0,
+      "schedule": []
+    },
+    {
+      "name": "New Jersey",
+      "slug": "sales-tax-calculator-new-jersey.html",
+      "state_rate": 6.625,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.625,
+      "avg_local_rate": -0.02,
+      "avg_combined_rate": 6.6,
+      "schedule": []
+    },
+    {
+      "name": "New Mexico",
+      "slug": "sales-tax-calculator-new-mexico.html",
+      "state_rate": 4.875,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.875,
+      "avg_local_rate": 2.8,
+      "avg_combined_rate": 7.68,
+      "schedule": []
+    },
+    {
+      "name": "New York",
+      "slug": "sales-tax-calculator-new-york.html",
+      "state_rate": 4.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.0,
+      "avg_local_rate": 4.54,
+      "avg_combined_rate": 8.54,
+      "schedule": []
+    },
+    {
+      "name": "North Carolina",
+      "slug": "sales-tax-calculator-north-carolina.html",
+      "state_rate": 4.75,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.75,
+      "avg_local_rate": 2.35,
+      "avg_combined_rate": 7.1,
+      "schedule": []
+    },
+    {
+      "name": "North Dakota",
+      "slug": "sales-tax-calculator-north-dakota.html",
+      "state_rate": 5.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.0,
+      "avg_local_rate": 2.09,
+      "avg_combined_rate": 7.09,
+      "schedule": []
+    },
+    {
+      "name": "Ohio",
+      "slug": "sales-tax-calculator-ohio.html",
+      "state_rate": 5.75,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.75,
+      "avg_local_rate": 1.54,
+      "avg_combined_rate": 7.29,
+      "schedule": []
+    },
+    {
+      "name": "Oklahoma",
+      "slug": "sales-tax-calculator-oklahoma.html",
+      "state_rate": 4.5,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.5,
+      "avg_local_rate": 4.56,
+      "avg_combined_rate": 9.06,
+      "schedule": []
+    },
+    {
+      "name": "Oregon",
+      "slug": "sales-tax-calculator-oregon.html",
+      "state_rate": 0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 0.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 0.0,
+      "schedule": []
+    },
+    {
+      "name": "Pennsylvania",
+      "slug": "sales-tax-calculator-pennsylvania.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.34,
+      "avg_combined_rate": 6.34,
+      "schedule": []
+    },
+    {
+      "name": "Rhode Island",
+      "slug": "sales-tax-calculator-rhode-island.html",
+      "state_rate": 7.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 7.0,
+      "avg_local_rate": 0.0,
+      "avg_combined_rate": 7.0,
+      "schedule": []
+    },
+    {
+      "name": "South Carolina",
+      "slug": "sales-tax-calculator-south-carolina.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 1.49,
+      "avg_combined_rate": 7.49,
+      "schedule": []
+    },
+    {
+      "name": "South Dakota",
+      "slug": "sales-tax-calculator-south-dakota.html",
+      "state_rate": 4.2,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.2,
+      "avg_local_rate": 1.91,
+      "avg_combined_rate": 6.11,
+      "schedule": []
+    },
+    {
+      "name": "Tennessee",
+      "slug": "sales-tax-calculator-tennessee.html",
+      "state_rate": 7.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 7.0,
+      "avg_local_rate": 2.61,
+      "avg_combined_rate": 9.61,
+      "schedule": []
+    },
+    {
+      "name": "Texas",
+      "slug": "sales-tax-calculator-texas.html",
+      "state_rate": 6.25,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.25,
+      "avg_local_rate": 1.95,
+      "avg_combined_rate": 8.2,
+      "schedule": []
+    },
+    {
+      "name": "Utah",
+      "slug": "sales-tax-calculator-utah.html",
+      "state_rate": 4.85,
+      "mandatory_local_addon": 1.25,
+      "statewide_rate": 6.1,
+      "avg_local_rate": 1.32,
+      "avg_combined_rate": 7.42,
+      "schedule": []
+    },
+    {
+      "name": "Vermont",
+      "slug": "sales-tax-calculator-vermont.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.43,
+      "avg_combined_rate": 6.43,
+      "schedule": []
+    },
+    {
+      "name": "Virginia",
+      "slug": "sales-tax-calculator-virginia.html",
+      "state_rate": 4.3,
+      "mandatory_local_addon": 1.0,
+      "statewide_rate": 5.3,
+      "avg_local_rate": 0.47,
+      "avg_combined_rate": 5.77,
+      "schedule": []
+    },
+    {
+      "name": "Washington",
+      "slug": "sales-tax-calculator-washington.html",
+      "state_rate": 6.5,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.5,
+      "avg_local_rate": 3.07,
+      "avg_combined_rate": 9.57,
+      "schedule": []
+    },
+    {
+      "name": "West Virginia",
+      "slug": "sales-tax-calculator-west-virginia.html",
+      "state_rate": 6.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 6.0,
+      "avg_local_rate": 0.6,
+      "avg_combined_rate": 6.6,
+      "schedule": []
+    },
+    {
+      "name": "Wisconsin",
+      "slug": "sales-tax-calculator-wisconsin.html",
+      "state_rate": 5.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 5.0,
+      "avg_local_rate": 0.72,
+      "avg_combined_rate": 5.72,
+      "schedule": []
+    },
+    {
+      "name": "Wyoming",
+      "slug": "sales-tax-calculator-wyoming.html",
+      "state_rate": 4.0,
+      "mandatory_local_addon": 0.0,
+      "statewide_rate": 4.0,
+      "avg_local_rate": 1.39,
+      "avg_combined_rate": 5.39,
+      "schedule": []
+    }
+  ]
+}
