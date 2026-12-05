@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sales Tax Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/sales-tax-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Sales Tax Calculator</p>
+    <section class="calc-grid" aria-label="Sales tax calculator">
+          <div class="calc-card">
+            <h2>Enter Your Numbers</h2>
+
+            <label for="amount" class="field-label">Amount (Before Tax)</label>
+            <input type="number" id="amount" min="0" step="0.01" placeholder="e.g. 100" />
+            <p class="field-hint">Enter your pre-tax amount.</p>
+
+            <label for="tax" class="field-label">Tax Rate (%)</label>
+            <input type="number" id="tax" min="0" step="0.01" placeholder="e.g. 8.25" />
+            <p class="field-hint">Enter your sales tax percentage.</p>
+
+            <div class="btnrow">
+              <button type="button" onclick="calc()">Calculate</button>
+              <button type="button" class="secondary-btn" onclick="resetCalc()">Reset</button>
+            </div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Total Price (With Tax)</div>
+              <div id="total" class="result-value">—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Tax Amount</div>
+              <div id="taxAmount" class="result-value">—</div>
+            </div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/sales-tax-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function fmtMoney(x) {
+      if (!isFinite(x)) return "—";
+      return x.toLocaleString(undefined, {
+        style: "currency",
+        currency: "USD",
+        maximumFractionDigits: 2
+      });
+    }
+
+    function calc() {
+      const amount = parseFloat(document.getElementById("amount").value);
+      const tax = parseFloat(document.getElementById("tax").value);
+
+      if (!isFinite(amount) || amount < 0 || !isFinite(tax) || tax < 0) {
+        alert("Please enter valid numbers (amount ≥ 0 and tax ≥ 0).");
+        return;
+      }
+
+      const taxAmount = amount * (tax / 100);
+      const total = amount + taxAmount;
+
+      document.getElementById("total").innerText = fmtMoney(total);
+      document.getElementById("taxAmount").innerText = fmtMoney(taxAmount);
+    }
+
+    function resetCalc() {
+      document.getElementById("amount").value = "";
+      document.getElementById("tax").value = "";
+      document.getElementById("total").innerText = "—";
+      document.getElementById("taxAmount").innerText = "—";
+    }
+
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

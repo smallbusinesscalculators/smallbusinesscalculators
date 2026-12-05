@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profit Margin Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/profit-margin-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Profit Margin Calculator</p>
+    <section class="calc-grid" aria-label="Profit margin calculator">
+          <div class="calc-card">
+            <h2>Enter Your Numbers</h2>
+
+            <label for="revenue" class="field-label">Revenue (Selling Price)</label>
+            <input type="number" id="revenue" inputmode="decimal" placeholder="e.g. 100" />
+            <div class="field-hint">Enter the selling price or total revenue for the sale.</div>
+
+            <label for="cost" class="field-label">Cost</label>
+            <input type="number" id="cost" inputmode="decimal" placeholder="e.g. 60" />
+            <div class="field-hint">Enter your cost of goods sold or service cost.</div>
+
+            <div class="btnrow">
+              <button type="button" onclick="calculateProfitMargin()">Calculate</button>
+              <button type="button" class="secondary-btn" onclick="resetCalc()">Reset</button>
+            </div>
+
+            <div class="note">
+              Tip: If you want to start from cost and work out a selling price, try the
+              <a href="/markup-calculator.html">Markup Calculator</a>.
+            </div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Gross Profit</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Profit Margin</div>
+              <div class="result-value" id="margin" data-primary>—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Markup</div>
+              <div class="result-value" id="markup">—</div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-label">Break-Even Price</div>
+              <div class="result-value" id="breakeven">—</div>
+            </div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/profit-margin-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function n(v) {
+      return typeof v === "number" && isFinite(v);
+    }
+
+    function fmtMoney(x) {
+      if (!isFinite(x)) return "—";
+      return x.toLocaleString(undefined, {
+        style: "currency",
+        currency: "USD",
+        maximumFractionDigits: 2
+      });
+    }
+
+    function calculateProfitMargin() {
+      const revenue = parseFloat(document.getElementById("revenue").value);
+      const cost = parseFloat(document.getElementById("cost").value);
+
+      if (!n(revenue) || revenue <= 0 || !n(cost) || cost < 0) {
+        alert("Please enter valid numbers (revenue > 0, cost ≥ 0).");
+        return;
+      }
+
+      const profit = revenue - cost;
+      const marginRate = profit / revenue;
+      const markupRate = cost === 0 ? 0 : profit / cost;
+      const breakeven = cost;
+
+      document.getElementById("profit").innerText = fmtMoney(profit);
+      document.getElementById("margin").innerText = (marginRate * 100).toFixed(2) + " %";
+      document.getElementById("markup").innerText = (markupRate * 100).toFixed(2) + " %";
+      document.getElementById("breakeven").innerText = fmtMoney(breakeven);
+    }
+
+    function resetCalc() {
+      document.getElementById("revenue").value = "";
+      document.getElementById("cost").value = "";
+      document.getElementById("profit").innerText = "—";
+      document.getElementById("margin").innerText = "—";
+      document.getElementById("markup").innerText = "—";
+      document.getElementById("breakeven").innerText = "—";
+    }
+
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dog Grooming Pricing Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/dog-grooming-pricing-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Dog Grooming Pricing Calculator</p>
+    <section class="calc-grid" aria-label="Dog grooming pricing calculator">
+          <div class="calc-card">
+            <h2>The Groom</h2>
+
+            <label for="size" class="field-label">Dog Size</label>
+            <select id="size" onchange="setSize()">
+              <option value="75">Small (under 20 lbs)</option>
+              <option value="90" selected>Medium (20–50 lbs)</option>
+              <option value="120">Large (50–80 lbs)</option>
+              <option value="150">Extra large (80+ lbs)</option>
+            </select>
+
+            <label for="mins" class="field-label">Groom Time (minutes)</label>
+            <input type="number" id="mins" inputmode="decimal" value="90" oninput="calc()" />
+            <div class="field-hint">Bath, dry, haircut, nails and ears for a full groom. Picking a size fills in a typical time; use your own.</div>
+
+            <label for="coat" class="field-label">Coat Condition</label>
+            <select id="coat" onchange="calc()">
+              <option value="1">Normal</option>
+              <option value="1.3">Double coat or doodle (+30% time)</option>
+              <option value="1.5">Matted (+50% time)</option>
+            </select>
+
+            <label for="wage" class="field-label">Groomer Labor Cost per Hour</label>
+            <input type="number" id="wage" inputmode="decimal" value="22" oninput="calc()" />
+            <div class="field-hint">Wage or commission plus payroll taxes. If you groom alone, use what you want to pay yourself.</div>
+
+            <label for="ovh" class="field-label">Overhead per Groom Hour</label>
+            <input type="number" id="ovh" inputmode="decimal" value="18" oninput="calc()" />
+            <div class="field-hint">Rent or van costs, utilities, insurance, software and equipment ÷ booked groom hours per month.</div>
+
+            <label for="supp" class="field-label">Supplies per Groom</label>
+            <input type="number" id="supp" inputmode="decimal" value="4" oninput="calc()" />
+            <div class="field-hint">Shampoo, conditioner, blades, towels and laundry.</div>
+
+            <label for="fees" class="field-label">Card Fees (%)</label>
+            <input type="number" id="fees" inputmode="decimal" value="3" oninput="calc()" />
+
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="25" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Price for This Groom</div>
+              <div class="result-value" id="price">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Groom Time</div>
+              <div class="result-value" id="time">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Cost</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit per Groom</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Effective Rate per Hour</div>
+              <div class="result-value" id="hourly">—</div>
+            </div>
+
+            <div class="note">Run each size and coat type to build your price list. Many groomers then add a $10–$20 surcharge for matting or difficult dogs.</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/dog-grooming-pricing-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function setSize() { document.getElementById("mins").value = document.getElementById("size").value; calc(); }
+    function calc() {
+      const mi = num("mins"), cf = parseFloat(document.getElementById("coat").value), w = num("wage"), o = num("ovh"),
+            s = num("supp"), f = num("fees"), m = num("margin");
+      const ids = ["price", "time", "cost", "profit", "hourly"];
+      if (![mi, w, o, s, f, m].every(ok) || mi === 0 || f + m >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const hrs = mi * cf / 60;
+      const cost = hrs * (w + o) + s;
+      const price = Math.ceil(cost / (1 - (f + m) / 100) / 5 - 1e-9) * 5;
+      set("price", money(price));
+      set("time", Math.round(hrs * 60) + " min");
+      set("cost", usd(cost));
+      set("profit", usd(price - cost - price * f / 100));
+      set("hourly", money(price / hrs));
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

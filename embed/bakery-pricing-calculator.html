@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bakery Pricing Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/bakery-pricing-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Bakery Pricing Calculator</p>
+    <section class="calc-grid" aria-label="Bakery pricing calculator">
+          <div class="calc-card">
+            <h2>One Batch</h2>
+
+            <label for="ingr" class="field-label">Ingredient Cost per Batch</label>
+            <input type="number" id="ingr" inputmode="decimal" value="18" oninput="calc()" />
+            <div class="field-hint">Use prices from your latest receipts, not from memory.</div>
+
+            <label for="yield" class="field-label">Items per Batch</label>
+            <input type="number" id="yield" inputmode="decimal" value="12" oninput="calc()" />
+
+            <label for="pack" class="field-label">Packaging per Item</label>
+            <input type="number" id="pack" inputmode="decimal" value="0.25" oninput="calc()" />
+            <div class="field-hint">Boxes, liners, bags, labels, stickers.</div>
+
+            <label for="mins" class="field-label">Your Active Time per Batch (minutes)</label>
+            <input type="number" id="mins" inputmode="decimal" value="60" oninput="calc()" />
+            <div class="field-hint">Mixing, decorating, packing and cleanup. Not oven time you can walk away from.</div>
+
+            <label for="rate" class="field-label">Hourly Labor Rate</label>
+            <input type="number" id="rate" inputmode="decimal" value="18" oninput="calc()" />
+            <div class="field-hint">What you pay staff, or what you want to pay yourself.</div>
+
+            <label for="ovh" class="field-label">Overhead per Item</label>
+            <input type="number" id="ovh" inputmode="decimal" value="0.30" oninput="calc()" />
+            <div class="field-hint">Utilities, permits, insurance, market fees and equipment divided by items you sell per month.</div>
+
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="35" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Price per Item</div>
+              <div class="result-value" id="price">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Price per Batch</div>
+              <div class="result-value" id="batch">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Cost per Item</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit per Item</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Ingredient Cost % <small>(30% is a common target)</small></div>
+              <div class="result-value" id="foodpct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Quick Check: Ingredients × 3.33</div>
+              <div class="result-value" id="factor">—</div>
+            </div>
+
+            <div class="note">The quick check is the common "price factor" shortcut for a 30% ingredient cost. It ignores labor, so trust the full price above.</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/bakery-pricing-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const ing = num("ingr"), y = num("yield"), pk = num("pack"), mi = num("mins"), r = num("rate"), ov = num("ovh"), m = num("margin");
+      const ids = ["price", "batch", "cost", "profit", "foodpct", "factor"];
+      if (![ing, y, pk, mi, r, ov, m].every(ok) || y === 0 || m >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const ingI = ing / y;
+      const cost = ingI + pk + (mi / 60 * r) / y + ov;
+      const price = Math.ceil(cost / (1 - m / 100) * 4 - 1e-9) / 4;
+      set("price", usd(price));
+      set("batch", usd(price * y));
+      set("cost", usd(cost));
+      set("profit", usd(price - cost));
+      set("foodpct", pct(ingI / price * 100));
+      set("factor", usd(Math.ceil(ingI * 3.33 * 4 - 1e-9) / 4));
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

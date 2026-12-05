@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painting Estimate Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/painting-estimate-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Painting Estimate Calculator</p>
+    <section class="calc-grid" aria-label="Painting estimate calculator">
+          <div class="calc-card">
+            <h2>The Job</h2>
+
+            <label for="area" class="field-label">Paintable Area (sq ft)</label>
+            <input type="number" id="area" inputmode="decimal" value="1200" oninput="calc()" />
+            <div class="field-hint">Wall length × height for every wall, minus large windows and doors. Add ceilings if they're included.</div>
+
+            <label for="coats" class="field-label">Number of Coats</label>
+            <input type="number" id="coats" inputmode="decimal" value="2" oninput="calc()" />
+
+            <label for="rate" class="field-label">Production Rate (sq ft per painter-hour, per coat)</label>
+            <input type="number" id="rate" inputmode="decimal" value="150" oninput="calc()" />
+            <div class="field-hint">About 150–200 on smooth drywall. Use a lower number for trim, texture or cut-in heavy rooms.</div>
+
+            <label for="prep" class="field-label">Prep &amp; Cleanup Hours</label>
+            <input type="number" id="prep" inputmode="decimal" value="4" oninput="calc()" />
+            <div class="field-hint">Moving furniture, masking, patching, sanding and cleanup.</div>
+
+            <label for="labor" class="field-label">Labor Cost per Hour (burdened)</label>
+            <input type="number" id="labor" inputmode="decimal" value="35" oninput="calc()" />
+            <div class="field-hint">Wage plus payroll taxes, workers' comp and benefits, often 25–40% on top of the wage.</div>
+
+            <label for="cover" class="field-label">Paint Coverage (sq ft per gallon)</label>
+            <input type="number" id="cover" inputmode="decimal" value="350" oninput="calc()" />
+
+            <label for="gal" class="field-label">Paint Price per Gallon</label>
+            <input type="number" id="gal" inputmode="decimal" value="45" oninput="calc()" />
+
+            <label for="sund" class="field-label">Sundries (tape, plastic, caulk, rollers)</label>
+            <input type="number" id="sund" inputmode="decimal" value="60" oninput="calc()" />
+
+            <label for="ovh" class="field-label">Overhead (% of price)</label>
+            <input type="number" id="ovh" inputmode="decimal" value="20" oninput="calc()" />
+
+            <label for="pro" class="field-label">Profit (% of price)</label>
+            <input type="number" id="pro" inputmode="decimal" value="15" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Job Price</div>
+              <div class="result-value" id="price">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Labor Hours</div>
+              <div class="result-value" id="hrs">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Gallons of Paint</div>
+              <div class="result-value" id="gals">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Direct Cost (labor + materials)</div>
+              <div class="result-value" id="direct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Net Profit on the Job</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Price per Sq Ft Painted</div>
+              <div class="result-value" id="psf">—</div>
+            </div>
+
+            <div class="note">Gallons are rounded up to whole cans.</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/painting-estimate-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const a = num("area"), c = num("coats"), r = num("rate"), pr = num("prep"), l = num("labor"), cv = num("cover"),
+            g = num("gal"), s = num("sund"), o = num("ovh"), p = num("pro");
+      const ids = ["price", "hrs", "gals", "direct", "profit", "psf"];
+      if (![a, c, r, pr, l, cv, g, s, o, p].every(ok) || a === 0 || r === 0 || cv === 0 || o + p >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const hrs = a * c / r + pr;
+      const gals = Math.ceil(a * c / cv - 1e-9);
+      const direct = hrs * l + gals * g + s;
+      const price = Math.ceil(direct / (1 - (o + p) / 100) / 50 - 1e-9) * 50;
+      set("price", money(price));
+      set("hrs", hrs.toFixed(1));
+      set("gals", gals.toString());
+      set("direct", usd(direct));
+      set("profit", money(price - direct - price * o / 100));
+      set("psf", usd(price / a));
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

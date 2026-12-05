@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pressure Washing Pricing Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/pressure-washing-pricing-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Pressure Washing Pricing Calculator</p>
+    <section class="calc-grid" aria-label="Pressure washing pricing calculator">
+          <div class="calc-card">
+            <h2>The Job</h2>
+
+            <label for="area" class="field-label">Area to Clean (sq ft)</label>
+            <input type="number" id="area" inputmode="decimal" value="2000" oninput="calc()" />
+            <div class="field-hint">For a house: perimeter × wall height. A two-car driveway is often 400–600 sq ft.</div>
+
+            <label for="speed" class="field-label">Sq Ft Cleaned per Hour</label>
+            <input type="number" id="speed" inputmode="decimal" value="1000" oninput="calc()" />
+            <div class="field-hint">Time a few jobs. Flat concrete with a surface cleaner goes much faster than siding.</div>
+
+            <label for="setup" class="field-label">Setup, Travel &amp; Cleanup (minutes)</label>
+            <input type="number" id="setup" inputmode="decimal" value="45" oninput="calc()" />
+
+            <label for="rate" class="field-label">Labor Cost per Hour</label>
+            <input type="number" id="rate" inputmode="decimal" value="25" oninput="calc()" />
+            <div class="field-hint">Wage plus payroll taxes and workers' comp, or what you want to pay yourself.</div>
+
+            <label for="chem" class="field-label">Chemicals per Sq Ft</label>
+            <input type="number" id="chem" inputmode="decimal" value="0.03" oninput="calc()" />
+            <div class="field-hint">Detergent, bleach/SH mix and surfactant.</div>
+
+            <label for="equip" class="field-label">Equipment &amp; Fuel per Wash Hour</label>
+            <input type="number" id="equip" inputmode="decimal" value="10" oninput="calc()" />
+
+            <label for="ovh" class="field-label">Overhead per Job</label>
+            <input type="number" id="ovh" inputmode="decimal" value="25" oninput="calc()" />
+            <div class="field-hint">Insurance, truck, trailer, marketing and software ÷ jobs per month.</div>
+
+            <label for="min" class="field-label">Minimum Job Charge</label>
+            <input type="number" id="min" inputmode="decimal" value="150" oninput="calc()" />
+
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="35" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Price to Quote</div>
+              <div class="result-value" id="price">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Time on the Job</div>
+              <div class="result-value" id="time">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Cost</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit on the Job</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Price per Sq Ft</div>
+              <div class="result-value" id="psf">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Effective Hourly Rate</div>
+              <div class="result-value" id="hourly">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/pressure-washing-pricing-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const a = num("area"), sp = num("speed"), su = num("setup"), r = num("rate"), ch = num("chem"), eq = num("equip"),
+            o = num("ovh"), mn = num("min"), m = num("margin");
+      const ids = ["price", "time", "cost", "profit", "psf", "hourly", "verdict"];
+      if (![a, sp, su, r, ch, eq, o, mn, m].every(ok) || a === 0 || sp === 0 || m >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const wash = a / sp, total = wash + su / 60;
+      const cost = total * r + a * ch + wash * eq + o;
+      const raw = Math.ceil(cost / (1 - m / 100) / 5 - 1e-9) * 5;
+      const price = Math.max(raw, Math.ceil(mn / 5 - 1e-9) * 5);
+      set("price", money(price));
+      const mins = Math.round(total * 60);
+      set("time", Math.floor(mins / 60) + " h " + (mins % 60) + " min");
+      set("cost", usd(cost));
+      set("profit", usd(price - cost));
+      set("psf", "$" + (price / a).toFixed(3));
+      const ph = price / total;
+      set("hourly", money(ph));
+      if (price > raw) { set("verdict", "Your minimum charge sets the price on this small job."); return; }
+      const msg = ph < 60 ? "Your effective rate is below the typical $60–$125 per hour. Check your wash speed and costs."
+        : ph > 125 ? "Your effective rate is above the typical $60–$125 per hour. Make sure local customers will pay it."
+        : "Your effective rate is within the typical U.S. range of $60–$125 per hour.";
+      set("verdict", msg);
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>
