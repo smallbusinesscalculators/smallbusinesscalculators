@@ -5,8 +5,8 @@
   --text: #172033;
   --muted: #5b6475;
   --border: #dbe3ee;
-  --primary: #2563eb;
-  --primary-dark: #1d4ed8;
+  --primary: #15803d;
+  --primary-dark: #166534;
   --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
   --radius: 18px;
   --radius-sm: 12px;
@@ -126,9 +126,9 @@ a:hover {
 
 .nav a:hover {
   color: var(--primary);
-  background: #eff6ff;
-  border-color: #dbe8ff;
-  box-shadow: 0 1px 0 rgba(37, 99, 235, 0.08);
+  background: #f0fdf4;
+  border-color: #dcfce7;
+  box-shadow: 0 1px 0 rgba(21, 128, 61, 0.08);
 }
 
 .nav a:hover::after {
@@ -137,17 +137,17 @@ a:hover {
 }
 
 .nav a:focus-visible {
-  outline: 2px solid rgba(37, 99, 235, 0.3);
+  outline: 2px solid rgba(21, 128, 61, 0.3);
   outline-offset: 1px;
   color: var(--primary);
-  background: #eff6ff;
-  border-color: #dbe8ff;
+  background: #f0fdf4;
+  border-color: #dcfce7;
 }
 
 .nav a:is([aria-current="page"], .is-active) {
   color: var(--primary-dark);
-  background: linear-gradient(180deg, #edf4ff 0%, #e6f0ff 100%);
-  border-color: #c2d9ff;
+  background: linear-gradient(180deg, #ecfdf3 0%, #dcfce7 100%);
+  border-color: #bbf7d0;
 }
 
 .nav a:is([aria-current="page"], .is-active)::after {
@@ -237,7 +237,7 @@ a:hover {
 
 /* HERO / INTRO */
 .wrap > header {
-  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f7fcf9 100%);
   border: 1px solid var(--border);
   border-radius: 24px;
   padding: 40px 28px;
@@ -512,7 +512,7 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 2px solid rgba(37, 99, 235, 0.18);
+  outline: 2px solid rgba(21, 128, 61, 0.18);
   border-color: var(--primary);
 }
 
@@ -836,4 +836,26 @@ button:hover,
     line-height: 1.55;
     margin-bottom: 0;
   }
+}
+
+/* BRAND */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.brand-accent {
+  color: var(--primary);
+}
+
+@media (max-width: 760px) {
+  .brand { font-size: 1.05rem; gap: 8px; }
+  .brand-mark { width: 30px; height: 30px; }
 }
