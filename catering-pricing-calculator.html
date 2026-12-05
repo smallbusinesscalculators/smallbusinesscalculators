@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Catering Pricing Calculator: Price per Person for Any Event</title>
+  <meta name="description" content="Free catering pricing calculator. Get a price per person and total event price from food, supplies, staff, travel and overhead, with typical U.S. catering prices." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/catering-pricing-calculator.html" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Catering Pricing Calculator: Price per Person for Any Event" />
+  <meta property="og:description" content="Free catering pricing calculator. Get a price per person and total event price from food, supplies, staff, travel and overhead, with typical U.S. catering prices." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/catering-pricing-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Catering Pricing Calculator: Price per Person for Any Event" />
+  <meta name="twitter:description" content="Free catering pricing calculator. Get a price per person and total event price from food, supplies, staff, travel and overhead, with typical U.S. catering prices." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/catering-pricing-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Catering Pricing Calculator",
+  "url": "https://smallbusinesscalculators.com/catering-pricing-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much should I charge per person for catering?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add up food, supplies, staff, travel and overhead for the event, divide by (1 minus your target margin), then divide by the number of guests. In the U.S., drop-off catering often runs $12–$20 per person and full plated dinners $50–$125."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What food cost percentage should a caterer aim for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many caterers aim for food cost around 30% of the price, and some target 25–28% for better profit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I price catering for 100 people?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter 100 guests and your costs in the calculator. With $12 of food and supplies per person, 4 staff for 6 hours and $325 of travel and overhead, a 25% margin gives $27.50 per person."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should catering prices include staff?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your price must cover staff either way. Some caterers build labor into the per-person price; others list servers and bartenders as a separate line on the quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What profit margin should a catering business aim for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many owners aim for 15–25% on each event after paying all costs, including their own time. Full-service events can carry higher margins than drop-off orders."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Catering Pricing Calculator",
+      "item": "https://smallbusinesscalculators.com/catering-pricing-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand">SmallBusinessCalculators</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+            <a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin</a>
+            <a href="/food-truck-break-even-calculator.html">Food Truck Break-Even</a>
+            <a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate</a>
+            <a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing</a>
+            <a href="/lawn-mowing-pricing-calculator.html">Lawn Mowing Pricing</a>
+            <a href="/bakery-pricing-calculator.html">Bakery Pricing</a>
+            <a href="/contractor-markup-calculator.html">Contractor Markup</a>
+            <a href="/hair-salon-pricing-calculator.html">Hair Salon Pricing</a>
+            <a href="/catering-pricing-calculator.html">Catering Pricing</a>
+            <a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Catering Pricing Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Catering Pricing Calculator</h1>
+
+        <p class="lead">
+          Quote a catering job with confidence. Enter your food, supplies, staff and travel costs to get a
+          <strong>price per person</strong> and a <strong>total event price</strong> with the
+          <strong>profit margin</strong> you want. Built for U.S. caterers and restaurants that cater.
+        </p>
+
+        <p>
+          The calculator is pre-filled with a 100-guest buffet. The per-person price is rounded up to the next $0.50.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Catering pricing calculator">
+          <div class="calc-card">
+            <h2>The Event</h2>
+
+            <label for="guests" class="field-label">Number of Guests</label>
+            <input type="number" id="guests" inputmode="decimal" value="100" oninput="calc()" />
+
+            <label for="food" class="field-label">Food Cost per Person</label>
+            <input type="number" id="food" inputmode="decimal" value="9" oninput="calc()" />
+            <div class="field-hint">Ingredients for one guest's full menu, from your latest supplier prices.</div>
+
+            <label for="supp" class="field-label">Disposables &amp; Rentals per Person</label>
+            <input type="number" id="supp" inputmode="decimal" value="3" oninput="calc()" />
+            <div class="field-hint">Plates, cutlery, napkins, chafing fuel, linen or china rentals.</div>
+
+            <label for="staff" class="field-label">Staff on the Event</label>
+            <input type="number" id="staff" inputmode="decimal" value="4" oninput="calc()" />
+
+            <label for="hrs" class="field-label">Hours per Staff Member</label>
+            <input type="number" id="hrs" inputmode="decimal" value="6" oninput="calc()" />
+            <div class="field-hint">Prep, travel, setup, service and breakdown.</div>
+
+            <label for="rate" class="field-label">Labor Cost per Hour</label>
+            <input type="number" id="rate" inputmode="decimal" value="22" oninput="calc()" />
+            <div class="field-hint">Wage plus payroll taxes and workers' comp.</div>
+
+            <label for="travel" class="field-label">Delivery &amp; Travel</label>
+            <input type="number" id="travel" inputmode="decimal" value="75" oninput="calc()" />
+
+            <label for="ovh" class="field-label">Overhead per Event</label>
+            <input type="number" id="ovh" inputmode="decimal" value="250" oninput="calc()" />
+            <div class="field-hint">Kitchen rent, insurance, vehicles, software and marketing ÷ events per month.</div>
+
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="25" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Price per Person</div>
+              <div class="result-value" id="pp">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Event Price</div>
+              <div class="result-value" id="total">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Cost</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit on the Event</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Food Cost % <small>(about 30% is typical)</small></div>
+              <div class="result-value" id="foodpct">—</div>
+            </div>
+
+            <div class="note">Sales tax, gratuity and service charges are usually added on top of this price.</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Catering Pricing Formula</h2>
+          <div class="formula-box">
+            <strong>Food &amp; Supplies</strong> = Guests × (Food Cost + Disposables per Person)<br>
+            <strong>Labor</strong> = Staff × Hours × Labor Cost per Hour<br>
+            <strong>Total Cost</strong> = Food &amp; Supplies + Labor + Travel + Overhead<br>
+            <strong>Price per Person</strong> = Total Cost ÷ (1 − Target Margin %) ÷ Guests, rounded up to the next $0.50
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Example: A 100-Guest Buffet</h2>
+          <ul>
+            <li><strong>Food and supplies:</strong> 100 × ($9 + $3) = $1,200</li>
+            <li><strong>Labor:</strong> 4 staff × 6 hours × $22 = $528</li>
+            <li><strong>Travel and overhead:</strong> $75 + $250 = $325</li>
+            <li><strong>Total cost:</strong> $2,053</li>
+            <li><strong>Price at a 25% margin:</strong> $2,053 ÷ 0.75 = $2,737, or $27.37 per person, rounded up to <strong>$27.50 per person</strong> ($2,750 total)</li>
+          </ul>
+          <p>Food cost comes out at 33% of the price, close to the common 30% target.</p>
+        </section>
+
+        <section class="section">
+          <h2>Typical U.S. Catering Prices per Person</h2>
+          <div class="article-table-wrap">
+            <table>
+              <thead><tr><th>Service style</th><th>Typical price per person</th></tr></thead>
+              <tbody>
+                <tr><td>Drop-off catering</td><td>$12–$20</td></tr>
+                <tr><td>Full plated dinner</td><td>$50–$125</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Buffets and stations usually fall between the two. Weddings and full-service events sit at the top.</p>
+        </section>
+
+        <section class="section">
+          <h2>Tips for Pricing Catering</h2>
+          <ul>
+            <li><strong>Set a minimum order:</strong> small events still need a full setup, travel and staff.</li>
+            <li><strong>Price service separately:</strong> many caterers list food per person, then staffing and rentals as their own lines.</li>
+            <li><strong>Lock in the guest count:</strong> set a deadline for the final count so you don't buy food for no-shows.</li>
+            <li><strong>Take a deposit:</strong> it covers your food purchase and protects you from late cancellations.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin Calculator</a></li>
+            <li><a href="/food-truck-break-even-calculator.html">Food Truck Break-Even Calculator</a></li>
+            <li><a href="/bakery-pricing-calculator.html">Bakery Pricing Calculator</a></li>
+            <li><a href="/markup-calculator.html">Markup Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How much should I charge per person for catering?</h3>
+            <p>Add up food, supplies, staff, travel and overhead for the event, divide by (1 minus your target margin), then divide by the number of guests. In the U.S., drop-off catering often runs $12–$20 per person and full plated dinners $50–$125.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What food cost percentage should a caterer aim for?</h3>
+            <p>Many caterers aim for food cost around 30% of the price, and some target 25–28% for better profit.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I price catering for 100 people?</h3>
+            <p>Enter 100 guests and your costs in the calculator. With $12 of food and supplies per person, 4 staff for 6 hours and $325 of travel and overhead, a 25% margin gives $27.50 per person.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should catering prices include staff?</h3>
+            <p>Your price must cover staff either way. Some caterers build labor into the per-person price; others list servers and bartenders as a separate line on the quote.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What profit margin should a catering business aim for?</h3>
+            <p>Many owners aim for 15–25% on each event after paying all costs, including their own time. Full-service events can carry higher margins than drop-off orders.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://pos.toasttab.com/blog/on-the-line/catering-pricing" rel="nofollow noopener" target="_blank">Toast: How to charge for catering</a></li>
+            <li><a href="https://www.eventbrite.com/blog/?p=416259" rel="nofollow noopener" target="_blank">Eventbrite: How to calculate catering costs per person</a></li>
+            <li><a href="https://www.mooninvoice.com/blog/estimate-catering-jobs/" rel="nofollow noopener" target="_blank">Moon Invoice: How to estimate catering jobs</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const g = num("guests"), f = num("food"), s = num("supp"), st = num("staff"), h = num("hrs"), r = num("rate"),
+            t = num("travel"), o = num("ovh"), m = num("margin");
+      const ids = ["pp", "total", "cost", "profit", "foodpct"];
+      if (![g, f, s, st, h, r, t, o, m].every(ok) || g === 0 || m >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const cost = g * (f + s) + st * h * r + t + o;
+      const pp = Math.ceil(cost / (1 - m / 100) / g * 2 - 1e-9) / 2;
+      const total = pp * g;
+      set("pp", usd(pp));
+      set("total", usd(total));
+      set("cost", usd(cost));
+      set("profit", usd(total - cost));
+      set("foodpct", pct(f / pp * 100));
+    }
+    calc();
+  </script>
+</body>
+</html>
