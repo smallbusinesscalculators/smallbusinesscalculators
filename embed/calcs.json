@@ -60,6 +60,11 @@
     "height": 1165
   },
   {
+    "slug": "handyman-pricing-calculator.html",
+    "name": "Handyman Pricing Calculator",
+    "height": 1400
+  },
+  {
     "slug": "lawn-mowing-pricing-calculator.html",
     "name": "Lawn Mowing Pricing Calculator",
     "height": 1480
@@ -88,6 +93,11 @@
     "slug": "photography-pricing-calculator.html",
     "name": "Photography Pricing Calculator",
     "height": 1414
+  },
+  {
+    "slug": "pour-cost-calculator.html",
+    "name": "Pour Cost Calculator",
+    "height": 1720
   },
   {
     "slug": "pressure-washing-pricing-calculator.html",

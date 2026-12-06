@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Handyman Pricing Calculator: Hourly Rate &amp; Job Quote</title>
+  <meta name="description" content="Free handyman pricing calculator. Find the hourly rate you need from your income goal and business costs, then quote jobs with labor, materials markup and a minimum charge." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/handyman-pricing-calculator.html" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Handyman Pricing Calculator: Hourly Rate &amp; Job Quote" />
+  <meta property="og:description" content="Free handyman pricing calculator. Find the hourly rate you need from your income goal and business costs, then quote jobs with labor, materials markup and a minimum charge." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/handyman-pricing-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Handyman Pricing Calculator: Hourly Rate &amp; Job Quote" />
+  <meta name="twitter:description" content="Free handyman pricing calculator. Find the hourly rate you need from your income goal and business costs, then quote jobs with labor, materials markup and a minimum charge." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/handyman-pricing-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Handyman Pricing Calculator",
+  "url": "https://smallbusinesscalculators.com/handyman-pricing-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much should a handyman charge per hour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most U.S. handymen charge $50 to $125 an hour. To find your own rate, add the pay you want and your yearly business costs, then divide by the hours you can actually bill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I quote a handyman job?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply your hourly rate by the hours the job will take, add materials with a markup, and make sure the total is at least your minimum charge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should a handyman mark up materials?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many do, often 10–30%. The markup pays for the time spent buying and picking up parts and for replacing anything that fails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a handyman minimum charge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's the least you charge for any visit, often around one hour of labor. It covers driving and setup on very small jobs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many billable hours does a handyman have per year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often 1,000 to 1,400. A full-time year has about 2,080 hours, but driving, estimates, supply runs and slow weeks can't be billed."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Handyman Pricing Calculator",
+      "item": "https://smallbusinesscalculators.com/handyman-pricing-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="SmallBusinessCalculators home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#15803d"/><rect x="7" y="17" width="4.5" height="8" rx="1.2" fill="#fff"/><rect x="13.75" y="12.5" width="4.5" height="12.5" rx="1.2" fill="#fff"/><rect x="20.5" y="7" width="4.5" height="18" rx="1.2" fill="#fff"/></svg><span>SmallBusiness<span class="brand-accent">Calculators</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/sales-tax-by-state.html">Sales Tax by State</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+            <a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin</a>
+            <a href="/food-truck-break-even-calculator.html">Food Truck Break-Even</a>
+            <a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate</a>
+            <a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing</a>
+            <a href="/lawn-mowing-pricing-calculator.html">Lawn Mowing Pricing</a>
+            <a href="/bakery-pricing-calculator.html">Bakery Pricing</a>
+            <a href="/contractor-markup-calculator.html">Contractor Markup</a>
+            <a href="/hair-salon-pricing-calculator.html">Hair Salon Pricing</a>
+            <a href="/catering-pricing-calculator.html">Catering Pricing</a>
+            <a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing</a>
+            <a href="/dog-grooming-pricing-calculator.html">Dog Grooming Pricing</a>
+            <a href="/photography-pricing-calculator.html">Photography Pricing</a>
+            <a href="/painting-estimate-calculator.html">Painting Estimate</a>
+            <a href="/food-cost-percentage-calculator.html">Food Cost Percentage</a>
+            <a href="/pour-cost-calculator.html">Pour Cost</a>
+            <a href="/handyman-pricing-calculator.html">Handyman Pricing</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Handyman Pricing Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Handyman Pricing Calculator</h1>
+
+        <p class="lead">
+          Find the <strong>hourly rate</strong> you need as a handyman, then turn it into a <strong>job quote</strong> with labor, <strong>materials markup</strong> and a <strong>minimum charge</strong>.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Handyman pricing calculator">
+          <div class="calc-card">
+            <h2>Your Hourly Rate</h2>
+
+            <label for="pay" class="field-label">Yearly Pay You Want</label>
+            <input type="number" id="pay" inputmode="decimal" value="60000" oninput="calc()" />
+            <div class="field-hint">What you want to earn before income tax.</div>
+            <label for="costs" class="field-label">Yearly Business Costs</label>
+            <input type="number" id="costs" inputmode="decimal" value="15000" oninput="calc()" />
+            <div class="field-hint">Truck, fuel, tools, insurance, license, phone and marketing.</div>
+            <label for="hours" class="field-label">Billable Hours per Year</label>
+            <input type="number" id="hours" inputmode="decimal" value="1200" oninput="calc()" />
+            <div class="field-hint">Hours you can charge for. Driving, estimates and supply runs usually aren't billable.</div>
+
+            <h2 style="margin-top:22px">Quote a Job</h2>
+
+            <label for="jobh" class="field-label">Estimated Hours on the Job</label>
+            <input type="number" id="jobh" inputmode="decimal" value="3" oninput="calc()" />
+            <label for="mat" class="field-label">Materials Cost</label>
+            <input type="number" id="mat" inputmode="decimal" value="80" oninput="calc()" />
+            <label for="mk" class="field-label">Materials Markup (%)</label>
+            <input type="number" id="mk" inputmode="decimal" value="20" oninput="calc()" />
+            <div class="field-hint">Covers buying, picking up and standing behind the parts.</div>
+            <label for="min" class="field-label">Minimum Job Charge</label>
+            <input type="number" id="min" inputmode="decimal" value="100" oninput="calc()" />
+            <div class="field-hint">The least you charge for any visit, however small.</div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Job Price</div>
+              <div class="result-value" id="quote" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Hourly Rate You Need</div>
+              <div class="result-value" id="rate">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Labor</div>
+              <div class="result-value" id="labor">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Materials with Markup</div>
+              <div class="result-value" id="matp">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>The calculator is pre-filled with a solo handyman who wants $60,000 a year, and a 3-hour job with $80 of materials. The hourly rate is rounded up to the next dollar and the job price to the next $5.</p>
+          <p>Want this calculator on your website? <a href="/embed.html?calc=handyman-pricing-calculator.html">Embed it for free</a>.</p>
+        </section>
+
+        <section class="section">
+          <h2>Handyman Pricing Formulas</h2>
+          <div class="formula-box">
+            <strong>Hourly Rate</strong> = (Yearly Pay + Yearly Business Costs) ÷ Billable Hours<br>
+            <strong>Labor</strong> = Hourly Rate × Estimated Hours<br>
+            <strong>Materials</strong> = Materials Cost × (1 + Markup %)<br>
+            <strong>Job Price</strong> = Labor + Materials, but never less than your minimum charge
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Examples</h2>
+          <ul>
+            <li><strong>Hourly rate:</strong> ($60,000 + $15,000) ÷ 1,200 hours = $62.50, rounded up to <strong>$63 an hour</strong>.</li>
+            <li><strong>A 3-hour job:</strong> 3 × $63 = $189 of labor. $80 of materials with a 20% markup is $96. Total <strong>$285</strong>.</li>
+            <li><strong>A 30-minute job:</strong> labor is only $31.50, so the $100 minimum charge applies.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>What Do Handymen Charge?</h2>
+          <p>
+            Most U.S. handymen charge somewhere between $50 and $125 an hour, with big cities at the top of the range and rural
+            areas at the bottom. Many charge a minimum for small visits and switch to a flat price for jobs they do often,
+            like mounting a TV or hanging a door.
+          </p>
+          <p>
+            Don't copy a local rate without checking your own numbers. If your costs or slow weeks are higher than average,
+            the going rate may not cover them. For bigger jobs with subcontractors, use the
+            <a href="/contractor-markup-calculator.html">contractor markup calculator</a>.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Tips for Pricing Handyman Jobs</h2>
+          <ul>
+            <li><strong>Be realistic about billable hours:</strong> 1,000–1,400 a year is common once driving and quoting are counted.</li>
+            <li><strong>Set a minimum charge:</strong> a 20-minute fix still costs you the drive and the setup.</li>
+            <li><strong>Mark up materials:</strong> picking up parts and returning wrong ones takes time.</li>
+            <li><strong>Use flat prices for repeat jobs:</strong> once you know a job takes 1.5 hours, quote a fixed price and get faster.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/contractor-markup-calculator.html">Contractor Markup Calculator</a></li>
+            <li><a href="/painting-estimate-calculator.html">Painting Estimate Calculator</a></li>
+            <li><a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing Calculator</a></li>
+            <li><a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How much should a handyman charge per hour?</h3>
+            <p>Most U.S. handymen charge $50 to $125 an hour. To find your own rate, add the pay you want and your yearly business costs, then divide by the hours you can actually bill.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I quote a handyman job?</h3>
+            <p>Multiply your hourly rate by the hours the job will take, add materials with a markup, and make sure the total is at least your minimum charge.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should a handyman mark up materials?</h3>
+            <p>Many do, often 10–30%. The markup pays for the time spent buying and picking up parts and for replacing anything that fails.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a handyman minimum charge?</h3>
+            <p>It's the least you charge for any visit, often around one hour of labor. It covers driving and setup on very small jobs.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many billable hours does a handyman have per year?</h3>
+            <p>Often 1,000 to 1,400. A full-time year has about 2,080 hours, but driving, estimates, supply runs and slow weeks can't be billed.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://www.taskrabbit.com/cost-guides/general-handyman" rel="nofollow noopener" target="_blank">Taskrabbit: How much does hiring a handyman cost?</a></li>
+            <li><a href="https://fixr.com/costs/handyman" rel="nofollow noopener" target="_blank">Fixr: Handyman cost</a></li>
+            <li><a href="https://www.thumbtack.com/p/handyman-prices" rel="nofollow noopener" target="_blank">Thumbtack: How much does a handyman cost?</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/embed.html" class="sbc-footer__link">Free Widgets</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const pay = num("pay"), c = num("costs"), h = num("hours"), jh = num("jobh"), mat = num("mat"), mk = num("mk"), mn = num("min");
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      if (![pay, c, h].every(ok) || h <= 0) { ["rate", "labor", "matp", "quote", "verdict"].forEach(id => set(id, "—")); return; }
+      const rate = Math.ceil((pay + c) / h - 1e-9);
+      set("rate", usd(rate) + "/hr");
+      if ([jh, mat, mk, mn].every(ok)) {
+        const labor = rate * jh, mp = mat * (1 + mk / 100), raw = labor + mp;
+        const q = Math.max(Math.ceil(raw / 5 - 1e-9) * 5, mn);
+        set("labor", usd(labor)); set("matp", usd(mp)); set("quote", usd(q));
+        const minNote = raw < mn ? " Your minimum charge applies to this job." : "";
+        set("verdict", (rate < 50 ? "Your rate is below the typical U.S. range of $50–$125 an hour. Check that it really covers your costs."
+          : rate > 125 ? "Your rate is above the typical U.S. range of $50–$125 an hour. That can work for specialist work or high-cost areas."
+          : "Your rate is within the typical U.S. range of $50–$125 an hour.") + minNote);
+      } else { ["labor", "matp", "quote"].forEach(id => set(id, "—")); set("verdict", "—"); }
+    }
+    calc();
+  </script>
+  <script src="/nav.js" defer></script>
+  <script src="/results-bar.js" defer></script>
+</body>
+</html>
