@@ -114,6 +114,21 @@
     .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
     .embed-credit a { font-weight: 700; }
   </style>
+  <script>
+    // Optional brand color: add ?color=RRGGBB to the widget URL.
+    (function () {
+      var c = new URLSearchParams(location.search).get("color");
+      if (!c || !/^[0-9a-fA-F]{6}$/.test(c)) return;
+      var n = parseInt(c, 16), rgb = [n >> 16, (n >> 8) & 255, n & 255];
+      var dark = "#" + rgb.map(function (x) { return ("0" + Math.round(x * 0.8).toString(16)).slice(-2); }).join("");
+      var root = document.documentElement.style;
+      root.setProperty("--primary", "#" + c);
+      root.setProperty("--primary-dark", dark);
+      var st = document.createElement("style");
+      st.textContent = "input:focus,select:focus,textarea:focus{outline-color:rgba(" + rgb.join(",") + ",0.3)}";
+      document.head.appendChild(st);
+    })();
+  </script>
 </head>
 <body class="embed">
   <div class="embed-wrap">

@@ -208,7 +208,14 @@
               <option value="sales-tax-calculator.html">Sales Tax Calculator</option>
         </select>
 
-        <h2 style="margin-top:24px">2. Copy the Code</h2>
+        <h2 style="margin-top:24px">2. Pick a Color (optional)</h2>
+        <p>Match the buttons and links to your brand.</p>
+        <div class="copy-row">
+          <input type="color" id="colorPick" value="#15803d" aria-label="Widget color" style="width:64px;min-width:64px;height:44px;padding:3px;cursor:pointer;" />
+          <button type="button" class="secondary-btn" id="colorReset" style="white-space:nowrap;">Reset to green</button>
+        </div>
+
+        <h2 style="margin-top:24px">3. Copy the Code</h2>
         <p>Paste it where you want the calculator to appear. In WordPress, use a <strong>Custom HTML</strong> block.</p>
         <textarea id="embedCode" class="embed-code" readonly></textarea>
         <div class="copy-row">
@@ -216,7 +223,7 @@
           <span class="copy-msg" id="copyMsg"></span>
         </div>
 
-        <h2 style="margin-top:24px">3. Preview</h2>
+        <h2 style="margin-top:24px">4. Preview</h2>
         <div class="embed-preview">
           <iframe id="preview" title="Calculator preview" loading="lazy"></iframe>
         </div>
@@ -361,9 +368,14 @@
       var calcs = [{"slug": "auto-detailing-pricing-calculator.html", "name": "Auto Detailing Pricing Calculator", "height": 1500}, {"slug": "bakery-pricing-calculator.html", "name": "Bakery Pricing Calculator", "height": 1420}, {"slug": "break-even-calculator.html", "name": "Break-Even Calculator", "height": 952}, {"slug": "candle-pricing-calculator.html", "name": "Candle Pricing Calculator", "height": 1500}, {"slug": "carpet-cleaning-pricing-calculator.html", "name": "Carpet Cleaning Pricing Calculator", "height": 1500}, {"slug": "catering-pricing-calculator.html", "name": "Catering Pricing Calculator", "height": 1513}, {"slug": "cleaning-business-pricing-calculator.html", "name": "Cleaning Business Pricing Calculator", "height": 1436}, {"slug": "coffee-cost-per-cup-calculator.html", "name": "Coffee Cost per Cup Calculator", "height": 1500}, {"slug": "contractor-markup-calculator.html", "name": "Contractor Markup Calculator", "height": 1282}, {"slug": "contribution-margin-calculator.html", "name": "Contribution Margin Calculator", "height": 725}, {"slug": "discount-calculator.html", "name": "Discount Calculator", "height": 752}, {"slug": "dog-grooming-pricing-calculator.html", "name": "Dog Grooming Pricing Calculator", "height": 1406}, {"slug": "dog-walking-pricing-calculator.html", "name": "Dog Walking Pricing Calculator", "height": 1500}, {"slug": "food-cost-percentage-calculator.html", "name": "Food Cost Percentage Calculator", "height": 1252}, {"slug": "food-truck-break-even-calculator.html", "name": "Food Truck Break-Even Calculator", "height": 1329}, {"slug": "freelance-hourly-rate-calculator.html", "name": "Freelance Hourly Rate Calculator", "height": 1393}, {"slug": "gutter-cleaning-pricing-calculator.html", "name": "Gutter Cleaning Pricing Calculator", "height": 1500}, {"slug": "hair-salon-pricing-calculator.html", "name": "Hair Salon Pricing Calculator", "height": 1165}, {"slug": "handyman-pricing-calculator.html", "name": "Handyman Pricing Calculator", "height": 1400}, {"slug": "home-daycare-pricing-calculator.html", "name": "Home Daycare Pricing Calculator", "height": 1500}, {"slug": "junk-removal-pricing-calculator.html", "name": "Junk Removal Pricing Calculator", "height": 1500}, {"slug": "lawn-mowing-pricing-calculator.html", "name": "Lawn Mowing Pricing Calculator", "height": 1480}, {"slug": "margin-markup-calculator.html", "name": "Margin vs Markup Calculator", "height": 848}, {"slug": "markup-calculator.html", "name": "Markup Calculator", "height": 777}, {"slug": "moving-company-pricing-calculator.html", "name": "Moving Company Pricing Calculator", "height": 1500}, {"slug": "net-profit-calculator.html", "name": "Net Profit Calculator", "height": 744}, {"slug": "painting-estimate-calculator.html", "name": "Painting Estimate Calculator", "height": 1610}, {"slug": "personal-trainer-pricing-calculator.html", "name": "Personal Trainer Pricing Calculator", "height": 1500}, {"slug": "photography-pricing-calculator.html", "name": "Photography Pricing Calculator", "height": 1414}, {"slug": "pour-cost-calculator.html", "name": "Pour Cost Calculator", "height": 1720}, {"slug": "pressure-washing-pricing-calculator.html", "name": "Pressure Washing Pricing Calculator", "height": 1564}, {"slug": "profit-margin-calculator.html", "name": "Profit Margin Calculator", "height": 828}, {"slug": "restaurant-profit-margin-calculator.html", "name": "Restaurant Profit Margin Calculator", "height": 1174}, {"slug": "roi-calculator.html", "name": "ROI Calculator", "height": 777}, {"slug": "sales-tax-calculator.html", "name": "Sales Tax Calculator", "height": 679}, {"slug": "screen-printing-pricing-calculator.html", "name": "Screen Printing Pricing Calculator", "height": 1500}, {"slug": "snow-removal-pricing-calculator.html", "name": "Snow Removal Pricing Calculator", "height": 1500}, {"slug": "tutoring-rate-calculator.html", "name": "Tutoring Rate Calculator", "height": 1500}, {"slug": "window-cleaning-pricing-calculator.html", "name": "Window Cleaning Pricing Calculator", "height": 1500}];
       var BASE = "https://smallbusinesscalculators.com/";
       var pick = document.getElementById("calcPick"), code = document.getElementById("embedCode"), prev = document.getElementById("preview");
+      var colorPick = document.getElementById("colorPick"), DEFAULT = "#15803d";
+      function colorQuery() {
+        var v = (colorPick.value || DEFAULT).toLowerCase();
+        return v === DEFAULT ? "" : "?color=" + v.slice(1);
+      }
       function find(slug) { for (var i = 0; i < calcs.length; i++) if (calcs[i].slug === slug) return calcs[i]; return calcs[0]; }
       function build(c) {
-        return '<iframe src="' + BASE + 'embed/' + c.slug + '" title="' + c.name + '" width="100%" height="' + c.height +
+        return '<iframe src="' + BASE + 'embed/' + c.slug + colorQuery() + '" title="' + c.name + '" width="100%" height="' + c.height +
           '" style="border:0;width:100%;max-width:720px;" loading="lazy" data-sbc-embed></iframe>\n' +
           '<p style="font-size:13px;margin:6px 0 0;"><a href="' + BASE + c.slug + '">' + c.name + '</a> by SmallBusinessCalculators.com</p>\n' +
           '<script>window.addEventListener("message",function(e){if(e.origin!=="https://smallbusinesscalculators.com"||!e.data||!e.data.sbcEmbed)return;' +
@@ -374,11 +386,13 @@
         pick.value = c.slug;
         code.value = build(c);
         prev.style.height = c.height + "px";
-        prev.src = "/embed/" + c.slug;
+        prev.src = "/embed/" + c.slug + colorQuery();
       }
       window.addEventListener("message", function (e) {
         if (e.origin === location.origin && e.data && e.data.sbcEmbed && e.source === prev.contentWindow) prev.style.height = e.data.height + "px";
       });
+      colorPick.addEventListener("change", function () { show(pick.value); });
+      document.getElementById("colorReset").addEventListener("click", function () { colorPick.value = DEFAULT; show(pick.value); });
       pick.addEventListener("change", function () {
         show(pick.value);
         history.replaceState(null, "", "?calc=" + pick.value);
