@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dog Walking Pricing Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/dog-walking-pricing-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Dog Walking Pricing Calculator</p>
+    <section class="calc-grid" aria-label="Dog Walking Pricing Calculator">
+          <div class="calc-card">
+            <h2>Job Details</h2>
+
+            <label for="mins" class="field-label">Walk Length (minutes)</label>
+            <input type="number" id="mins" inputmode="decimal" value="30" oninput="calc()" />
+            <label for="travel" class="field-label">Drive Time per Walk (minutes)</label>
+            <input type="number" id="travel" inputmode="decimal" value="15" oninput="calc()" />
+            <div class="field-hint">Time between clients, including pickup and drop-off.</div>
+            <label for="wage" class="field-label">Your Pay per Hour</label>
+            <input type="number" id="wage" inputmode="decimal" value="20" oninput="calc()" />
+            <label for="sup" class="field-label">Supplies per Walk</label>
+            <input type="number" id="sup" inputmode="decimal" value="0.50" oninput="calc()" />
+            <div class="field-hint">Bags, treats and wipes.</div>
+            <label for="ovh" class="field-label">Insurance &amp; Overhead per Walk</label>
+            <input type="number" id="ovh" inputmode="decimal" value="2" oninput="calc()" />
+            <div class="field-hint">Pet business insurance, phone, app and mileage, split across your walks.</div>
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="25" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Price per Walk</div>
+              <div class="result-value" id="price" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Time on the Job</div>
+              <div class="result-value" id="time">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Cost</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Effective Hourly Rate</div>
+              <div class="result-value" id="hourly">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/dog-walking-pricing-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    const CFG = {"qty": false, "step": 1, "metric": "price", "lo": 16, "hi": 25, "rng": "$16\u2013$25 for a 30-minute walk", "what": "price per walk", "d": {}};
+    function calc() {
+      const C = CFG, has = id => !!document.getElementById(id);
+      const v = id => has(id) ? num(id) : (C.d[id] || 0);
+      const ids = ["price", "time", "cost", "profit", "unit", "hourly", "verdict"].filter(has);
+      const ins = ["qty", "speed", "mins", "hrs", "crew", "travel", "wage", "mat", "sup", "ovh", "min", "margin"].filter(has);
+      const m = v("margin"), crew = has("crew") ? v("crew") : 1;
+      if (!ins.every(id => ok(num(id))) || m >= 100 || crew === 0 || (C.qty && (v("qty") === 0 || v("speed") === 0))) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const work = C.qty ? v("qty") / v("speed") / crew : (has("hrs") ? v("hrs") : v("mins") / 60);
+      const hours = work + v("travel") / 60;
+      if (hours <= 0) { ids.forEach(id => set(id, "—")); return; }
+      const cost = hours * v("wage") * crew + (C.qty ? v("qty") * v("mat") : 0) + v("sup") + v("ovh");
+      const st = C.step;
+      const raw = Math.ceil(cost / (1 - m / 100) / st - 1e-9) * st;
+      const price = Math.max(raw, Math.ceil(v("min") / st - 1e-9) * st);
+      set("price", money(price));
+      const mins = Math.round(hours * 60);
+      set("time", Math.floor(mins / 60) + " h " + (mins % 60) + " min");
+      set("cost", usd(cost));
+      set("profit", usd(price - cost));
+      if (has("unit")) set("unit", "$" + (price / v("qty")).toFixed(C.dec));
+      if (has("hourly")) set("hourly", money(price / hours) + "/hr");
+      const x = C.metric === "unit" ? price / v("qty") : C.metric === "hourly" ? price / hours : price;
+      const pre = price > raw ? "Your minimum charge sets the price on this job. " : "";
+      set("verdict", pre + (x < C.lo ? "Your " + C.what + " is below the typical U.S. range of " + C.rng + ". Check that it covers your costs."
+        : x > C.hi ? "Your " + C.what + " is above the typical U.S. range of " + C.rng + ". Make sure local customers will pay it."
+        : "Your " + C.what + " is within the typical U.S. range of " + C.rng + "."));
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

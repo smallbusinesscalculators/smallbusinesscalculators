@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home Daycare Pricing Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/home-daycare-pricing-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Home Daycare Pricing Calculator</p>
+    <section class="calc-grid" aria-label="Home Daycare Pricing Calculator">
+          <div class="calc-card">
+            <h2>Your Daycare</h2>
+
+            <label for="kids" class="field-label">Children Enrolled</label>
+            <input type="number" id="kids" inputmode="decimal" value="6" oninput="calc()" />
+            <div class="field-hint">Check your state's licensing limits.</div>
+            <label for="pay" class="field-label">Yearly Pay You Want</label>
+            <input type="number" id="pay" inputmode="decimal" value="60000" oninput="calc()" />
+            <div class="field-hint">Before income tax.</div>
+            <label for="staff" class="field-label">Yearly Assistant Wages</label>
+            <input type="number" id="staff" inputmode="decimal" value="0" oninput="calc()" />
+            <label for="costs" class="field-label">Yearly Costs</label>
+            <input type="number" id="costs" inputmode="decimal" value="15000" oninput="calc()" />
+            <div class="field-hint">Food, supplies, toys, insurance, license, training and extra utilities.</div>
+            <label for="weeks" class="field-label">Weeks Open per Year</label>
+            <input type="number" id="weeks" inputmode="decimal" value="50" oninput="calc()" />
+            <label for="vac" class="field-label">Empty Spots (%)</label>
+            <input type="number" id="vac" inputmode="decimal" value="10" oninput="calc()" />
+            <div class="field-hint">Average share of spots unfilled during the year.</div>
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Weekly Rate per Child</div>
+              <div class="result-value" id="price" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Daily Rate (5 days)</div>
+              <div class="result-value" id="daily">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Monthly Rate</div>
+              <div class="result-value" id="monthly">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Yearly Revenue Needed</div>
+              <div class="result-value" id="need">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/home-daycare-pricing-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const k = num("kids"), p = num("pay"), s = num("staff"), c = num("costs"), w = num("weeks"), v = num("vac");
+      if (![k, p, s, c, w, v].every(ok) || k === 0 || w === 0 || v >= 100) { ["price", "daily", "monthly", "need", "verdict"].forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const need = p + s + c, wk = Math.ceil(need / (k * w * (1 - v / 100)) / 5 - 1e-9) * 5;
+      set("price", money(wk)); set("daily", usd(wk / 5)); set("monthly", usd(wk * 52 / 12)); set("need", money(need));
+      set("verdict", wk < 240 ? "Well below the U.S. average of about $323 a week for infant care at a family child care home. Check local rates; you may be undercharging."
+        : wk > 400 ? "Well above the U.S. average of about $323 a week for infant care at a family child care home. That can work in high-cost areas."
+        : "Close to the U.S. average of about $323 a week for infant care at a family child care home.");
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>

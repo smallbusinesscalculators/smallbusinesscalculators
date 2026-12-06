@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Cost per Cup Calculator | SmallBusinessCalculators.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <style>
+    body.embed { background: #fff; margin: 0; }
+    .embed-wrap { padding: 12px; }
+    .embed-title { font-size: 1.1rem; font-weight: 800; margin: 0 0 10px; color: var(--text); }
+    .embed .calc-grid { gap: 12px; margin: 0; }
+    .embed .calc-card { padding: 16px; box-shadow: none; }
+    .embed .calc-card h2 { font-size: 1.05rem; margin-top: 0; }
+    .embed-credit { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+    .embed-credit a { font-weight: 700; }
+  </style>
+</head>
+<body class="embed">
+  <div class="embed-wrap">
+    <p class="embed-title">Coffee Cost per Cup Calculator</p>
+    <section class="calc-grid" aria-label="Coffee Cost per Cup Calculator">
+          <div class="calc-card">
+            <h2>One Drink</h2>
+
+            <label for="bean" class="field-label">Coffee Beans per Pound</label>
+            <input type="number" id="bean" inputmode="decimal" value="16" oninput="calc()" />
+            <label for="grams" class="field-label">Coffee per Drink (grams)</label>
+            <input type="number" id="grams" inputmode="decimal" value="18" oninput="calc()" />
+            <div class="field-hint">A double shot is usually 16–20 g. Drip coffee is often 15–20 g per 12 oz.</div>
+            <label for="milk" class="field-label">Milk per Gallon</label>
+            <input type="number" id="milk" inputmode="decimal" value="4.50" oninput="calc()" />
+            <div class="field-hint">Use what you pay for oat or almond milk if that's the drink.</div>
+            <label for="moz" class="field-label">Milk per Drink (oz)</label>
+            <input type="number" id="moz" inputmode="decimal" value="10" oninput="calc()" />
+            <div class="field-hint">Use 0 for black coffee.</div>
+            <label for="cup" class="field-label">Cup, Lid &amp; Sleeve</label>
+            <input type="number" id="cup" inputmode="decimal" value="0.20" oninput="calc()" />
+            <label for="extra" class="field-label">Syrup &amp; Extras</label>
+            <input type="number" id="extra" inputmode="decimal" value="0.15" oninput="calc()" />
+            <label for="target" class="field-label">Target Cost (%)</label>
+            <input type="number" id="target" inputmode="decimal" value="25" oninput="calc()" />
+            <div class="field-hint">Share of the menu price spent on ingredients and cup.</div>
+            <label for="menu" class="field-label">Current Menu Price</label>
+            <input type="number" id="menu" inputmode="decimal" value="5.00" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Suggested Menu Price</div>
+              <div class="result-value" id="price" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Cost per Drink</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Cost % at Current Price</div>
+              <div class="result-value" id="curpct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit per Drink</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Coffee Cost</div>
+              <div class="result-value" id="cof">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Milk Cost</div>
+              <div class="result-value" id="mlk">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+    <p class="embed-credit">Free calculator by <a href="https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html" target="_blank" rel="noopener">SmallBusinessCalculators.com</a></p>
+  </div>
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const b = num("bean"), g = num("grams"), mk = num("milk"), mo = num("moz"), cu = num("cup"), ex = num("extra"), t = num("target"), m = num("menu");
+      const ids = ["price", "cost", "curpct", "profit", "cof", "mlk", "verdict"];
+      if (![b, g, mk, mo, cu, ex].every(ok)) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const cof = b / 453.592 * g, ml = mk / 128 * mo, cost = cof + ml + cu + ex;
+      set("cof", usd(cof)); set("mlk", usd(ml)); set("cost", usd(cost));
+      if (ok(t) && t > 0 && t < 100) set("price", usd(Math.ceil(cost / (t / 100) * 4 - 1e-9) / 4)); else set("price", "—");
+      if (ok(m) && m > 0) {
+        const cp = cost / m * 100;
+        set("curpct", pct(cp)); set("profit", usd(m - cost));
+        set("verdict", cp > 35 ? "Your cost is above 35% of the price. Many coffee shops aim for 30–35% across everything they sell, and coffee drinks should be lower."
+          : cp > 30 ? "Your cost is 30–35% of the price, the overall target many coffee shops use. Coffee drinks usually run lower to make up for food."
+          : "Your cost is under 30% of the price, which is typical for coffee drinks.");
+      } else { set("curpct", "—"); set("profit", "—"); set("verdict", "—"); }
+    }
+    calc();
+  
+  </script>
+  <script>
+    (function () {
+      function send() {
+        if (window.parent === window) return;
+        window.parent.postMessage({ sbcEmbed: true, height: document.documentElement.scrollHeight }, "*");
+      }
+      window.addEventListener("load", send);
+      if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.body);
+      document.addEventListener("input", function () { setTimeout(send, 50); });
+      document.addEventListener("change", function () { setTimeout(send, 50); });
+      document.addEventListener("click", function () { setTimeout(send, 50); });
+    })();
+  </script>
+</body>
+</html>
