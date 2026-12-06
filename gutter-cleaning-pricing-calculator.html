@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Gutter Cleaning Pricing Calculator: Price per Linear Foot</title>
+  <meta name="description" content="Free gutter cleaning pricing calculator. Price gutter cleaning jobs from linear feet, cleaning speed, labor, disposal, overhead and margin, with price per linear foot." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/gutter-cleaning-pricing-calculator.html" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gutter Cleaning Pricing Calculator: Price per Linear Foot" />
+  <meta property="og:description" content="Free gutter cleaning pricing calculator. Price gutter cleaning jobs from linear feet, cleaning speed, labor, disposal, overhead and margin, with price per linear foot." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/gutter-cleaning-pricing-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gutter Cleaning Pricing Calculator: Price per Linear Foot" />
+  <meta name="twitter:description" content="Free gutter cleaning pricing calculator. Price gutter cleaning jobs from linear feet, cleaning speed, labor, disposal, overhead and margin, with price per linear foot." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/gutter-cleaning-pricing-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Gutter Cleaning Pricing Calculator",
+  "url": "https://smallbusinesscalculators.com/gutter-cleaning-pricing-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much should I charge per foot for gutter cleaning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most U.S. gutter cleaners charge about $0.95–$2.25 per linear foot, higher on taller homes. Make sure your price covers labor, disposal, insurance and margin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many feet of gutters does a typical house have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most homes have about 125 to 200 linear feet of gutters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should two-story homes cost more?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Taller ladders, slower moves and more risk usually mean a higher per-foot price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is downspout cleaning included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It varies. Many companies charge extra to clear clogged downspouts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good minimum charge for gutter cleaning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many companies set a minimum around $100–$150 so short gutter runs still pay for the trip."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Gutter Cleaning Pricing Calculator",
+      "item": "https://smallbusinesscalculators.com/gutter-cleaning-pricing-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="SmallBusinessCalculators home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#15803d"/><rect x="7" y="17" width="4.5" height="8" rx="1.2" fill="#fff"/><rect x="13.75" y="12.5" width="4.5" height="12.5" rx="1.2" fill="#fff"/><rect x="20.5" y="7" width="4.5" height="18" rx="1.2" fill="#fff"/></svg><span>SmallBusiness<span class="brand-accent">Calculators</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/sales-tax-by-state.html">Sales Tax by State</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+            <a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin</a>
+            <a href="/food-truck-break-even-calculator.html">Food Truck Break-Even</a>
+            <a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate</a>
+            <a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing</a>
+            <a href="/lawn-mowing-pricing-calculator.html">Lawn Mowing Pricing</a>
+            <a href="/bakery-pricing-calculator.html">Bakery Pricing</a>
+            <a href="/contractor-markup-calculator.html">Contractor Markup</a>
+            <a href="/hair-salon-pricing-calculator.html">Hair Salon Pricing</a>
+            <a href="/catering-pricing-calculator.html">Catering Pricing</a>
+            <a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing</a>
+            <a href="/dog-grooming-pricing-calculator.html">Dog Grooming Pricing</a>
+            <a href="/photography-pricing-calculator.html">Photography Pricing</a>
+            <a href="/painting-estimate-calculator.html">Painting Estimate</a>
+            <a href="/food-cost-percentage-calculator.html">Food Cost Percentage</a>
+            <a href="/pour-cost-calculator.html">Pour Cost</a>
+            <a href="/handyman-pricing-calculator.html">Handyman Pricing</a>
+            <a href="/auto-detailing-pricing-calculator.html">Auto Detailing Pricing</a>
+            <a href="/window-cleaning-pricing-calculator.html">Window Cleaning Pricing</a>
+            <a href="/snow-removal-pricing-calculator.html">Snow Removal Pricing</a>
+            <a href="/moving-company-pricing-calculator.html">Moving Company Pricing</a>
+            <a href="/junk-removal-pricing-calculator.html">Junk Removal Pricing</a>
+            <a href="/carpet-cleaning-pricing-calculator.html">Carpet Cleaning Pricing</a>
+            <a href="/gutter-cleaning-pricing-calculator.html">Gutter Cleaning Pricing</a>
+            <a href="/dog-walking-pricing-calculator.html">Dog Walking Pricing</a>
+            <a href="/personal-trainer-pricing-calculator.html">Personal Trainer Pricing</a>
+            <a href="/tutoring-rate-calculator.html">Tutoring Rate</a>
+            <a href="/home-daycare-pricing-calculator.html">Home Daycare Pricing</a>
+            <a href="/coffee-cost-per-cup-calculator.html">Coffee Cost per Cup</a>
+            <a href="/screen-printing-pricing-calculator.html">Screen Printing Pricing</a>
+            <a href="/candle-pricing-calculator.html">Candle Pricing</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Gutter Cleaning Pricing Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Gutter Cleaning Pricing Calculator</h1>
+
+        <p class="lead">
+          Price a <strong>gutter cleaning</strong> job from linear feet, cleaning speed, labor, disposal and <strong>target margin</strong>, and see your <strong>price per linear foot</strong>.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Gutter Cleaning Pricing Calculator">
+          <div class="calc-card">
+            <h2>Job Details</h2>
+
+            <label for="qty" class="field-label">Gutter Length (linear feet)</label>
+            <input type="number" id="qty" inputmode="decimal" value="160" oninput="calc()" />
+            <div class="field-hint">Most homes have about 125–200 linear feet.</div>
+            <label for="speed" class="field-label">Linear Feet Cleaned per Hour</label>
+            <input type="number" id="speed" inputmode="decimal" value="60" oninput="calc()" />
+            <div class="field-hint">Per worker. Two-story homes and heavy debris are slower.</div>
+            <label for="travel" class="field-label">Drive &amp; Setup Time (minutes)</label>
+            <input type="number" id="travel" inputmode="decimal" value="30" oninput="calc()" />
+            <label for="wage" class="field-label">Labor Cost per Hour</label>
+            <input type="number" id="wage" inputmode="decimal" value="25" oninput="calc()" />
+            <label for="sup" class="field-label">Bags &amp; Disposal</label>
+            <input type="number" id="sup" inputmode="decimal" value="5" oninput="calc()" />
+            <label for="ovh" class="field-label">Ladders, Insurance &amp; Overhead per Job</label>
+            <input type="number" id="ovh" inputmode="decimal" value="25" oninput="calc()" />
+            <label for="min" class="field-label">Minimum Job Charge</label>
+            <input type="number" id="min" inputmode="decimal" value="125" oninput="calc()" />
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="35" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Job Price</div>
+              <div class="result-value" id="price" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Time on the Job</div>
+              <div class="result-value" id="time">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Total Cost</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Price per Linear Foot</div>
+              <div class="result-value" id="unit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Effective Hourly Rate</div>
+              <div class="result-value" id="hourly">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>The calculator is pre-filled with a home with 160 feet of gutters. Prices are rounded up to the next $5.</p>
+          <p>Want this calculator on your website? <a href="/embed.html?calc=gutter-cleaning-pricing-calculator.html">Embed it for free</a>.</p>
+        </section>
+
+        <section class="section">
+          <h2>Formulas</h2>
+          <div class="formula-box">
+            <strong>Hours</strong> = Job Size ÷ Speed ÷ Crew + Travel &amp; Setup Time<br>
+            <strong>Total Cost</strong> = Hours × Labor Cost + Job Size × Supplies per Unit + Other Costs per Job<br>
+            <strong>Price</strong> = Total Cost ÷ (1 − Target Margin %), rounded up, and never below your minimum charge
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Examples</h2>
+          <ul>
+            <li><strong>160 feet of gutters:</strong> 160 ÷ 60 = 2 h 40 min, plus 30 minutes of setup = 3 h 10 min. Labor is 3 h 10 min × $25 = $79.17. Add $5 for disposal and $25 overhead for a cost of $109.17. At a 35% margin: $109.17 ÷ 0.65 = $167.95, rounded up to <strong>$170</strong>, or $1.06 per foot.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>What Does Gutter Cleaning Cost?</h2>
+          <p>
+            HomeAdvisor reports that U.S. homeowners usually pay $119–$234 for gutter cleaning, or $0.95–$2.25 per linear foot. One-story homes sit near $0.95–$1.25 per foot; two-story homes run $1.00–$1.85.
+          </p>
+          <p>
+            Height adds risk and time, so price two- and three-story homes higher.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Tips for Pricing Gutter Cleaning</h2>
+          <ul>
+            <li><strong>Price by story:</strong> set separate per-foot rates for one-, two- and three-story homes.</li>
+            <li><strong>Flush the downspouts:</strong> clearing clogs is a common add-on.</li>
+            <li><strong>Sell twice-a-year service:</strong> spring and fall cleanings are faster and easier to book.</li>
+            <li><strong>Never skip insurance:</strong> ladder work is risky; build the cost into every job.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/window-cleaning-pricing-calculator.html">Window Cleaning Pricing Calculator</a></li>
+            <li><a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing Calculator</a></li>
+            <li><a href="/handyman-pricing-calculator.html">Handyman Pricing Calculator</a></li>
+            <li><a href="/snow-removal-pricing-calculator.html">Snow Removal Pricing Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How much should I charge per foot for gutter cleaning?</h3>
+            <p>Most U.S. gutter cleaners charge about $0.95–$2.25 per linear foot, higher on taller homes. Make sure your price covers labor, disposal, insurance and margin.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many feet of gutters does a typical house have?</h3>
+            <p>Most homes have about 125 to 200 linear feet of gutters.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should two-story homes cost more?</h3>
+            <p>Yes. Taller ladders, slower moves and more risk usually mean a higher per-foot price.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is downspout cleaning included?</h3>
+            <p>It varies. Many companies charge extra to clear clogged downspouts.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a good minimum charge for gutter cleaning?</h3>
+            <p>Many companies set a minimum around $100–$150 so short gutter runs still pay for the trip.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://homeadvisor.com/cost/cleaning-services/clean-gutters-and-downspouts" rel="nofollow noopener" target="_blank">HomeAdvisor: Gutter cleaning cost</a></li>
+            <li><a href="https://www.angi.com/articles/how-much-does-gutter-cleaning-cost.htm" rel="nofollow noopener" target="_blank">Angi: How much does gutter cleaning cost?</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/embed.html" class="sbc-footer__link">Free Widgets</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    const CFG = {"qty": true, "step": 5, "dec": 2, "metric": "unit", "lo": 0.95, "hi": 2.25, "rng": "$0.95\u2013$2.25 per linear foot", "what": "price per linear foot", "d": {}};
+    function calc() {
+      const C = CFG, has = id => !!document.getElementById(id);
+      const v = id => has(id) ? num(id) : (C.d[id] || 0);
+      const ids = ["price", "time", "cost", "profit", "unit", "hourly", "verdict"].filter(has);
+      const ins = ["qty", "speed", "mins", "hrs", "crew", "travel", "wage", "mat", "sup", "ovh", "min", "margin"].filter(has);
+      const m = v("margin"), crew = has("crew") ? v("crew") : 1;
+      if (!ins.every(id => ok(num(id))) || m >= 100 || crew === 0 || (C.qty && (v("qty") === 0 || v("speed") === 0))) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const work = C.qty ? v("qty") / v("speed") / crew : (has("hrs") ? v("hrs") : v("mins") / 60);
+      const hours = work + v("travel") / 60;
+      if (hours <= 0) { ids.forEach(id => set(id, "—")); return; }
+      const cost = hours * v("wage") * crew + (C.qty ? v("qty") * v("mat") : 0) + v("sup") + v("ovh");
+      const st = C.step;
+      const raw = Math.ceil(cost / (1 - m / 100) / st - 1e-9) * st;
+      const price = Math.max(raw, Math.ceil(v("min") / st - 1e-9) * st);
+      set("price", money(price));
+      const mins = Math.round(hours * 60);
+      set("time", Math.floor(mins / 60) + " h " + (mins % 60) + " min");
+      set("cost", usd(cost));
+      set("profit", usd(price - cost));
+      if (has("unit")) set("unit", "$" + (price / v("qty")).toFixed(C.dec));
+      if (has("hourly")) set("hourly", money(price / hours) + "/hr");
+      const x = C.metric === "unit" ? price / v("qty") : C.metric === "hourly" ? price / hours : price;
+      const pre = price > raw ? "Your minimum charge sets the price on this job. " : "";
+      set("verdict", pre + (x < C.lo ? "Your " + C.what + " is below the typical U.S. range of " + C.rng + ". Check that it covers your costs."
+        : x > C.hi ? "Your " + C.what + " is above the typical U.S. range of " + C.rng + ". Make sure local customers will pay it."
+        : "Your " + C.what + " is within the typical U.S. range of " + C.rng + "."));
+    }
+    calc();
+  </script>
+  <script src="/nav.js" defer></script>
+  <script src="/results-bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Coffee Cost per Cup Calculator: Price Lattes &amp; Coffee Drinks</title>
+  <meta name="description" content="Free coffee cost per cup calculator for coffee shops. Find what a latte or coffee drink costs to make, the menu price for your target cost %, and profit per cup." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Coffee Cost per Cup Calculator: Price Lattes &amp; Coffee Drinks" />
+  <meta property="og:description" content="Free coffee cost per cup calculator for coffee shops. Find what a latte or coffee drink costs to make, the menu price for your target cost %, and profit per cup." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Coffee Cost per Cup Calculator: Price Lattes &amp; Coffee Drinks" />
+  <meta name="twitter:description" content="Free coffee cost per cup calculator for coffee shops. Find what a latte or coffee drink costs to make, the menu price for your target cost %, and profit per cup." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Coffee Cost per Cup Calculator",
+  "url": "https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does a cup of coffee cost a coffee shop to make?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 12 oz latte often costs about $1–$2 in beans, milk, cup and syrup. Black drip coffee usually costs well under $1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I price a latte?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the cost per drink by your target cost percentage. A $1.34 latte at a 25% target sells for about $5.50."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What cost percentage should a coffee shop aim for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many shops aim for 30–35% of sales across everything they sell. Coffee drinks are usually lower, often 15–30%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many grams of coffee are in a latte?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most lattes use a double shot, about 16–20 grams of ground coffee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I charge extra for oat milk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most shops do, because alternative milks cost more than dairy per ounce."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Coffee Cost per Cup Calculator",
+      "item": "https://smallbusinesscalculators.com/coffee-cost-per-cup-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="SmallBusinessCalculators home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#15803d"/><rect x="7" y="17" width="4.5" height="8" rx="1.2" fill="#fff"/><rect x="13.75" y="12.5" width="4.5" height="12.5" rx="1.2" fill="#fff"/><rect x="20.5" y="7" width="4.5" height="18" rx="1.2" fill="#fff"/></svg><span>SmallBusiness<span class="brand-accent">Calculators</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/sales-tax-by-state.html">Sales Tax by State</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+            <a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin</a>
+            <a href="/food-truck-break-even-calculator.html">Food Truck Break-Even</a>
+            <a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate</a>
+            <a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing</a>
+            <a href="/lawn-mowing-pricing-calculator.html">Lawn Mowing Pricing</a>
+            <a href="/bakery-pricing-calculator.html">Bakery Pricing</a>
+            <a href="/contractor-markup-calculator.html">Contractor Markup</a>
+            <a href="/hair-salon-pricing-calculator.html">Hair Salon Pricing</a>
+            <a href="/catering-pricing-calculator.html">Catering Pricing</a>
+            <a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing</a>
+            <a href="/dog-grooming-pricing-calculator.html">Dog Grooming Pricing</a>
+            <a href="/photography-pricing-calculator.html">Photography Pricing</a>
+            <a href="/painting-estimate-calculator.html">Painting Estimate</a>
+            <a href="/food-cost-percentage-calculator.html">Food Cost Percentage</a>
+            <a href="/pour-cost-calculator.html">Pour Cost</a>
+            <a href="/handyman-pricing-calculator.html">Handyman Pricing</a>
+            <a href="/auto-detailing-pricing-calculator.html">Auto Detailing Pricing</a>
+            <a href="/window-cleaning-pricing-calculator.html">Window Cleaning Pricing</a>
+            <a href="/snow-removal-pricing-calculator.html">Snow Removal Pricing</a>
+            <a href="/moving-company-pricing-calculator.html">Moving Company Pricing</a>
+            <a href="/junk-removal-pricing-calculator.html">Junk Removal Pricing</a>
+            <a href="/carpet-cleaning-pricing-calculator.html">Carpet Cleaning Pricing</a>
+            <a href="/gutter-cleaning-pricing-calculator.html">Gutter Cleaning Pricing</a>
+            <a href="/dog-walking-pricing-calculator.html">Dog Walking Pricing</a>
+            <a href="/personal-trainer-pricing-calculator.html">Personal Trainer Pricing</a>
+            <a href="/tutoring-rate-calculator.html">Tutoring Rate</a>
+            <a href="/home-daycare-pricing-calculator.html">Home Daycare Pricing</a>
+            <a href="/coffee-cost-per-cup-calculator.html">Coffee Cost per Cup</a>
+            <a href="/screen-printing-pricing-calculator.html">Screen Printing Pricing</a>
+            <a href="/candle-pricing-calculator.html">Candle Pricing</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Coffee Cost per Cup Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Coffee Cost per Cup Calculator</h1>
+
+        <p class="lead">
+          Find what a <strong>latte or coffee drink</strong> costs to make, the <strong>menu price</strong> that hits your target cost %, and your <strong>profit per cup</strong>.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Coffee Cost per Cup Calculator">
+          <div class="calc-card">
+            <h2>One Drink</h2>
+
+            <label for="bean" class="field-label">Coffee Beans per Pound</label>
+            <input type="number" id="bean" inputmode="decimal" value="16" oninput="calc()" />
+            <label for="grams" class="field-label">Coffee per Drink (grams)</label>
+            <input type="number" id="grams" inputmode="decimal" value="18" oninput="calc()" />
+            <div class="field-hint">A double shot is usually 16–20 g. Drip coffee is often 15–20 g per 12 oz.</div>
+            <label for="milk" class="field-label">Milk per Gallon</label>
+            <input type="number" id="milk" inputmode="decimal" value="4.50" oninput="calc()" />
+            <div class="field-hint">Use what you pay for oat or almond milk if that's the drink.</div>
+            <label for="moz" class="field-label">Milk per Drink (oz)</label>
+            <input type="number" id="moz" inputmode="decimal" value="10" oninput="calc()" />
+            <div class="field-hint">Use 0 for black coffee.</div>
+            <label for="cup" class="field-label">Cup, Lid &amp; Sleeve</label>
+            <input type="number" id="cup" inputmode="decimal" value="0.20" oninput="calc()" />
+            <label for="extra" class="field-label">Syrup &amp; Extras</label>
+            <input type="number" id="extra" inputmode="decimal" value="0.15" oninput="calc()" />
+            <label for="target" class="field-label">Target Cost (%)</label>
+            <input type="number" id="target" inputmode="decimal" value="25" oninput="calc()" />
+            <div class="field-hint">Share of the menu price spent on ingredients and cup.</div>
+            <label for="menu" class="field-label">Current Menu Price</label>
+            <input type="number" id="menu" inputmode="decimal" value="5.00" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Suggested Menu Price</div>
+              <div class="result-value" id="price" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Cost per Drink</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Cost % at Current Price</div>
+              <div class="result-value" id="curpct">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit per Drink</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Coffee Cost</div>
+              <div class="result-value" id="cof">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Milk Cost</div>
+              <div class="result-value" id="mlk">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>The calculator is pre-filled with a 12 oz latte: a double shot and 10 oz of milk. Suggested prices are rounded up to the next $0.25.</p>
+          <p>Want this calculator on your website? <a href="/embed.html?calc=coffee-cost-per-cup-calculator.html">Embed it for free</a>.</p>
+        </section>
+
+        <section class="section">
+          <h2>Formulas</h2>
+          <div class="formula-box">
+            <strong>Coffee Cost</strong> = Price per Pound ÷ 453.6 × Grams per Drink<br>
+            <strong>Milk Cost</strong> = Price per Gallon ÷ 128 × Ounces per Drink<br>
+            <strong>Cost per Drink</strong> = Coffee + Milk + Cup + Extras<br>
+            <strong>Menu Price</strong> = Cost per Drink ÷ Target Cost %
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Examples</h2>
+          <ul>
+            <li><strong>12 oz latte:</strong> 18 g of $16/lb beans is $0.63. 10 oz of $4.50 milk is $0.35. Add $0.20 for the cup and $0.15 of syrup for a cost of $1.34. At a 25% target the price is about $5.35, rounded up to <strong>$5.50</strong>. At the current $5.00 price, the cost is 26.7% and the profit is $3.66 per drink.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>What Do Coffee Shops Charge?</h2>
+          <p>
+            Toast data from early 2024 showed U.S. customers paying about $5.46 on average for a latte and about $3.08 for a regular coffee. Prices run higher in big cities.
+          </p>
+          <p>
+            Across everything they sell, many coffee shops aim to spend 30–35% of sales on ingredients. Coffee drinks usually come in lower, which balances out higher-cost food.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Tips for Pricing Coffee Drinks</h2>
+          <ul>
+            <li><strong>Weigh your doses:</strong> a few extra grams per shot adds up over thousands of drinks.</li>
+            <li><strong>Charge for alternative milk:</strong> oat and almond milk cost more than dairy.</li>
+            <li><strong>Re-cost when bean prices change:</strong> coffee prices can move fast.</li>
+            <li><strong>Price sizes by cost, not volume:</strong> a bigger cup should keep the same or better margin.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/food-cost-percentage-calculator.html">Food Cost Percentage Calculator</a></li>
+            <li><a href="/pour-cost-calculator.html">Pour Cost Calculator</a></li>
+            <li><a href="/bakery-pricing-calculator.html">Bakery Pricing Calculator</a></li>
+            <li><a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How much does a cup of coffee cost a coffee shop to make?</h3>
+            <p>A 12 oz latte often costs about $1–$2 in beans, milk, cup and syrup. Black drip coffee usually costs well under $1.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I price a latte?</h3>
+            <p>Divide the cost per drink by your target cost percentage. A $1.34 latte at a 25% target sells for about $5.50.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What cost percentage should a coffee shop aim for?</h3>
+            <p>Many shops aim for 30–35% of sales across everything they sell. Coffee drinks are usually lower, often 15–30%.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many grams of coffee are in a latte?</h3>
+            <p>Most lattes use a double shot, about 16–20 grams of ground coffee.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should I charge extra for oat milk?</h3>
+            <p>Most shops do, because alternative milks cost more than dairy per ounce.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://pos.toasttab.com/blog/on-the-line/how-much-is-a-cup-of-coffee" rel="nofollow noopener" target="_blank">Toast: How much does every type of coffee cost?</a></li>
+            <li><a href="https://freshcup.com/cost-of-goods-and-profitability/" rel="nofollow noopener" target="_blank">Fresh Cup: Cost of goods and profitability</a></li>
+            <li><a href="https://squareup.com/us/en/the-bottom-line/operating-your-business/how-to-price-coffee-drinks" rel="nofollow noopener" target="_blank">Square: How to price coffee drinks</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/embed.html" class="sbc-footer__link">Free Widgets</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const b = num("bean"), g = num("grams"), mk = num("milk"), mo = num("moz"), cu = num("cup"), ex = num("extra"), t = num("target"), m = num("menu");
+      const ids = ["price", "cost", "curpct", "profit", "cof", "mlk", "verdict"];
+      if (![b, g, mk, mo, cu, ex].every(ok)) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const cof = b / 453.592 * g, ml = mk / 128 * mo, cost = cof + ml + cu + ex;
+      set("cof", usd(cof)); set("mlk", usd(ml)); set("cost", usd(cost));
+      if (ok(t) && t > 0 && t < 100) set("price", usd(Math.ceil(cost / (t / 100) * 4 - 1e-9) / 4)); else set("price", "—");
+      if (ok(m) && m > 0) {
+        const cp = cost / m * 100;
+        set("curpct", pct(cp)); set("profit", usd(m - cost));
+        set("verdict", cp > 35 ? "Your cost is above 35% of the price. Many coffee shops aim for 30–35% across everything they sell, and coffee drinks should be lower."
+          : cp > 30 ? "Your cost is 30–35% of the price, the overall target many coffee shops use. Coffee drinks usually run lower to make up for food."
+          : "Your cost is under 30% of the price, which is typical for coffee drinks.");
+      } else { set("curpct", "—"); set("profit", "—"); set("verdict", "—"); }
+    }
+    calc();
+  </script>
+  <script src="/nav.js" defer></script>
+  <script src="/results-bar.js" defer></script>
+</body>
+</html>

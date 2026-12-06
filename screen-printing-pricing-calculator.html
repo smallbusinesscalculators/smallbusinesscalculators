@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Screen Printing Pricing Calculator: Price per Shirt</title>
+  <meta name="description" content="Free screen printing pricing calculator. Price custom t-shirt orders per shirt from quantity, ink colors, blank cost, screen setup, press time and margin." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smallbusinesscalculators.com/screen-printing-pricing-calculator.html" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Screen Printing Pricing Calculator: Price per Shirt" />
+  <meta property="og:description" content="Free screen printing pricing calculator. Price custom t-shirt orders per shirt from quantity, ink colors, blank cost, screen setup, press time and margin." />
+  <meta property="og:url" content="https://smallbusinesscalculators.com/screen-printing-pricing-calculator.html" />
+  <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta property="og:site_name" content="SmallBusinessCalculators" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Screen Printing Pricing Calculator: Price per Shirt" />
+  <meta name="twitter:description" content="Free screen printing pricing calculator. Price custom t-shirt orders per shirt from quantity, ink colors, blank cost, screen setup, press time and margin." />
+  <meta name="twitter:image" content="https://smallbusinesscalculators.com/og.png" />
+  <meta name="twitter:url" content="https://smallbusinesscalculators.com/screen-printing-pricing-calculator.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .calc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .calc-card h2,
+    .calc-card h3 {
+      margin-top: 0;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btnrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .secondary-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+      border-color: #bfd0ea;
+      text-decoration: none;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-row:last-child {
+      border-bottom: none;
+    }
+
+    .result-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .result-value {
+      font-weight: 800;
+    }
+
+    .formula-box {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      line-height: 1.8;
+    }
+
+    .section-link-list li + li {
+      margin-top: 8px;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Screen Printing Pricing Calculator",
+  "url": "https://smallbusinesscalculators.com/screen-printing-pricing-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Oldenburg",
+    "url": "https://smallbusinesscalculators.com/john-oldenburg.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much should I charge per shirt for screen printing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add blanks, ink, screen setup and press time for the order, divide by one minus your margin, then by the number of shirts. Small orders cost more per shirt because of setup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much is a screen setup fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many shops charge about $20–$50 per color, per print location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does screen printing get cheaper with more shirts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Setup costs are the same for 24 or 240 shirts, so a bigger order spreads them over more pieces."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good minimum order for screen printing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many shops set 12–24 pieces as a minimum; below that, direct-to-garment printing is often cheaper."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I charge more for dark shirts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often yes. Dark garments usually need a white underbase, which is an extra screen and print pass."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smallbusinesscalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Calculators",
+      "item": "https://smallbusinesscalculators.com/calculators.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Screen Printing Pricing Calculator",
+      "item": "https://smallbusinesscalculators.com/screen-printing-pricing-calculator.html"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="SmallBusinessCalculators home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#15803d"/><rect x="7" y="17" width="4.5" height="8" rx="1.2" fill="#fff"/><rect x="13.75" y="12.5" width="4.5" height="12.5" rx="1.2" fill="#fff"/><rect x="20.5" y="7" width="4.5" height="18" rx="1.2" fill="#fff"/></svg><span>SmallBusiness<span class="brand-accent">Calculators</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="/">Home</a>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/calculators.html" class="dropdown-trigger">Calculators</a>
+          <div class="dropdown-menu" role="menu" aria-label="Calculators">
+            <a href="/profit-margin-calculator.html">Profit Margin Calculator</a>
+            <a href="/markup-calculator.html">Markup Calculator</a>
+            <a href="/break-even-calculator.html">Break-even Calculator</a>
+            <a href="/roi-calculator.html">ROI Calculator</a>
+            <a href="/gross-margin-calculator.html">Gross Margin Calculator</a>
+            <a href="/net-profit-calculator.html">Net Profit Calculator</a>
+            <a href="/margin-markup-calculator.html">Margin &amp; Markup Calculator</a>
+            <a href="/discount-calculator.html">Discount Calculator</a>
+            <a href="/sales-tax-calculator.html">Sales Tax Calculator</a>
+            <a href="/sales-tax-by-state.html">Sales Tax by State</a>
+            <a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a>
+            <a href="/restaurant-profit-margin-calculator.html">Restaurant Profit Margin</a>
+            <a href="/food-truck-break-even-calculator.html">Food Truck Break-Even</a>
+            <a href="/freelance-hourly-rate-calculator.html">Freelance Hourly Rate</a>
+            <a href="/cleaning-business-pricing-calculator.html">Cleaning Business Pricing</a>
+            <a href="/lawn-mowing-pricing-calculator.html">Lawn Mowing Pricing</a>
+            <a href="/bakery-pricing-calculator.html">Bakery Pricing</a>
+            <a href="/contractor-markup-calculator.html">Contractor Markup</a>
+            <a href="/hair-salon-pricing-calculator.html">Hair Salon Pricing</a>
+            <a href="/catering-pricing-calculator.html">Catering Pricing</a>
+            <a href="/pressure-washing-pricing-calculator.html">Pressure Washing Pricing</a>
+            <a href="/dog-grooming-pricing-calculator.html">Dog Grooming Pricing</a>
+            <a href="/photography-pricing-calculator.html">Photography Pricing</a>
+            <a href="/painting-estimate-calculator.html">Painting Estimate</a>
+            <a href="/food-cost-percentage-calculator.html">Food Cost Percentage</a>
+            <a href="/pour-cost-calculator.html">Pour Cost</a>
+            <a href="/handyman-pricing-calculator.html">Handyman Pricing</a>
+            <a href="/auto-detailing-pricing-calculator.html">Auto Detailing Pricing</a>
+            <a href="/window-cleaning-pricing-calculator.html">Window Cleaning Pricing</a>
+            <a href="/snow-removal-pricing-calculator.html">Snow Removal Pricing</a>
+            <a href="/moving-company-pricing-calculator.html">Moving Company Pricing</a>
+            <a href="/junk-removal-pricing-calculator.html">Junk Removal Pricing</a>
+            <a href="/carpet-cleaning-pricing-calculator.html">Carpet Cleaning Pricing</a>
+            <a href="/gutter-cleaning-pricing-calculator.html">Gutter Cleaning Pricing</a>
+            <a href="/dog-walking-pricing-calculator.html">Dog Walking Pricing</a>
+            <a href="/personal-trainer-pricing-calculator.html">Personal Trainer Pricing</a>
+            <a href="/tutoring-rate-calculator.html">Tutoring Rate</a>
+            <a href="/home-daycare-pricing-calculator.html">Home Daycare Pricing</a>
+            <a href="/coffee-cost-per-cup-calculator.html">Coffee Cost per Cup</a>
+            <a href="/screen-printing-pricing-calculator.html">Screen Printing Pricing</a>
+            <a href="/candle-pricing-calculator.html">Candle Pricing</a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-dropdown">
+          <a href="/profitability-guide.html" class="dropdown-trigger">Guides</a>
+          <div class="dropdown-menu" role="menu" aria-label="Guides">
+            <a href="/profitability-guide.html">Profitability Guide</a>
+            <a href="/what-is-a-good-profit-margin.html">What Is a Good Profit Margin?</a>
+            <a href="/margin-vs-markup.html">Margin vs Markup</a>
+            <a href="/gross-margin-vs-net-margin.html">Gross Margin vs Net Margin</a>
+            <a href="/how-to-calculate-profit-margin.html">How to Calculate Profit Margin</a>
+            <a href="/profit-margin-by-industry.html">Profit Margin by Industry</a>
+            <a href="/sales-tax-discount-order-of-operations.html">Sales Tax &amp; Discount Order</a>
+            <a href="/discounting-without-killing-margin.html">Discounting Without Killing Margin</a>
+          </div>
+        </div>
+
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="calc-wrap">
+
+      <a href="/calculators.html" class="back-link">← All calculators</a>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> › <a href="/calculators.html">Calculators</a> › <span>Screen Printing Pricing Calculator</span>
+      </nav>
+
+      <header class="section">
+        <h1>Screen Printing Pricing Calculator</h1>
+
+        <p class="lead">
+          Price a <strong>screen printing</strong> order per shirt from quantity, <strong>ink colors</strong>, blank cost, <strong>screen setup</strong>, press time and <strong>target margin</strong>.
+        </p>
+      </header>
+
+      <main>
+        <section class="calc-grid" aria-label="Screen Printing Pricing Calculator">
+          <div class="calc-card">
+            <h2>The Order</h2>
+
+            <label for="qty" class="field-label">Number of Shirts</label>
+            <input type="number" id="qty" inputmode="decimal" value="48" oninput="calc()" />
+            <label for="colors" class="field-label">Ink Colors</label>
+            <input type="number" id="colors" inputmode="decimal" value="2" oninput="calc()" />
+            <div class="field-hint">Each color needs its own screen.</div>
+            <label for="blank" class="field-label">Blank Shirt Cost</label>
+            <input type="number" id="blank" inputmode="decimal" value="3.50" oninput="calc()" />
+            <label for="ink" class="field-label">Ink per Shirt per Color</label>
+            <input type="number" id="ink" inputmode="decimal" value="0.20" oninput="calc()" />
+            <label for="setup" class="field-label">Setup Cost per Color</label>
+            <input type="number" id="setup" inputmode="decimal" value="15" oninput="calc()" />
+            <div class="field-hint">Screen, emulsion, film and your setup and cleanup time.</div>
+            <label for="speed" class="field-label">Shirts Printed per Hour</label>
+            <input type="number" id="speed" inputmode="decimal" value="60" oninput="calc()" />
+            <label for="rate" class="field-label">Labor Cost per Hour</label>
+            <input type="number" id="rate" inputmode="decimal" value="20" oninput="calc()" />
+            <label for="margin" class="field-label">Target Profit Margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" value="40" oninput="calc()" />
+          </div>
+
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <div class="result-row">
+              <div class="result-label">Price per Shirt</div>
+              <div class="result-value" id="price" data-primary>—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Order Total</div>
+              <div class="result-value" id="total">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Cost per Shirt</div>
+              <div class="result-value" id="cost">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Setup Cost per Shirt</div>
+              <div class="result-value" id="setpc">—</div>
+            </div>
+            <div class="result-row">
+              <div class="result-label">Profit on Order</div>
+              <div class="result-value" id="profit">—</div>
+            </div>
+
+            <div class="note" id="verdict">—</div>
+          </div>
+        </section>
+
+        <section class="section calc-intro">
+          <h2>About This Calculator</h2>
+          <p>The calculator is pre-filled with 48 shirts and a two-color front print. Prices per shirt are rounded up to the next $0.25.</p>
+          <p>Want this calculator on your website? <a href="/embed.html?calc=screen-printing-pricing-calculator.html">Embed it for free</a>.</p>
+        </section>
+
+        <section class="section">
+          <h2>Formulas</h2>
+          <div class="formula-box">
+            <strong>Order Cost</strong> = Shirts × Blank + Shirts × Colors × Ink + Colors × Setup + Shirts ÷ Speed × Labor<br>
+            <strong>Price per Shirt</strong> = Order Cost ÷ (1 − Target Margin %) ÷ Shirts, rounded up<br>
+            <strong>Setup per Shirt</strong> = Colors × Setup Cost ÷ Shirts
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Examples</h2>
+          <ul>
+            <li><strong>48 shirts, two colors:</strong> blanks $168, ink $19.20, setup $30 and 48 minutes of press time at $20 an hour ($16) add up to $233.20. At a 40% margin: $233.20 ÷ 0.60 ÷ 48 = $8.10, rounded up to <strong>$8.25 per shirt</strong>, or $396 for the order.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>What Do Screen Printers Charge?</h2>
+          <p>
+            Many shops charge a setup or screen fee of about $20–$50 per color, so a three-color design can add $75–$150 before any shirt is printed. Others build setup into the per-shirt price.
+          </p>
+          <p>
+            The price per shirt drops as the order grows, because the same setup cost is shared by more shirts. Many shops recommend 24 or more pieces for screen printing.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Tips for Pricing Screen Printing</h2>
+          <ul>
+            <li><strong>Use price breaks:</strong> publish lower per-shirt prices at 24, 48, 72 and 144 pieces.</li>
+            <li><strong>Charge per location:</strong> a back print needs its own screens and press time.</li>
+            <li><strong>Add for dark shirts:</strong> an underbase is one more screen and pass.</li>
+            <li><strong>Set a minimum order:</strong> very small runs rarely pay for setup.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Related Calculators</h2>
+          <ul class="section-link-list">
+            <li><a href="/markup-calculator.html">Markup Calculator</a></li>
+            <li><a href="/contribution-margin-calculator.html">Contribution Margin Calculator</a></li>
+            <li><a href="/candle-pricing-calculator.html">Candle Pricing Calculator</a></li>
+            <li><a href="/break-even-calculator.html">Break-Even Calculator</a></li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How much should I charge per shirt for screen printing?</h3>
+            <p>Add blanks, ink, screen setup and press time for the order, divide by one minus your margin, then by the number of shirts. Small orders cost more per shirt because of setup.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much is a screen setup fee?</h3>
+            <p>Many shops charge about $20–$50 per color, per print location.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Why does screen printing get cheaper with more shirts?</h3>
+            <p>Setup costs are the same for 24 or 240 shirts, so a bigger order spreads them over more pieces.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a good minimum order for screen printing?</h3>
+            <p>Many shops set 12–24 pieces as a minimum; below that, direct-to-garment printing is often cheaper.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should I charge more for dark shirts?</h3>
+            <p>Often yes. Dark garments usually need a white underbase, which is an extra screen and print pass.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Sources</h2>
+          <p>Industry figures on this page come from these U.S. sources:</p>
+          <ul>
+            <li><a href="https://www.customink.com/blog/bulk-custom-shirts-guide/" rel="nofollow noopener" target="_blank">Custom Ink: Bulk custom shirts guide</a></li>
+            <li><a href="https://www.printful.com/blog/custom-t-shirts-cost-in-bulk" rel="nofollow noopener" target="_blank">Printful: Custom t-shirt costs in bulk</a></li>
+          </ul>
+          <p>By <a href="/john-oldenburg.html">John Oldenburg</a>. Figures are general U.S. benchmarks for planning, not financial advice.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="sbc-footer">
+    <div class="sbc-footer__inner">
+      <div class="sbc-footer__brand">
+        <div class="sbc-footer__logo">SmallBusinessCalculators</div>
+        <p class="sbc-footer__tagline">
+          Fast, simple calculators for pricing, profit, and small business decisions.
+        </p>
+
+        <a class="sbc-footer__email" href="mailto:contact@smallbusinesscalculators.com">
+          contact@smallbusinesscalculators.com
+        </a>
+      </div>
+
+      <nav class="sbc-footer__nav" aria-label="Footer">
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Site</div>
+          <a href="/" class="sbc-footer__link">Home</a>
+          <a href="/about.html" class="sbc-footer__link">About</a>
+          <a href="/contact.html" class="sbc-footer__link">Contact</a>
+          <a href="/embed.html" class="sbc-footer__link">Free Widgets</a>
+          <a href="/sitemap.xml" class="sbc-footer__link">Sitemap</a>
+          <a href="/robots.txt" class="sbc-footer__link">Robots</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Calculators</div>
+          <a href="/profit-margin-calculator.html" class="sbc-footer__link">Profit Margin Calculator</a>
+          <a href="/gross-margin-calculator.html" class="sbc-footer__link">Gross Margin Calculator</a>
+          <a href="/markup-calculator.html" class="sbc-footer__link">Markup Calculator</a>
+          <a href="/break-even-calculator.html" class="sbc-footer__link">Break-Even Calculator</a>
+          <a href="/roi-calculator.html" class="sbc-footer__link">ROI Calculator</a>
+          <a href="/contribution-margin-calculator.html" class="sbc-footer__link">Contribution Margin Calculator</a>
+          <a href="/net-profit-calculator.html" class="sbc-footer__link">Net Profit Calculator</a>
+          <a href="/margin-markup-calculator.html" class="sbc-footer__link">Margin vs Markup Calculator</a>
+          <a href="/discount-calculator.html" class="sbc-footer__link">Discount Calculator</a>
+          <a href="/sales-tax-calculator.html" class="sbc-footer__link">Sales Tax Calculator</a>
+        </div>
+
+        <div class="sbc-footer__col">
+          <div class="sbc-footer__heading">Guides</div>
+          <a href="/profitability-guide.html" class="sbc-footer__link">Profitability Guide</a>
+          <a href="/margin-vs-markup.html" class="sbc-footer__link">Margin vs Markup</a>
+          <a href="/how-to-calculate-profit-margin.html" class="sbc-footer__link">How to Calculate Profit Margin</a>
+          <a href="/privacy-policy.html" class="sbc-footer__link">Privacy Policy</a>
+          <a href="/terms.html" class="sbc-footer__link">Terms of Use</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="sbc-footer__bottom">
+      <div>© <span id="sbcYear"></span> SmallBusinessCalculators.com</div>
+      <div class="sbc-footer__note">
+        Information provided is for educational purposes and does not constitute financial, tax, or legal advice.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function num(id) { return parseFloat(document.getElementById(id).value); }
+    function ok(x) { return typeof x === "number" && isFinite(x) && x >= 0; }
+    function money(x) {
+      return x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    }
+    function pct(x) { return isFinite(x) ? x.toFixed(1) + "%" : "—"; }
+    function set(id, v) { document.getElementById(id).innerText = v; }
+    (function () {
+      var el = document.getElementById("sbcYear");
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+
+    function calc() {
+      const q = num("qty"), c = num("colors"), b = num("blank"), i = num("ink"), su = num("setup"), sp = num("speed"), r = num("rate"), m = num("margin");
+      const ids = ["price", "total", "cost", "setpc", "profit", "verdict"];
+      if (![q, c, b, i, su, sp, r, m].every(ok) || q === 0 || sp === 0 || m >= 100) { ids.forEach(id => set(id, "—")); return; }
+      const usd = x => x.toLocaleString("en-US", { style: "currency", currency: "USD" });
+      const cost = q * b + q * c * i + c * su + q / sp * r;
+      const each = Math.ceil(cost / (1 - m / 100) / q * 4 - 1e-9) / 4, total = each * q;
+      set("price", usd(each)); set("total", usd(total)); set("cost", usd(cost / q)); set("profit", usd(total - cost));
+      const sp1 = c * su / q;
+      set("setpc", usd(sp1));
+      set("verdict", sp1 > 1 ? "Setup adds more than $1 per shirt on this order. For small runs, many shops charge a separate setup fee of $20–$50 per color instead."
+        : "Setup is spread over enough shirts to add less than $1 each. Larger orders lower the price per shirt further.");
+    }
+    calc();
+  </script>
+  <script src="/nav.js" defer></script>
+  <script src="/results-bar.js" defer></script>
+</body>
+</html>

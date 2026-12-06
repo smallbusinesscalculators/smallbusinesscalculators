@@ -1,5 +1,10 @@
 [
   {
+    "slug": "auto-detailing-pricing-calculator.html",
+    "name": "Auto Detailing Pricing Calculator",
+    "height": 1500
+  },
+  {
     "slug": "bakery-pricing-calculator.html",
     "name": "Bakery Pricing Calculator",
     "height": 1420
@@ -10,6 +15,16 @@
     "height": 952
   },
   {
+    "slug": "candle-pricing-calculator.html",
+    "name": "Candle Pricing Calculator",
+    "height": 1500
+  },
+  {
+    "slug": "carpet-cleaning-pricing-calculator.html",
+    "name": "Carpet Cleaning Pricing Calculator",
+    "height": 1500
+  },
+  {
     "slug": "catering-pricing-calculator.html",
     "name": "Catering Pricing Calculator",
     "height": 1513
@@ -18,6 +33,11 @@
     "slug": "cleaning-business-pricing-calculator.html",
     "name": "Cleaning Business Pricing Calculator",
     "height": 1436
+  },
+  {
+    "slug": "coffee-cost-per-cup-calculator.html",
+    "name": "Coffee Cost per Cup Calculator",
+    "height": 1500
   },
   {
     "slug": "contractor-markup-calculator.html",
@@ -40,6 +60,11 @@
     "height": 1406
   },
   {
+    "slug": "dog-walking-pricing-calculator.html",
+    "name": "Dog Walking Pricing Calculator",
+    "height": 1500
+  },
+  {
     "slug": "food-cost-percentage-calculator.html",
     "name": "Food Cost Percentage Calculator",
     "height": 1252
@@ -55,6 +80,11 @@
     "height": 1393
   },
   {
+    "slug": "gutter-cleaning-pricing-calculator.html",
+    "name": "Gutter Cleaning Pricing Calculator",
+    "height": 1500
+  },
+  {
     "slug": "hair-salon-pricing-calculator.html",
     "name": "Hair Salon Pricing Calculator",
     "height": 1165
@@ -63,6 +93,16 @@
     "slug": "handyman-pricing-calculator.html",
     "name": "Handyman Pricing Calculator",
     "height": 1400
+  },
+  {
+    "slug": "home-daycare-pricing-calculator.html",
+    "name": "Home Daycare Pricing Calculator",
+    "height": 1500
+  },
+  {
+    "slug": "junk-removal-pricing-calculator.html",
+    "name": "Junk Removal Pricing Calculator",
+    "height": 1500
   },
   {
     "slug": "lawn-mowing-pricing-calculator.html",
@@ -80,6 +120,11 @@
     "height": 777
   },
   {
+    "slug": "moving-company-pricing-calculator.html",
+    "name": "Moving Company Pricing Calculator",
+    "height": 1500
+  },
+  {
     "slug": "net-profit-calculator.html",
     "name": "Net Profit Calculator",
     "height": 744
@@ -88,6 +133,11 @@
     "slug": "painting-estimate-calculator.html",
     "name": "Painting Estimate Calculator",
     "height": 1610
+  },
+  {
+    "slug": "personal-trainer-pricing-calculator.html",
+    "name": "Personal Trainer Pricing Calculator",
+    "height": 1500
   },
   {
     "slug": "photography-pricing-calculator.html",
@@ -123,5 +173,25 @@
     "slug": "sales-tax-calculator.html",
     "name": "Sales Tax Calculator",
     "height": 679
+  },
+  {
+    "slug": "screen-printing-pricing-calculator.html",
+    "name": "Screen Printing Pricing Calculator",
+    "height": 1500
+  },
+  {
+    "slug": "snow-removal-pricing-calculator.html",
+    "name": "Snow Removal Pricing Calculator",
+    "height": 1500
+  },
+  {
+    "slug": "tutoring-rate-calculator.html",
+    "name": "Tutoring Rate Calculator",
+    "height": 1500
+  },
+  {
+    "slug": "window-cleaning-pricing-calculator.html",
+    "name": "Window Cleaning Pricing Calculator",
+    "height": 1500
   }
 ]
