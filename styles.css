@@ -929,3 +929,22 @@ button:hover,
 h2[id] {
   scroll-margin-top: 90px;
 }
+
+/* DESKTOP: long Calculators menu in columns so every link fits on screen */
+@media (min-width: 761px) {
+  .nav .dropdown-menu[aria-label="Calculators"] {
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(720px, calc(100vw - 32px));
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    column-count: 3;
+    column-gap: 4px;
+  }
+
+  .nav .dropdown-menu[aria-label="Calculators"] a {
+    padding: 7px 10px;
+    font-size: 0.93rem;
+    break-inside: avoid;
+  }
+}
