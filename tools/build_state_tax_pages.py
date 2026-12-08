@@ -51,14 +51,18 @@ def notes_for(s):
         out.append(f"{poss(n)} {pct(s['statewide_rate'])} includes a mandatory {pct(s['mandatory_local_addon'])} local add-on that applies everywhere in the state "
                    f"(the state-level rate itself is {pct(s['state_rate'])}).")
     if n == "New Jersey":
-        out.append("Salem County is not subject to the statewide rate and uses a lower local rate instead.")
+        out.append("New Jersey has no general local sales taxes, except Salem County, which is not subject to the statewide rate and charges a lower rate instead.")
+    if n == "Hawaii":
+        out.append("Hawaii's tax is a general excise tax (GET) charged to the business rather than a sales tax on the buyer. "
+                   "Businesses may pass it on to customers, so the amount on a receipt can be slightly higher than the rate shown here.")
     if n == "Alaska":
         out.append("Alaska has no statewide sales tax, but many cities and boroughs charge a local sales tax.")
     elif s["statewide_rate"] == 0:
         out.append(f"{n} has no statewide sales tax and no general local sales taxes.")
     for ch in s.get("schedule", []):
         d = datetime.date.fromisoformat(ch["effective"])
-        out.append(f"The rate is scheduled to change to {pct(ch['statewide_rate'])} on {human(d)}. This calculator switches automatically on that date.")
+        out.append(f"The rate is scheduled to change to {pct(ch['statewide_rate'])} on {human(d)}"
+                   + (f" ({ch['why']})" if ch.get('why') else "") + ". This calculator switches automatically on that date.")
     if s["avg_local_rate"] > 0 and n != "Alaska":
         out.append(f"Cities, counties and special districts in {n} add local sales tax on top of the statewide rate, "
                    f"so the rate at a specific address is often higher.")
@@ -72,6 +76,8 @@ def poss(n):
 def page(s):
     n, url = s["name"], BASE + s["slug"]
     rate, local, comb = s["statewide_rate"], s["avg_local_rate"], s["avg_combined_rate"]
+    if local < 0:
+        comb = rate  # e.g. New Jersey: only Salem County is below; explained in the notes
     r = rank_of(s)
     no_tax = rate == 0
     title = f"{n} Sales Tax Calculator ({VERIFIED.year}): {pct(rate)} Statewide Rate" if not no_tax else f"{n} Sales Tax Calculator ({VERIFIED.year}): No Statewide Sales Tax"
@@ -82,13 +88,14 @@ def page(s):
             f"{n} has <strong>no statewide sales tax</strong>." + (f" Local taxes average <strong>{pct(local)}</strong>." if local > 0 else ""))
     ex_amt = 100.0
     ex_local = max(local, 0)
-    ex_tax = round(ex_amt * (rate + ex_local) / 100, 2)
+    from decimal import Decimal, ROUND_HALF_UP
+    ex_tax = float((Decimal(str(ex_amt)) * (Decimal(str(rate)) + Decimal(str(ex_local))) / 100).quantize(Decimal("0.01"), ROUND_HALF_UP))
     notes = "\n".join(f"            <li>{html.escape(x)}</li>" for x in notes_for(s))
     rank_line = (f"<p>{n} has the <strong>#{r}</strong> highest statewide rate of the 45 states plus DC that charge one.</p>" if r else "")
     faqs = [
         (f"What is the sales tax rate in {n}?",
          (f"The statewide sales tax rate in {n} is {pct(rate)}. Local sales taxes average {pct(ex_local)}, so the average combined rate is {pct(comb)}. "
-          f"The exact rate depends on the city and county." if not no_tax else
+          + (f"The exact rate depends on the city and county." if local > 0 else f"{n} has no general local sales taxes.") if not no_tax else
           f"{n} has no statewide sales tax." + (f" Local sales taxes average {pct(local)}." if local > 0 else ""))),
         (f"How do I calculate sales tax in {n}?",
          f"Multiply the price by the combined rate (statewide {pct(rate)} plus your local rate) and divide by 100. "

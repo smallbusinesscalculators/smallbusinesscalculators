@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>South Dakota Sales Tax Calculator (2026): 4.2% Statewide Rate</title>
-  <meta name="description" content="Free South Dakota sales tax calculator. Add South Dakota&#x27;s 4.2% statewide rate plus your local rate to any price, or remove tax from a total. Rates verified December 5, 2026." />
+  <meta name="description" content="Free South Dakota sales tax calculator. Add South Dakota&#x27;s 4.2% statewide rate plus your local rate to any price, or remove tax from a total. Rates verified December 8, 2026." />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://smallbusinesscalculators.com/sales-tax-calculator-south-dakota.html" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -13,7 +13,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="South Dakota Sales Tax Calculator (2026): 4.2% Statewide Rate" />
-  <meta property="og:description" content="Free South Dakota sales tax calculator. Add South Dakota&#x27;s 4.2% statewide rate plus your local rate to any price, or remove tax from a total. Rates verified December 5, 2026." />
+  <meta property="og:description" content="Free South Dakota sales tax calculator. Add South Dakota&#x27;s 4.2% statewide rate plus your local rate to any price, or remove tax from a total. Rates verified December 8, 2026." />
   <meta property="og:url" content="https://smallbusinesscalculators.com/sales-tax-calculator-south-dakota.html" />
   <meta property="og:image" content="https://smallbusinesscalculators.com/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -218,7 +218,7 @@
 
             <label for="state" class="field-label">South Dakota Statewide Rate (%)</label>
             <input type="number" id="state" inputmode="decimal" step="0.001" value="4.2" oninput="calc()" />
-            <div class="field-hint">Rate verified December 5, 2026.</div>
+            <div class="field-hint">Rate verified December 8, 2026.</div>
 
             <label for="local" class="field-label">Local Rate (%)</label>
             <input type="number" id="local" inputmode="decimal" step="0.001" value="1.91" oninput="calc()" />
@@ -265,9 +265,10 @@
           </div>
           <p>South Dakota has the <strong>#40</strong> highest statewide rate of the 45 states plus DC that charge one.</p>
           <ul>
+            <li>The rate is scheduled to change to 4.5% on July 1, 2027 (the temporary cut to 4.2% ends on June 30, 2027). This calculator switches automatically on that date.</li>
             <li>Cities, counties and special districts in South Dakota add local sales tax on top of the statewide rate, so the rate at a specific address is often higher.</li>
           </ul>
-          <p class="verified">Rates as of July 1, 2026; verified against two sources on December 5, 2026. Average local rates are population-weighted.</p>
+          <p class="verified">Rates as of July 1, 2026; verified against two sources on December 8, 2026. Average local rates are population-weighted.</p>
         </section>
 
         <section class="section">
@@ -384,7 +385,7 @@
   </footer>
 
   <script>
-    var SCHEDULE = [];
+    var SCHEDULE = [{"from": "2027-07-01", "rate": 4.5}];
     (function () {
       var today = new Date().toISOString().slice(0, 10);
       SCHEDULE.forEach(function (c) { if (today >= c.from) document.getElementById("state").value = c.rate; });
