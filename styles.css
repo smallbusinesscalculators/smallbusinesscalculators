@@ -986,3 +986,10 @@ h2[id] {
 @media (max-width: 560px) {
   .guide-columns { columns: 1; }
 }
+
+/* Short estimate disclaimer under calculator results */
+.result-disclaimer {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
