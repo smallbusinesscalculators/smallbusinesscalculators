@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-05",
+  "verified": "2026-12-08",
   "rates_as_of": "2026-07-01",
   "sources": {
     "primary": {
@@ -15,7 +15,7 @@
       "url": "https://www.taxadmin.org/state-tax-agencies"
     }
   },
-  "notes": "statewide_rate = state_rate + mandatory_local_addon (CA 1.25, UT 1.25, VA 1.0). Both sources agreed for all states on the verified date.",
+  "notes": "statewide_rate = state_rate + mandatory_local_addon (CA 1.25, UT 1.25, VA 1.0). Both sources agreed for all states on the verified date. Rechecked 2026-12-08: no statewide rate changes July-Dec 2026; scheduled: DC 7.0% from 2027-10-01 (OTR), SD 4.5% from 2027-07-01 (HB1137 sunset, SD DOR).",
   "states": [
     {
       "name": "Alabama",
@@ -109,7 +109,8 @@
         {
           "effective": "2027-10-01",
           "statewide_rate": 7.0,
-          "source": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes"
+          "source": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes",
+          "why": "the increase was delayed from October 1, 2026"
         }
       ]
     },
@@ -441,7 +442,14 @@
       "statewide_rate": 4.2,
       "avg_local_rate": 1.91,
       "avg_combined_rate": 6.11,
-      "schedule": []
+      "schedule": [
+        {
+          "effective": "2027-07-01",
+          "statewide_rate": 4.5,
+          "why": "the temporary cut to 4.2% ends on June 30, 2027",
+          "source": "https://dor.sd.gov/businesses/taxes/sales-use-tax/2023-legislative-updates/"
+        }
+      ]
     },
     {
       "name": "Tennessee",
