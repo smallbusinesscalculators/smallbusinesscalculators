@@ -186,7 +186,7 @@
       "name": "How much should I charge to mow a lawn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many U.S. lawn care businesses charge $45–$90 per visit for a standard mow, trim, edge and blow. A 1/4-acre lot is often around $50–$55. Work out your own price from your time, labor, equipment and target margin."
+        "text": "Housecall Pro puts a standard residential visit at about $50–$80 for mowing, trimming and blowing, and $45–$85 for weekly mowing of a 1/4-acre lot. Work out your own price from your time, labor, equipment and target margin."
       }
     },
     {
@@ -202,7 +202,7 @@
       "name": "Should I charge by the hour or per lawn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most lawn care businesses quote a flat price per visit, worked out from how long the lawn takes. Customers prefer a fixed price, and you keep the gain when your crew gets faster."
+        "text": "A flat price per visit, worked out from how long the lawn takes, is easy for customers to accept, and you keep the gain when your crew gets faster. Jobber suggests hourly pricing for unpredictable jobs like overgrown lawns."
       }
     },
     {
@@ -210,7 +210,7 @@
       "name": "What profit margin should a lawn care business aim for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many owners aim for 30–40% on each job before their own salary. Equipment wear and fuel are easy to forget, so include them in your costs."
+        "text": "There's no single benchmark; Jobber's own example uses a 20% margin. Equipment wear and fuel are easy to forget, so include them in your costs."
       }
     },
     {
@@ -218,7 +218,7 @@
       "name": "Should I charge more for the first cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Overgrown lawns can take twice as long, so many businesses charge $75–$150 or more for the first cut, then a lower recurring price."
+        "text": "Yes. Overgrown lawns take longer, and Housecall Pro puts an overgrown lawn or first cut at about $70–$150 or more, then a lower recurring price."
       }
     }
   ]
@@ -462,11 +462,11 @@
             <table>
               <thead><tr><th>Pricing method</th><th>Typical range</th></tr></thead>
               <tbody>
-                <tr><td>Standard residential visit</td><td>$45–$90</td></tr>
-                <tr><td>1/4-acre lot</td><td>about $50–$55</td></tr>
-                <tr><td>Weekly service</td><td>$40–$70 per visit</td></tr>
-                <tr><td>Overgrown lawn / first cut</td><td>$75–$150+</td></tr>
-                <tr><td>Per hour</td><td>$30–$65</td></tr>
+                <tr><td>Standard residential visit</td><td>$50–$80</td></tr>
+                <tr><td>1/4-acre lot, weekly</td><td>$45–$85</td></tr>
+                <tr><td>Weekly mow, trim and edge</td><td>$43–$70 per visit</td></tr>
+                <tr><td>Overgrown lawn / first cut</td><td>$70–$150+</td></tr>
+                <tr><td>Per hour</td><td>$32–$68</td></tr>
               </tbody>
             </table>
           </div>
@@ -478,7 +478,7 @@
           <ul>
             <li><strong>Build tight routes:</strong> less drive time between lawns is the fastest way to raise profit per hour.</li>
             <li><strong>Set a minimum charge:</strong> small lawns still cost you drive time and setup, so don't go below your minimum.</li>
-            <li><strong>Charge extra for the first cut:</strong> overgrown lawns can take twice as long.</li>
+            <li><strong>Charge extra for the first cut:</strong> overgrown lawns take longer.</li>
             <li><strong>Offer seasonal contracts:</strong> a fixed monthly price smooths cash flow for you and the customer.</li>
           </ul>
         </section>
@@ -497,7 +497,7 @@
           <h2>Frequently Asked Questions</h2>
           <div class="faq-item">
             <h3>How much should I charge to mow a lawn?</h3>
-            <p>Many U.S. lawn care businesses charge $45–$90 per visit for a standard mow, trim, edge and blow. A 1/4-acre lot is often around $50–$55. Work out your own price from your time, labor, equipment and target margin.</p>
+            <p>Housecall Pro puts a standard residential visit at about $50–$80 for mowing, trimming and blowing, and $45–$85 for weekly mowing of a 1/4-acre lot. Work out your own price from your time, labor, equipment and target margin.</p>
           </div>
           <div class="faq-item">
             <h3>How much should I charge per acre?</h3>
@@ -505,15 +505,15 @@
           </div>
           <div class="faq-item">
             <h3>Should I charge by the hour or per lawn?</h3>
-            <p>Most lawn care businesses quote a flat price per visit, worked out from how long the lawn takes. Customers prefer a fixed price, and you keep the gain when your crew gets faster.</p>
+            <p>A flat price per visit, worked out from how long the lawn takes, is easy for customers to accept, and you keep the gain when your crew gets faster. Jobber suggests hourly pricing for unpredictable jobs like overgrown lawns.</p>
           </div>
           <div class="faq-item">
             <h3>What profit margin should a lawn care business aim for?</h3>
-            <p>Many owners aim for 30–40% on each job before their own salary. Equipment wear and fuel are easy to forget, so include them in your costs.</p>
+            <p>There's no single benchmark; Jobber's own example uses a 20% margin. Equipment wear and fuel are easy to forget, so include them in your costs.</p>
           </div>
           <div class="faq-item">
             <h3>Should I charge more for the first cut?</h3>
-            <p>Yes. Overgrown lawns can take twice as long, so many businesses charge $75–$150 or more for the first cut, then a lower recurring price.</p>
+            <p>Yes. Overgrown lawns take longer, and Housecall Pro puts an overgrown lawn or first cut at about $70–$150 or more, then a lower recurring price.</p>
           </div>
         </section>
 
@@ -618,9 +618,9 @@
       set("psf", "$" + (price / sq).toFixed(4));
       const ph = price / total;
       set("hourly", money(ph));
-      set("verdict", price < 45 ? "Below the typical $45–$90 per visit for U.S. residential mowing. Make sure it covers a minimum charge."
-        : price > 90 ? "Above the typical $45–$90 per visit. That's normal for larger lawns; for small lawns, check local prices."
-        : "Within the typical U.S. range of $45–$90 per residential visit.");
+      set("verdict", price < 50 ? "Below the typical $50–$80 per visit for U.S. residential mowing. Make sure it covers a minimum charge."
+        : price > 80 ? "Above the typical $50–$80 per visit. That's normal for larger lawns; for small lawns, check local prices."
+        : "Within the typical U.S. range of $50–$80 per residential visit (Housecall Pro).");
     }
     calc();
   </script>

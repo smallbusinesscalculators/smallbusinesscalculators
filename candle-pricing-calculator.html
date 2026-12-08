@@ -186,7 +186,7 @@
       "name": "How do you price handmade candles?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add up wax, fragrance, vessel, wick, packaging, labor and overhead per candle, then multiply by a markup, commonly 3–4× for retail. Wholesale is usually about 2× cost, which is half of a 4× retail price."
+        "text": "Add up wax, fragrance, vessel, wick, packaging, labor and overhead per candle, then multiply by a markup. CandleScience suggests a wholesale price of 2–3× cost, and stores usually sell at about twice wholesale, which puts retail near 4× cost or more."
       }
     },
     {
@@ -218,7 +218,7 @@
       "name": "What fragrance load should I use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many soy candles use 6–10% fragrance by wax weight. Check your wax supplier's maximum."
+        "text": "Check your wax supplier's maximum fragrance load and test burn your candles at the load you choose."
       }
     }
   ]
@@ -362,7 +362,7 @@
             <input type="number" id="frag" inputmode="decimal" value="1.80" oninput="calc()" />
             <label for="load" class="field-label">Fragrance Load (%)</label>
             <input type="number" id="load" inputmode="decimal" value="8" oninput="calc()" />
-            <div class="field-hint">Share of wax weight. Soy candles often use 6–10%.</div>
+            <div class="field-hint">Share of wax weight. Check your wax supplier's maximum.</div>
             <label for="vessel" class="field-label">Jar or Vessel</label>
             <input type="number" id="vessel" inputmode="decimal" value="1.25" oninput="calc()" />
             <label for="wick" class="field-label">Wick</label>
@@ -379,7 +379,7 @@
             <div class="field-hint">Shipping supplies, equipment, booth fees and website, split per candle.</div>
             <label for="mult" class="field-label">Retail Markup (× cost)</label>
             <input type="number" id="mult" inputmode="decimal" value="4" oninput="calc()" />
-            <div class="field-hint">Many makers use 3–4× for retail, so wholesale at half of retail is about 2× cost.</div>
+            <div class="field-hint">CandleScience suggests wholesale at 2–3× cost; stores usually charge about twice wholesale.</div>
           </div>
 
           <div class="calc-card">
@@ -452,7 +452,7 @@
         <section class="section">
           <h2>Tips for Pricing Candles</h2>
           <ul>
-            <li><strong>Count your time:</strong> underpaying yourself is the most common pricing mistake.</li>
+            <li><strong>Count your time:</strong> underpaying yourself is a common pricing mistake.</li>
             <li><strong>Plan for wholesale early:</strong> if wholesale at half of retail barely covers cost, raise retail.</li>
             <li><strong>Include platform fees:</strong> marketplaces and card processing take a share of each sale.</li>
             <li><strong>Buy in bulk:</strong> wax, jars and fragrance get much cheaper by the case.</li>
@@ -473,7 +473,7 @@
           <h2>Frequently Asked Questions</h2>
           <div class="faq-item">
             <h3>How do you price handmade candles?</h3>
-            <p>Add up wax, fragrance, vessel, wick, packaging, labor and overhead per candle, then multiply by a markup, commonly 3–4× for retail. Wholesale is usually about 2× cost, which is half of a 4× retail price.</p>
+            <p>Add up wax, fragrance, vessel, wick, packaging, labor and overhead per candle, then multiply by a markup. CandleScience suggests a wholesale price of 2–3× cost, and stores usually sell at about twice wholesale, which puts retail near 4× cost or more.</p>
           </div>
           <div class="faq-item">
             <h3>How much does it cost to make an 8 oz candle?</h3>
@@ -489,7 +489,7 @@
           </div>
           <div class="faq-item">
             <h3>What fragrance load should I use?</h3>
-            <p>Many soy candles use 6–10% fragrance by wax weight. Check your wax supplier's maximum.</p>
+            <p>Check your wax supplier's maximum fragrance load and test burn your candles at the load you choose.</p>
           </div>
         </section>
 
@@ -588,7 +588,7 @@
       set("price", usd(retail)); set("whole", usd(whole)); set("cost", usd(cost)); set("mat", usd(mat));
       set("rprofit", usd(retail - cost)); set("wprofit", usd(whole - cost));
       set("verdict", whole < cost ? "Your wholesale price is below your cost. Raise your markup or lower your costs before selling to stores."
-        : whole - cost < cost * 0.25 ? "Wholesale leaves only a thin profit. Many makers aim for wholesale at about 2× cost, which means retail near 4× cost."
+        : whole - cost < cost * 0.25 ? "Wholesale leaves only a thin profit. CandleScience suggests wholesale at about 2–3× cost, which means retail near 4× cost or more."
         : "Both retail and wholesale cover your cost with room for profit.");
     }
     calc();
