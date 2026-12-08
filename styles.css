@@ -947,4 +947,21 @@ h2[id] {
     font-size: 0.93rem;
     break-inside: avoid;
   }
+
+  /* Guides menu: two columns, aligned to the right edge so it stays on screen */
+  .nav .dropdown-menu[aria-label="Guides"] {
+    left: auto;
+    right: 0;
+    width: min(560px, calc(100vw - 32px));
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    column-count: 2;
+    column-gap: 4px;
+  }
+
+  .nav .dropdown-menu[aria-label="Guides"] a {
+    padding: 7px 10px;
+    font-size: 0.93rem;
+    break-inside: avoid;
+  }
 }
