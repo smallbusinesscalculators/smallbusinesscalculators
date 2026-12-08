@@ -186,7 +186,7 @@
       "name": "What is the average profit margin for a restaurant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most U.S. restaurants have a net profit margin of about 3–5%. The National Restaurant Association puts a typical restaurant's pre-tax margin at roughly 5%. Above 10% is considered strong."
+        "text": "Toast puts the average U.S. restaurant net profit margin at 3–5%, with margins generally ranging from 0% to 15%. The National Restaurant Association put a typical independent restaurant's pre-tax margin at roughly 5% before the pandemic."
       }
     },
     {
@@ -202,7 +202,7 @@
       "name": "What is a good food cost percentage for a restaurant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most restaurants aim for a food cost of 28–35% of sales."
+        "text": "Toast calls a food cost of 28–35% of sales commendable."
       }
     },
     {
@@ -210,7 +210,7 @@
       "name": "What is prime cost and why does it matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prime cost is food cost plus labor cost. It is usually the largest share of a restaurant's spending, and most operators try to keep it under about 65% of sales."
+        "text": "Prime cost is food cost plus labor cost. It is usually the largest share of a restaurant's spending. Toast suggests keeping it at about 55% of sales or less, down from the 60% target restaurants used before."
       }
     },
     {
@@ -393,11 +393,11 @@
               <div class="result-value" id="foodPct">—</div>
             </div>
             <div class="result-row">
-              <div class="result-label">Labor Cost % <small>(typical: 25–35%)</small></div>
+              <div class="result-label">Labor Cost % <small>(NRA: about 33%)</small></div>
               <div class="result-value" id="laborPct">—</div>
             </div>
             <div class="result-row">
-              <div class="result-label">Prime Cost % <small>(aim: under 65%)</small></div>
+              <div class="result-label">Prime Cost % <small>(Toast: about 55% or less)</small></div>
               <div class="result-value" id="primePct">—</div>
             </div>
 
@@ -444,7 +444,7 @@
             </table>
           </div>
           <p>
-            Prime cost is 60% ($48,000), which is under the 65% line most operators aim for.
+            Prime cost is 60% ($48,000), above Toast's target of about 55%.
             A 7% net margin is above the typical U.S. restaurant, which keeps roughly 3–5 cents of every dollar.
           </p>
         </section>
@@ -452,8 +452,8 @@
         <section class="section">
           <h2>What Is a Good Profit Margin for a Restaurant?</h2>
           <p>
-            Most U.S. restaurants run on thin margins. A net profit margin of 3–5% is typical, and
-            anything above 10% is strong. Your own margin depends on your concept, location, rent and how
+            Most U.S. restaurants run on thin margins. Toast puts the average net profit margin at 3–5%,
+            with margins generally ranging from 0% to 15%. Your own margin depends on your concept, location, rent and how
             tightly you control food and labor cost.
           </p>
           <p>
@@ -465,7 +465,7 @@
         <section class="section">
           <h2>How to Improve Your Restaurant's Profit Margin</h2>
           <ul>
-            <li><strong>Re-price your menu:</strong> cost out every dish and price it for a 28–32% plate cost. Use the <a href="/markup-calculator.html">markup calculator</a> to set prices from cost.</li>
+            <li><strong>Re-price your menu:</strong> cost out every dish and price it for a 28–35% plate cost. Use the <a href="/markup-calculator.html">markup calculator</a> to set prices from cost.</li>
             <li><strong>Watch prime cost weekly:</strong> food plus labor is where most of your money goes. Track it every week, not once a month.</li>
             <li><strong>Schedule labor to sales:</strong> match staff hours to your busiest and slowest dayparts.</li>
             <li><strong>Cut waste:</strong> portion control, first-in first-out storage and a smaller menu all lower food cost.</li>
@@ -489,7 +489,7 @@
           <h2>Frequently Asked Questions</h2>
           <div class="faq-item">
             <h3>What is the average profit margin for a restaurant?</h3>
-            <p>Most U.S. restaurants have a net profit margin of about 3–5%. The National Restaurant Association puts a typical restaurant's pre-tax margin at roughly 5%. Above 10% is considered strong.</p>
+            <p>Toast puts the average U.S. restaurant net profit margin at 3–5%, with margins generally ranging from 0% to 15%. The National Restaurant Association put a typical independent restaurant's pre-tax margin at roughly 5% before the pandemic.</p>
           </div>
           <div class="faq-item">
             <h3>How do you calculate restaurant profit margin?</h3>
@@ -497,11 +497,11 @@
           </div>
           <div class="faq-item">
             <h3>What is a good food cost percentage for a restaurant?</h3>
-            <p>Most restaurants aim for a food cost of 28–35% of sales.</p>
+            <p>Toast calls a food cost of 28–35% of sales commendable.</p>
           </div>
           <div class="faq-item">
             <h3>What is prime cost and why does it matter?</h3>
-            <p>Prime cost is food cost plus labor cost. It is usually the largest share of a restaurant's spending, and most operators try to keep it under about 65% of sales.</p>
+            <p>Prime cost is food cost plus labor cost. It is usually the largest share of a restaurant's spending. Toast suggests keeping it at about 55% of sales or less, down from the 60% target restaurants used before.</p>
           </div>
           <div class="faq-item">
             <h3>What is the difference between gross and net profit margin for a restaurant?</h3>
@@ -610,9 +610,9 @@
       let msg;
       if (m < 0) msg = "You are losing money. Start with prime cost: food and labor together are " + pct(pp) + " of sales.";
       else if (m < 3) msg = "Your margin is below the typical 3–5% for U.S. restaurants.";
-      else if (m <= 10) msg = "Your margin is in a healthy range for a U.S. restaurant.";
-      else msg = "Your margin is strong — above 10% is well ahead of the typical U.S. restaurant.";
-      if (m >= 0 && pp > 65) msg += " Prime cost is above 65%, which is the first place to look for savings.";
+      else if (m <= 10) msg = "Your margin is at or above the 3–5% average Toast reports for U.S. restaurants.";
+      else msg = "Your margin is strong — well above the 3–5% average Toast reports for U.S. restaurants.";
+      if (m >= 0 && pp > 55) msg += " Prime cost is above Toast's target of about 55%, which is the first place to look for savings.";
       set("verdict", msg);
     }
     calc();

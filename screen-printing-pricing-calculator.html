@@ -194,7 +194,7 @@
       "name": "How much is a screen setup fee?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many shops charge about $20–$50 per color, per print location."
+        "text": "Custom Ink's comparison lists setup fees of about $25–$50 per color. Each color in each print location needs its own screen, so a 3-color front and 1-color back is four setups."
       }
     },
     {
@@ -210,7 +210,7 @@
       "name": "What is a good minimum order for screen printing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many shops set 12–24 pieces as a minimum; below that, direct-to-garment printing is often cheaper."
+        "text": "It varies. Printful says local printers may take orders as small as six pieces for a one-color print, and Custom Ink says screen printing is most cost-effective at 48 or more."
       }
     },
     {
@@ -218,7 +218,7 @@
       "name": "Should I charge more for dark shirts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often yes. Dark garments usually need a white underbase, which is an extra screen and print pass."
+        "text": "If your shop prints a white underbase on dark garments, that is one more screen and print pass, so price it like an extra color."
       }
     }
   ]
@@ -429,7 +429,7 @@
         <section class="section">
           <h2>What Do Screen Printers Charge?</h2>
           <p>
-            Many shops charge a setup or screen fee of about $20–$50 per color, so a three-color design can add $75–$150 before any shirt is printed. Others build setup into the per-shirt price.
+            Many shops charge a setup or screen fee of about $25–$50 per color, so a three-color design can add $75–$150 before any shirt is printed. Others build setup into the per-shirt price.
           </p>
           <p>
             The price per shirt drops as the order grows, because the same setup cost is shared by more shirts. Many shops recommend 24 or more pieces for screen printing.
@@ -441,7 +441,7 @@
           <ul>
             <li><strong>Use price breaks:</strong> publish lower per-shirt prices at 24, 48, 72 and 144 pieces.</li>
             <li><strong>Charge per location:</strong> a back print needs its own screens and press time.</li>
-            <li><strong>Add for dark shirts:</strong> an underbase is one more screen and pass.</li>
+            <li><strong>Price extra screens:</strong> any extra screen, such as an underbase on dark shirts, is one more setup and pass.</li>
             <li><strong>Set a minimum order:</strong> very small runs rarely pay for setup.</li>
           </ul>
         </section>
@@ -464,7 +464,7 @@
           </div>
           <div class="faq-item">
             <h3>How much is a screen setup fee?</h3>
-            <p>Many shops charge about $20–$50 per color, per print location.</p>
+            <p>Custom Ink's comparison lists setup fees of about $25–$50 per color. Each color in each print location needs its own screen, so a 3-color front and 1-color back is four setups.</p>
           </div>
           <div class="faq-item">
             <h3>Why does screen printing get cheaper with more shirts?</h3>
@@ -472,11 +472,11 @@
           </div>
           <div class="faq-item">
             <h3>What is a good minimum order for screen printing?</h3>
-            <p>Many shops set 12–24 pieces as a minimum; below that, direct-to-garment printing is often cheaper.</p>
+            <p>It varies. Printful says local printers may take orders as small as six pieces for a one-color print, and Custom Ink says screen printing is most cost-effective at 48 or more.</p>
           </div>
           <div class="faq-item">
             <h3>Should I charge more for dark shirts?</h3>
-            <p>Often yes. Dark garments usually need a white underbase, which is an extra screen and print pass.</p>
+            <p>If your shop prints a white underbase on dark garments, that is one more screen and print pass, so price it like an extra color.</p>
           </div>
         </section>
 
@@ -574,7 +574,7 @@
       set("price", usd(each)); set("total", usd(total)); set("cost", usd(cost / q)); set("profit", usd(total - cost));
       const sp1 = c * su / q;
       set("setpc", usd(sp1));
-      set("verdict", sp1 > 1 ? "Setup adds more than $1 per shirt on this order. For small runs, many shops charge a separate setup fee of $20–$50 per color instead."
+      set("verdict", sp1 > 1 ? "Setup adds more than $1 per shirt on this order. For small runs, many shops charge a separate setup fee, about $25–$50 per color in Custom Ink's comparison."
         : "Setup is spread over enough shirts to add less than $1 each. Larger orders lower the price per shirt further.");
     }
     calc();

@@ -186,7 +186,7 @@
       "name": "How much should I charge for tutoring?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many individual U.S. tutors charge $15–$75 an hour. Base your rate on the pay you want, prep and travel time, and your costs."
+        "text": "Care.com says rates start around $18–$21 an hour and can go above $100. Base your rate on the pay you want, prep and travel time, and your costs."
       }
     },
     {
@@ -194,7 +194,7 @@
       "name": "Should I charge for prep time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Build it into your hourly rate. Most tutors don't bill prep separately, but it should be covered."
+        "text": "Build it into your session price, as this calculator does, so your prep time is paid even if you don't list it on the invoice."
       }
     },
     {
@@ -210,7 +210,7 @@
       "name": "How much do test prep tutors charge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SAT and ACT prep and college-level tutoring often start at $60–$100 an hour."
+        "text": "Care.com cites SAT and ACT prep starting at about $100 an hour, and TutorCruncher's data shows a median of $175 an hour for SAT tutoring booked through U.S. tutoring companies."
       }
     },
     {
@@ -426,7 +426,7 @@
         <section class="section">
           <h2>What Do Tutors Charge?</h2>
           <p>
-            Individual tutors in the U.S. often charge about $15–$75 an hour, while tutoring businesses charge about $25–$125. Care.com notes that rates start around $18–$21 an hour and can pass $100 for specialized subjects.
+            TutorCruncher's data from U.S. tutoring companies shows a median of $65 an hour paid by families, with the middle half between $37.50 and $145, while tutors themselves earn a median of $30. Care.com notes that rates start around $18–$21 an hour and can pass $100 for specialized subjects.
           </p>
           <p>
             Test prep, college-level subjects and experienced teachers command the highest rates.
@@ -436,7 +436,7 @@
         <section class="section">
           <h2>Tips for Setting Your Tutoring Rate</h2>
           <ul>
-            <li><strong>Count prep and travel:</strong> an hour of tutoring often takes 80–90 minutes of your time.</li>
+            <li><strong>Count prep and travel:</strong> an hour of tutoring takes more than an hour of your time.</li>
             <li><strong>Charge more for specialties:</strong> SAT/ACT prep and advanced math are worth more.</li>
             <li><strong>Sell packages:</strong> monthly plans reduce cancellations.</li>
             <li><strong>Set a cancellation policy:</strong> late cancellations should still be paid.</li>
@@ -457,11 +457,11 @@
           <h2>Frequently Asked Questions</h2>
           <div class="faq-item">
             <h3>How much should I charge for tutoring?</h3>
-            <p>Many individual U.S. tutors charge $15–$75 an hour. Base your rate on the pay you want, prep and travel time, and your costs.</p>
+            <p>Care.com says rates start around $18–$21 an hour and can go above $100. Base your rate on the pay you want, prep and travel time, and your costs.</p>
           </div>
           <div class="faq-item">
             <h3>Should I charge for prep time?</h3>
-            <p>Build it into your hourly rate. Most tutors don't bill prep separately, but it should be covered.</p>
+            <p>Build it into your session price, as this calculator does, so your prep time is paid even if you don't list it on the invoice.</p>
           </div>
           <div class="faq-item">
             <h3>Do online tutors charge less?</h3>
@@ -469,7 +469,7 @@
           </div>
           <div class="faq-item">
             <h3>How much do test prep tutors charge?</h3>
-            <p>SAT and ACT prep and college-level tutoring often start at $60–$100 an hour.</p>
+            <p>Care.com cites SAT and ACT prep starting at about $100 an hour, and TutorCruncher's data shows a median of $175 an hour for SAT tutoring booked through U.S. tutoring companies.</p>
           </div>
           <div class="faq-item">
             <h3>Should I offer package discounts?</h3>
@@ -561,7 +561,7 @@
       if (el) el.textContent = new Date().getFullYear();
     })();
 
-    const CFG = {"qty": false, "step": 1, "metric": "price", "lo": 15, "hi": 75, "rng": "$15\u2013$75 an hour for individual tutors", "what": "session price", "d": {}};
+    const CFG = {"qty": false, "step": 1, "metric": "price", "lo": 18, "hi": 100, "rng": "$18\u2013$100 an hour (Care.com)", "what": "session price", "d": {}};
     function calc() {
       const C = CFG, has = id => !!document.getElementById(id);
       const v = id => has(id) ? num(id) : (C.d[id] || 0);

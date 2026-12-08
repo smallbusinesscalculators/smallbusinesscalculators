@@ -186,7 +186,7 @@
       "name": "How much should I charge for house cleaning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most U.S. cleaning businesses charge about $120–$280 per visit for a standard clean, or $30–$75 per cleaner per hour. Work out your own price from your time, labor cost, supplies, travel, overhead and target margin."
+        "text": "Housecall Pro customer data puts a standard clean at about $140–$220 per visit, and cleaners typically charge $30–$80 per cleaner per hour. Work out your own price from your time, labor cost, supplies, travel, overhead and target margin."
       }
     },
     {
@@ -202,7 +202,7 @@
       "name": "What profit margin should a cleaning business aim for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many owners target 20–35% on each job before their own salary. The right number depends on your overhead and how many jobs you run per month."
+        "text": "Jobber says a cleaning business's profit margin should be 10–30%. The right number for each job depends on your overhead and how many jobs you run per month."
       }
     },
     {
@@ -210,7 +210,7 @@
       "name": "How much more should a deep clean cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A deep clean usually takes about 1.5 times as long as a standard clean, so the price should rise by roughly the same amount. Move-out cleans often take even longer."
+        "text": "Jobber suggests adding 30–50% to your normal rates for a deep clean. The calculator lets you pick 1.5× time for a deep clean and 1.75× for move-in or move-out; time your own jobs and adjust."
       }
     },
     {
@@ -370,7 +370,7 @@
 
             <label for="wage" class="field-label">Labor Cost per Cleaner-Hour</label>
             <input type="number" id="wage" inputmode="decimal" value="23" oninput="calc()" />
-            <div class="field-hint">Hourly wage plus payroll taxes and workers' comp (e.g. $20 wage + 15%).</div>
+            <div class="field-hint">Hourly wage plus payroll taxes and workers' comp (Housecall Pro suggests adding 15–20% to wages).</div>
 
             <label for="supplies" class="field-label">Supplies per Job</label>
             <input type="number" id="supplies" inputmode="decimal" value="8" oninput="calc()" />
@@ -463,8 +463,8 @@
             <table>
               <thead><tr><th>Pricing method</th><th>Typical range</th></tr></thead>
               <tbody>
-                <tr><td>Standard clean, per visit</td><td>$120–$280</td></tr>
-                <tr><td>Per cleaner-hour</td><td>$30–$75</td></tr>
+                <tr><td>Standard clean, per visit</td><td>$140–$220</td></tr>
+                <tr><td>Per cleaner-hour</td><td>$30–$80</td></tr>
                 <tr><td>Per sq ft, standard recurring</td><td>$0.05–$0.15</td></tr>
                 <tr><td>Per sq ft, deep clean</td><td>$0.13–$0.17</td></tr>
                 <tr><td>Per sq ft, move-out</td><td>$0.15–$0.22</td></tr>
@@ -499,7 +499,7 @@
           <h2>Frequently Asked Questions</h2>
           <div class="faq-item">
             <h3>How much should I charge for house cleaning?</h3>
-            <p>Most U.S. cleaning businesses charge about $120–$280 per visit for a standard clean, or $30–$75 per cleaner per hour. Work out your own price from your time, labor cost, supplies, travel, overhead and target margin.</p>
+            <p>Housecall Pro customer data puts a standard clean at about $140–$220 per visit, and cleaners typically charge $30–$80 per cleaner per hour. Work out your own price from your time, labor cost, supplies, travel, overhead and target margin.</p>
           </div>
           <div class="faq-item">
             <h3>How do I price cleaning by square foot?</h3>
@@ -507,11 +507,11 @@
           </div>
           <div class="faq-item">
             <h3>What profit margin should a cleaning business aim for?</h3>
-            <p>Many owners target 20–35% on each job before their own salary. The right number depends on your overhead and how many jobs you run per month.</p>
+            <p>Jobber says a cleaning business's profit margin should be 10–30%. The right number for each job depends on your overhead and how many jobs you run per month.</p>
           </div>
           <div class="faq-item">
             <h3>How much more should a deep clean cost?</h3>
-            <p>A deep clean usually takes about 1.5 times as long as a standard clean, so the price should rise by roughly the same amount. Move-out cleans often take even longer.</p>
+            <p>Jobber suggests adding 30–50% to your normal rates for a deep clean. The calculator lets you pick 1.5× time for a deep clean and 1.75× for move-in or move-out; time your own jobs and adjust.</p>
           </div>
           <div class="faq-item">
             <h3>Should I charge hourly or a flat rate?</h3>
@@ -619,9 +619,9 @@
       set("psf", "$" + (price / sq).toFixed(3));
       set("hourly", money(price / hrs));
       const ph = price / hrs;
-      set("verdict", ph < 30 ? "Your effective rate is below the typical $30–$75 per cleaner-hour. Check your time per job and costs."
-        : ph > 75 ? "Your effective rate is above the typical $30–$75 per cleaner-hour. Make sure local clients will pay it."
-        : "Your effective rate is within the typical U.S. range of $30–$75 per cleaner-hour.");
+      set("verdict", ph < 30 ? "Your effective rate is below the typical $30–$80 per cleaner-hour. Check your time per job and costs."
+        : ph > 80 ? "Your effective rate is above the typical $30–$80 per cleaner-hour. Make sure local clients will pay it."
+        : "Your effective rate is within the typical U.S. range of $30–$80 per cleaner-hour (Housecall Pro).");
     }
     calc();
   </script>
