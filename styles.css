@@ -965,3 +965,24 @@ h2[id] {
     break-inside: avoid;
   }
 }
+
+/* Homepage: pricing guides list in columns */
+.guide-columns {
+  columns: 3;
+  column-gap: 24px;
+  padding-left: 1.2em;
+  margin: 12px 0;
+}
+
+.guide-columns li {
+  break-inside: avoid;
+  padding: 4px 0;
+}
+
+@media (max-width: 900px) {
+  .guide-columns { columns: 2; }
+}
+
+@media (max-width: 560px) {
+  .guide-columns { columns: 1; }
+}
