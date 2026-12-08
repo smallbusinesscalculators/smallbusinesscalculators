@@ -100,41 +100,49 @@
     "@type": "Organization",
     "name": "SmallBusinessCalculators"
   },
-  "dateModified": "2026-12-05"
+  "dateModified": "2026-12-08"
 }
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question",
-        "name":"Should sales tax be applied before or after a discount?",
-        "acceptedAnswer":{
-          "@type":"Answer",
-          "text":"In many cases, sales tax is calculated after a discount because the taxable amount is the discounted selling price. Rules can vary by jurisdiction, so always verify local tax requirements."
-        }
-      },
-      {
-        "@type":"Question",
-        "name":"Why does the order matter for margin?",
-        "acceptedAnswer":{
-          "@type":"Answer",
-          "text":"Discounts reduce revenue per sale. If you discount first, your taxable base and final price are lower, which can change perceived value, cash flow timing, and margin analysis."
-        }
-      },
-      {
-        "@type":"Question",
-        "name":"Can I model both scenarios quickly?",
-        "acceptedAnswer":{
-          "@type":"Answer",
-          "text":"Yes. Use the discount calculator first and then sales tax calculator for discount-before-tax, and reverse that order for tax-before-discount estimates."
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is sales tax usually applied after discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often yes, because the discounted price is treated as the taxable selling price. Confirm your local rules before finalizing invoices."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do my totals differ by a few cents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This usually comes from rounding at line-item level versus invoice total level, or from taxable and non-taxable item mixes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I include tax when calculating profit margin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most businesses evaluate margin on pre-tax revenue. Tax collected is generally a pass-through liability, not operating revenue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I charge sales tax on the full price when a customer uses a manufacturer's coupon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In most states, yes, because the manufacturer reimburses you for the coupon. Your own store coupons and discounts lower the taxable price. A few states, such as Texas, treat both the same way."
+      }
+    }
+  ]
+}
   </script>
 </head>
 
@@ -228,7 +236,7 @@
 
       <header class="hero-card">
         <h1>Sales Tax + Discount Order of Operations</h1>
-        <p>By <a href="/john-oldenburg.html">John Oldenburg</a> · Last updated <time datetime="2026-12-05">December 5, 2026</time></p>
+        <p>By <a href="/john-oldenburg.html">John Oldenburg</a> · Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
         <p class="lead">
           If you run promotions, one practical question comes up often: <strong>do you apply tax before or after a discount?</strong>
           The answer changes the final amount your customer pays.
@@ -288,6 +296,32 @@
       </section>
 
       <section class="section">
+        <h2>Store Discounts vs Manufacturer Coupons</h2>
+        <p>
+          Who pays for the discount matters more than the order of the math. In most states:
+        </p>
+        <ul>
+          <li><strong>Your own discount or store coupon</strong> lowers the selling price, so you charge tax on the discounted price.</li>
+          <li><strong>A manufacturer's coupon</strong> is usually taxed on the full price, because the manufacturer pays you back the coupon amount. You still received the full price, just from two payers.</li>
+        </ul>
+        <p>Example from the New York tax department: a $1.00 taxable item, a 25¢ coupon and 8% tax.</p>
+        <div style="overflow-x:auto;margin:14px 0">
+          <table>
+            <thead><tr><th></th><th>Store coupon</th><th>Manufacturer's coupon</th></tr></thead>
+            <tbody>
+              <tr><td>Taxable amount</td><td>$0.75</td><td>$1.00</td></tr>
+              <tr><td>Sales tax (8%)</td><td>$0.06</td><td>$0.08</td></tr>
+              <tr><td>Customer pays</td><td>$0.81</td><td>$0.83</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Some states treat both coupons the same way. Texas, for example, taxes the reduced price for manufacturer's coupons too.
+          Check your state's rule, and set up your POS so the two coupon types are handled separately.
+        </p>
+      </section>
+
+      <section class="section">
         <h2>Why This Matters for Pricing and Margin</h2>
 
         <h3>1) It affects your displayed checkout total</h3>
@@ -335,6 +369,20 @@
         <p>
           Most businesses evaluate margin on pre-tax revenue. Tax collected is generally a pass-through liability, not operating revenue.
         </p>
+
+        <h3>Do I charge sales tax on the full price when a customer uses a manufacturer's coupon?</h3>
+        <p>
+          In most states, yes, because the manufacturer reimburses you for the coupon. Your own store coupons and discounts lower the taxable price. A few states, such as Texas, treat both the same way.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/coupons_and_food_stamps.htm" rel="nofollow noopener" target="_blank">New York State Department of Taxation and Finance: Coupons and food stamps</a></li>
+          <li><a href="https://www.michigan.gov/taxes/rep-legal/rab/1995-revenue-administrative-bulletins/revenue-administrative-bulletin-1995-6" rel="nofollow noopener" target="_blank">Michigan Department of Treasury: Revenue Administrative Bulletin 1995-6 (coupons)</a></li>
+          <li><a href="https://www.avalara.com/us/en/blog/how-do-discounts-coupons-and-promotions-affect-sales-tax-in-texas.html" rel="nofollow noopener" target="_blank">Avalara: How discounts, coupons and promotions affect sales tax in Texas</a></li>
+        </ul>
       </section>
 
       <section class="section">
